@@ -1,0 +1,3169 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: br-resgate 1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 19:29-0300\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app/copyassistant.cpp:47
+#, kde-format
+msgctxt "@item file: why it is not copied"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: app/copyassistant.cpp:51
+#, kde-format
+msgctxt "@item end of a long list"
+msgid "and %1 more"
+msgid_plural "and %1 more"
+msgstr[0] "y %1 más"
+msgstr[1] "y %1 más"
+
+#: app/copyassistant.cpp:133
+#, kde-format
+msgctxt "@label"
+msgid "Folders to copy"
+msgstr "Carpetas que se copiarán"
+
+#: app/copyassistant.cpp:137
+#, kde-format
+msgctxt "@option:check"
+msgid "Also copy program settings and other hidden files"
+msgstr ""
+"Copiar también la configuración de los programas y otros archivos ocultos"
+
+#: app/copyassistant.cpp:139
+#, kde-format
+msgctxt "@option:check"
+msgid "Include temporary files and the trash"
+msgstr "Incluir los archivos temporales y la papelera"
+
+#: app/copyassistant.cpp:149
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Copy &to:"
+msgstr "C&opiar a:"
+
+#: app/copyassistant.cpp:151 app/stepview.cpp:419
+#, kde-format
+msgctxt "@action:button"
+msgid "Look for Disks Again"
+msgstr "Buscar discos otra vez"
+
+#: app/copyassistant.cpp:160 app/copyassistant.cpp:197
+#: app/repairassistant.cpp:44
+#, kde-format
+msgctxt "@action:button"
+msgid "Back"
+msgstr "Atrás"
+
+#: app/copyassistant.cpp:162 app/copyassistant.cpp:236 app/diskcloser.cpp:53
+#: app/mainwindow.cpp:393 app/mainwindow.cpp:685 app/unlockdialog.cpp:83
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: app/copyassistant.cpp:164
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue"
+msgstr "Continuar"
+
+#: app/copyassistant.cpp:178
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Choose what to copy and connect an external disk or USB drive to receive the "
+"copy. The files of this system are only read, never changed."
+msgstr ""
+"Elija qué copiar y conecte un disco externo o una memoria USB para recibir "
+"la copia. Los archivos de este sistema solo se leen, nunca se modifican."
+
+#: app/copyassistant.cpp:195
+#, kde-format
+msgctxt "@label"
+msgid "Files that will not be copied"
+msgstr "Archivos que no se copiarán"
+
+#: app/copyassistant.cpp:201
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy"
+msgstr "Copiar"
+
+#: app/copyassistant.cpp:209 app/repairassistant.cpp:225
+#: app/repairassistant.cpp:284
+#, kde-format
+msgctxt "@title"
+msgid "What Will Be Done"
+msgstr "Qué se hará"
+
+#: app/copyassistant.cpp:225
+#, kde-format
+msgctxt "@label"
+msgid "Copy in progress"
+msgstr "Copia en curso"
+
+#: app/copyassistant.cpp:226
+#, kde-format
+msgctxt "@label"
+msgid "Files that could not be copied"
+msgstr "Archivos que no se pudieron copiar"
+
+#: app/copyassistant.cpp:228
+#, kde-format
+msgctxt "@action:button copies the text of the list to the clipboard"
+msgid "Copy This List"
+msgstr "Copiar esta lista"
+
+#: app/copyassistant.cpp:242 app/repairassistant.cpp:400
+#, kde-format
+msgctxt "@action:button"
+msgid "Try Again"
+msgstr "Intentar de nuevo"
+
+#: app/copyassistant.cpp:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Done"
+msgstr "Listo"
+
+#: app/copyassistant.cpp:279
+#, kde-format
+msgctxt "@info why the computer cannot be switched off"
+msgid "Copying personal files"
+msgstr "Copiando archivos personales"
+
+#: app/copyassistant.cpp:293
+#, kde-format
+msgctxt "@title %1 is the name of a system"
+msgid "Copy My Files from %1"
+msgstr "Copiar mis archivos de %1"
+
+#: app/copyassistant.cpp:331
+#, kde-format
+msgctxt "@item files directly in the personal folder"
+msgid "Files outside folders"
+msgstr "Archivos fuera de las carpetas"
+
+#: app/copyassistant.cpp:344
+#, kde-format
+msgctxt "@item:inlistbox name of the disk (size)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: app/copyassistant.cpp:345
+#, kde-format
+msgctxt "@item:inlistbox name of the disk (size, free space)"
+msgid "%1 (%2, %3 free)"
+msgstr "%1 (%2, %3 libres)"
+
+#: app/copyassistant.cpp:351
+#, kde-format
+msgctxt "@info"
+msgid ""
+"No external disk was found. Connect one, other than the Br OS USB drive, and "
+"look again."
+msgstr ""
+"No se encontró ningún disco externo. Conecte uno, distinto de la memoria USB "
+"de Br OS, y busque otra vez."
+
+#: app/copyassistant.cpp:411
+#, kde-format
+msgctxt "@info"
+msgid "There is no file to copy in the chosen folders."
+msgstr "No hay ningún archivo que copiar en las carpetas elegidas."
+
+#: app/copyassistant.cpp:413
+#, kde-format
+msgctxt "@info %2 is a size"
+msgid "%1 file will be copied (%2)."
+msgid_plural "%1 files will be copied (%2)."
+msgstr[0] "Se copiará %1 archivo (%2)."
+msgstr[1] "Se copiarán %1 archivos (%2)."
+
+#: app/copyassistant.cpp:414
+#, kde-format
+msgctxt "@info"
+msgid "Destination: folder “%1” on %2."
+msgstr "Destino: carpeta «%1» en %2."
+
+#: app/copyassistant.cpp:416
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There is an unfinished copy of this system on that disk. It will be "
+"continued."
+msgstr ""
+"En ese disco hay una copia sin terminar de este sistema. Se continuará."
+
+#: app/copyassistant.cpp:418
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The original files are not changed. The other files on the destination disk "
+"are kept."
+msgstr ""
+"Los archivos originales no se modifican. Los demás archivos del disco de "
+"destino se conservan."
+
+#: app/copyassistant.cpp:420
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There is not enough space: %1 are needed and %2 are free. Go back and choose "
+"fewer folders or another disk."
+msgstr ""
+"No hay espacio suficiente: se necesitan %1 y hay %2 libres. Vuelva atrás y "
+"elija menos carpetas u otro disco."
+
+#: app/copyassistant.cpp:428
+#, kde-format
+msgctxt "@info"
+msgid "Attention: %1 file or folder will NOT be copied:"
+msgid_plural "Attention: %1 files or folders will NOT be copied:"
+msgstr[0] "Atención: %1 archivo o carpeta NO se copiará:"
+msgstr[1] "Atención: %1 archivos o carpetas NO se copiarán:"
+
+#: app/copyassistant.cpp:432
+#, kde-format
+msgctxt "@info"
+msgid ""
+"%1 shortcut to another place will not be copied, because the destination "
+"disk does not accept it."
+msgid_plural ""
+"%1 shortcuts to other places will not be copied, because the destination "
+"disk does not accept them."
+msgstr[0] ""
+"%1 acceso directo a otro lugar no se copiará, porque el disco de destino no "
+"lo admite."
+msgstr[1] ""
+"%1 accesos directos a otros lugares no se copiarán, porque el disco de "
+"destino no los admite."
+
+#: app/copyassistant.cpp:443
+#, kde-format
+msgctxt "@title"
+msgid "Copying"
+msgstr "Copiando"
+
+#: app/copyassistant.cpp:459
+#, kde-format
+msgctxt "@info:progress amounts of data"
+msgid "%1 of %2 copied. Do not remove the disk."
+msgstr "%1 de %2 copiados. No retire el disco."
+
+#: app/copyassistant.cpp:469
+#, kde-format
+msgctxt "@title"
+msgid "Copy Finished with Errors"
+msgstr "Copia terminada con errores"
+
+#: app/copyassistant.cpp:471
+#, kde-format
+msgctxt "@title"
+msgid "Copy Finished"
+msgstr "Copia terminada"
+
+#: app/copyassistant.cpp:473
+#, kde-format
+msgctxt "@info"
+msgid "The files are in the folder “%1” of the destination disk."
+msgstr "Los archivos están en la carpeta «%1» del disco de destino."
+
+#: app/copyassistant.cpp:474
+#, kde-format
+msgctxt "@info"
+msgid "The disk can be removed now."
+msgstr "Ya puede retirar el disco."
+
+#: app/copyassistant.cpp:476
+#, kde-format
+msgctxt "@info"
+msgid "%1 file or folder could not be copied completely:"
+msgid_plural "%1 files or folders could not be copied completely:"
+msgstr[0] "%1 archivo o carpeta no se pudo copiar por completo:"
+msgstr[1] "%1 archivos o carpetas no se pudieron copiar por completo:"
+
+#: app/copyassistant.cpp:512
+#, kde-format
+msgctxt "@title"
+msgid "Copy Not Finished"
+msgstr "Copia sin terminar"
+
+#: app/copyassistant.cpp:513
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The copy was cancelled. What was already copied is on the destination disk, "
+"and a new copy continues from there. The disk can be removed now."
+msgstr ""
+"La copia se canceló. Lo que ya se copió está en el disco de destino, y una "
+"nueva copia continuará desde ahí. Ya puede retirar el disco."
+
+#: app/diskcloser.cpp:51
+#, kde-format
+msgctxt "@title:window"
+msgid "Disk in Use"
+msgstr "Disco en uso"
+
+#: app/diskcloser.cpp:52
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk is open in the file manager or in another program. To continue, it "
+"has to be closed. Close it now?"
+msgstr ""
+"El disco está abierto en el gestor de archivos o en otro programa. Para "
+"continuar, hay que cerrarlo. ¿Cerrarlo ahora?"
+
+#: app/diskcloser.cpp:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Close the Disk and Continue"
+msgstr "Cerrar el disco y continuar"
+
+#: app/logview.cpp:16
+#, kde-format
+msgctxt "@label"
+msgid "Commands and their output"
+msgstr "Órdenes y lo que respondieron"
+
+#: app/main.cpp:26
+#, kde-format
+msgctxt "@info application description"
+msgid "Repairs an installed system"
+msgstr "Repara un sistema instalado"
+
+#: app/main.cpp:39 app/mainwindow.cpp:138
+#, kde-format
+msgctxt "@title:window"
+msgid "Repair an Installed System"
+msgstr "Reparar un sistema instalado"
+
+#: app/main.cpp:40
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This program only works from the Br OS USB drive. Start the computer from "
+"the USB drive and open it again."
+msgstr ""
+"Este programa solo funciona desde la memoria USB de Br OS. Inicie el equipo "
+"desde ella y ábralo de nuevo."
+
+#: app/mainwindow.cpp:87
+#, kde-format
+msgctxt "@item a system on an encrypted disk"
+msgid "Encrypted system"
+msgstr "Sistema cifrado"
+
+#: app/mainwindow.cpp:88
+#, kde-format
+msgctxt "@item a system that could not be identified"
+msgid "Unidentified system"
+msgstr "Sistema no identificado"
+
+#: app/mainwindow.cpp:90
+#, kde-format
+msgctxt "@item name and version of a system"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: app/mainwindow.cpp:95
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy My Files…"
+msgstr "Copiar mis archivos…"
+
+#: app/mainwindow.cpp:110
+#, kde-format
+msgctxt "@item partition, size"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: app/mainwindow.cpp:110
+#, kde-format
+msgctxt "@item disk model, partition, size"
+msgid "%1, %2, %3"
+msgstr "%1, %2, %3"
+
+#: app/mainwindow.cpp:117
+#, kde-format
+msgctxt "@item list of user names"
+msgid "Users: %1"
+msgstr "Usuarios: %1"
+
+#: app/mainwindow.cpp:131
+#, kde-format
+msgctxt "@option:check"
+msgid "&Advanced mode"
+msgstr "Modo &avanzado"
+
+#: app/mainwindow.cpp:154
+#, kde-format
+msgctxt "@title:group in the report"
+msgid "Result"
+msgstr "Resultado"
+
+#: app/mainwindow.cpp:170
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Shows the commands and technical names, and offers corrections that may lose "
+"something. For who knows the system."
+msgstr ""
+"Muestra las órdenes y los nombres técnicos, y ofrece correcciones que pueden "
+"perder algo. Para quien conoce el sistema."
+
+#: app/mainwindow.cpp:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Look for Systems"
+msgstr "Buscar sistemas"
+
+#: app/mainwindow.cpp:257
+#, kde-format
+msgctxt "@title"
+msgid "Repair an Installed System"
+msgstr "Reparar un sistema instalado"
+
+#: app/mainwindow.cpp:263
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This program looks for the systems installed on this computer and finds out "
+"why they do not start. Nothing on the disks is changed without your "
+"confirmation."
+msgstr ""
+"Este programa busca los sistemas instalados en este equipo y averigua por "
+"qué no se inician. Nada se modifica en los discos sin su confirmación."
+
+#: app/mainwindow.cpp:280
+#, kde-format
+msgctxt "@label"
+msgid "Systems found"
+msgstr "Sistemas encontrados"
+
+#: app/mainwindow.cpp:286
+#, kde-format
+msgctxt "@action:button"
+msgid "Look Again"
+msgstr "Buscar otra vez"
+
+#: app/mainwindow.cpp:298
+#, kde-format
+msgctxt "@action:button closes an encrypted disk"
+msgid "Lock the Disk"
+msgstr "Bloquear el disco"
+
+#: app/mainwindow.cpp:307
+#, kde-format
+msgctxt "@action:button"
+msgid "Examine"
+msgstr "Examinar"
+
+#: app/mainwindow.cpp:332
+#, kde-format
+msgctxt "@title"
+msgid "Choose the System"
+msgstr "Elija el sistema"
+
+#: app/mainwindow.cpp:347
+#, kde-format
+msgctxt "@label"
+msgid "Examination in progress"
+msgstr "Examen en curso"
+
+#: app/mainwindow.cpp:350
+#, kde-format
+msgctxt "@label"
+msgid "Results of the examination"
+msgstr "Resultados del examen"
+
+#: app/mainwindow.cpp:351
+#, kde-format
+msgctxt "@title:column what was examined"
+msgid "Item"
+msgstr "Elemento"
+
+#: app/mainwindow.cpp:351
+#, kde-format
+msgctxt "@title:column"
+msgid "Result"
+msgstr "Resultado"
+
+#: app/mainwindow.cpp:361
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose Another System"
+msgstr "Elegir otro sistema"
+
+#: app/mainwindow.cpp:363
+#, kde-format
+msgctxt "@action:button"
+msgid "Examine Again"
+msgstr "Examinar otra vez"
+
+#: app/mainwindow.cpp:369
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo the Last Repair…"
+msgstr "Deshacer la última reparación…"
+
+#: app/mainwindow.cpp:372
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair the Startup…"
+msgstr "Reparar el arranque…"
+
+#: app/mainwindow.cpp:377
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair Everything Recommended…"
+msgstr "Reparar todo lo recomendado…"
+
+#: app/mainwindow.cpp:382
+#, kde-format
+msgctxt "@action:button"
+msgid "New Password…"
+msgstr "Nueva contraseña…"
+
+#: app/mainwindow.cpp:387
+#, kde-format
+msgctxt "@action:button"
+msgid "Save Report…"
+msgstr "Guardar informe…"
+
+#: app/mainwindow.cpp:390
+#, kde-format
+msgctxt "@action:button"
+msgid "Restart…"
+msgstr "Reiniciar…"
+
+#: app/mainwindow.cpp:491
+#, kde-format
+msgctxt "@info"
+msgid "No installed system was found on the disks of this computer."
+msgstr "No se encontró ningún sistema instalado en los discos de este equipo."
+
+#: app/mainwindow.cpp:492
+#, kde-format
+msgctxt "@info"
+msgid "%1 system found."
+msgid_plural "%1 systems found."
+msgstr[0] "%1 sistema encontrado."
+msgstr[1] "%1 sistemas encontrados."
+
+#: app/mainwindow.cpp:544
+#, kde-format
+msgctxt "@info"
+msgid "The disk was opened, but there is no system in it."
+msgstr "El disco se abrió, pero no hay ningún sistema en él."
+
+#: app/mainwindow.cpp:571
+#, kde-format
+msgctxt "@title:group in the report: name of a system"
+msgid "Examination of %1"
+msgstr "Examen de %1"
+
+#: app/mainwindow.cpp:609
+#, kde-format
+msgctxt "@item state of an item that had a problem before the repair"
+msgid "Repaired"
+msgstr "Reparado"
+
+#: app/mainwindow.cpp:619
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair…"
+msgstr "Reparar…"
+
+#: app/mainwindow.cpp:624
+#, kde-format
+msgctxt "@action:button %1 is an item with a problem"
+msgid "Repair: %1"
+msgstr "Reparar: %1"
+
+#: app/mainwindow.cpp:637
+#, kde-format
+msgctxt "@info"
+msgid "%1 problem was found."
+msgid_plural "%1 problems were found."
+msgstr[0] "Se encontró %1 problema."
+msgstr[1] "Se encontraron %1 problemas."
+
+#: app/mainwindow.cpp:639
+#, kde-format
+msgctxt "@info"
+msgid "No repair is possible while the system is hibernated."
+msgstr "No es posible reparar nada mientras el sistema esté hibernado."
+
+#: app/mainwindow.cpp:642
+#, kde-format
+msgctxt "@info"
+msgid "No problem was found."
+msgstr "No se encontró ningún problema."
+
+#: app/mainwindow.cpp:645
+#, kde-format
+msgctxt "@info"
+msgid "%1 item could not be checked."
+msgid_plural "%1 items could not be checked."
+msgstr[0] "%1 elemento no se pudo comprobar."
+msgstr[1] "%1 elementos no se pudieron comprobar."
+
+#: app/mainwindow.cpp:648
+#, kde-format
+msgctxt "@info"
+msgid "Nothing on the disk was changed."
+msgstr "No se modificó nada en el disco."
+
+#: app/mainwindow.cpp:683
+#, kde-format
+msgctxt "@title:window"
+msgid "Restart the Computer"
+msgstr "Reiniciar el equipo"
+
+#: app/mainwindow.cpp:684
+#, kde-format
+msgctxt "@info"
+msgid ""
+"To start the installed system, remove the USB drive when the screen goes "
+"dark. What is open in this session is lost. Restart now?"
+msgstr ""
+"Para iniciar el sistema instalado, retire la memoria USB cuando la pantalla "
+"se apague. Lo que está abierto en esta sesión se pierde. ¿Reiniciar ahora?"
+
+#: app/mainwindow.cpp:689
+#, kde-format
+msgctxt "@action:button"
+msgid "Restart"
+msgstr "Reiniciar"
+
+#: app/mainwindow.cpp:715
+#, kde-format
+msgctxt "@title of the report"
+msgid "Br Resgate, report"
+msgstr "Br Resgate, informe"
+
+#: app/mainwindow.cpp:716 app/mainwindow.cpp:731
+#, kde-format
+msgctxt "@title:window"
+msgid "Save the Report"
+msgstr "Guardar el informe"
+
+#: app/mainwindow.cpp:732
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The report was saved, but this folder is lost when the computer is switched "
+"off. Save it also to another disk."
+msgstr ""
+"El informe se guardó, pero esta carpeta se pierde al apagar el equipo. "
+"Guárdelo también en otro disco."
+
+#: app/mainwindow.cpp:733
+#, kde-format
+msgctxt "@info"
+msgid "The report could not be saved there. Choose another place."
+msgstr "No se pudo guardar el informe ahí. Elija otro lugar."
+
+#: app/mainwindow.cpp:734 app/widgets.cpp:44
+#, kde-format
+msgctxt "@action:button closes a message"
+msgid "Close"
+msgstr "Cerrar"
+
+#: app/mainwindow.cpp:754
+#, kde-format
+msgctxt "@title:window"
+msgid "Undo the Last Repair"
+msgstr "Deshacer la última reparación"
+
+#: app/mainwindow.cpp:756
+#, kde-format
+msgctxt "@info %1 is a date and time"
+msgid ""
+"Put the settings of the encrypted disk back as they were before the repair "
+"of %1? The problems that the repair solved will come back. The password does "
+"not change."
+msgstr ""
+"¿Volver a dejar la configuración del disco cifrado como estaba antes de la "
+"reparación de %1? Los problemas que la reparación resolvió volverán. La "
+"contraseña no cambia."
+
+#: app/mainwindow.cpp:758
+#, kde-format
+msgctxt "@info %1 is a date and time"
+msgid ""
+"Put the list of disks back as it was before the repair of %1? The problems "
+"that the repair solved will come back."
+msgstr ""
+"¿Volver a dejar la lista de discos como estaba antes de la reparación de %1? "
+"Los problemas que la reparación resolvió volverán."
+
+#: app/mainwindow.cpp:759
+#, kde-format
+msgctxt "@info %1 is a date and time"
+msgid ""
+"Put the startup files back as they were before the repair of %1? The "
+"problems that the repair solved will come back."
+msgstr ""
+"¿Volver a dejar los archivos de arranque como estaban antes de la reparación "
+"de %1? Los problemas que la reparación resolvió volverán."
+
+#: app/mainwindow.cpp:760
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo the Repair"
+msgstr "Deshacer la reparación"
+
+#: app/mainwindow.cpp:762
+#, kde-format
+msgctxt "@action:button"
+msgid "Keep the Repair"
+msgstr "Conservar la reparación"
+
+#: app/mainwindow.cpp:780
+#, kde-format
+msgctxt "@title:window"
+msgid "Repair in Progress"
+msgstr "Reparación en curso"
+
+#: app/mainwindow.cpp:780
+#, kde-format
+msgctxt "@info"
+msgid "The system is being repaired. Wait until it ends to close the program."
+msgstr ""
+"El sistema se está reparando. Espere a que termine para cerrar el programa."
+
+#: app/mainwindow.cpp:786
+#, kde-format
+msgctxt "@title:window"
+msgid "Stop the Copy"
+msgstr "Detener la copia"
+
+#: app/mainwindow.cpp:787
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Your files are still being copied. Stop now? The copy can be continued later "
+"from where it stopped."
+msgstr ""
+"Sus archivos aún se están copiando. ¿Detener ahora? La copia se puede "
+"continuar después desde donde se detuvo."
+
+#: app/mainwindow.cpp:788
+#, kde-format
+msgctxt "@action:button"
+msgid "Stop the Copy"
+msgstr "Detener la copia"
+
+#: app/mainwindow.cpp:789
+#, kde-format
+msgctxt "@action:button"
+msgid "Keep Copying"
+msgstr "Seguir copiando"
+
+#: app/mainwindow.cpp:829
+#, kde-format
+msgctxt "@info"
+msgid "The disk stays locked."
+msgstr "El disco sigue bloqueado."
+
+#: app/preferences.cpp:148
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&Language:"
+msgstr "&Idioma:"
+
+#: app/preferences.cpp:161
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&Colors:"
+msgstr "&Colores:"
+
+#: app/preferences.cpp:163
+#, kde-format
+msgctxt "@item:inlistbox colors of the program"
+msgid "Same as the system"
+msgstr "Los del sistema"
+
+#: app/preferences.cpp:165
+#, kde-format
+msgctxt "@item:inlistbox colors of the program"
+msgid "Light"
+msgstr "Claros"
+
+#: app/preferences.cpp:168
+#, kde-format
+msgctxt "@item:inlistbox colors of the program"
+msgid "Dark"
+msgstr "Oscuros"
+
+#: app/repairassistant.cpp:43
+#, kde-format
+msgctxt "@option:check"
+msgid "I understand the risk and want to continue"
+msgstr "Entiendo el riesgo y quiero continuar"
+
+#: app/repairassistant.cpp:45 app/repairassistant.cpp:159
+#, kde-format
+msgctxt "@action:button"
+msgid "Stop After This Repair"
+msgstr "Detener después de esta reparación"
+
+#: app/repairassistant.cpp:46 app/repairassistant.cpp:304
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair"
+msgstr "Reparar"
+
+#: app/repairassistant.cpp:56
+#, kde-format
+msgctxt "@label"
+msgid "Repair in progress"
+msgstr "Reparación en curso"
+
+#: app/repairassistant.cpp:62
+#, kde-format
+msgctxt "@label"
+msgid "What will be done"
+msgstr "Qué se hará"
+
+#: app/repairassistant.cpp:68
+#, kde-format
+msgctxt "@label"
+msgid "Repairs and how each one is"
+msgstr "Reparaciones y estado de cada una"
+
+#: app/repairassistant.cpp:69
+#, kde-format
+msgctxt "@title:column"
+msgid "Repair"
+msgstr "Reparación"
+
+#: app/repairassistant.cpp:69
+#, kde-format
+msgctxt "@title:column how a repair is"
+msgid "State"
+msgstr "Estado"
+
+#: app/repairassistant.cpp:80
+#, kde-format
+msgctxt "@action:button already pressed"
+msgid "Stopping After This Repair"
+msgstr "Se detendrá después de esta reparación"
+
+#: app/repairassistant.cpp:110
+#, kde-format
+msgctxt "@info"
+msgid "The repair was undone."
+msgstr "La reparación se deshizo."
+
+#: app/repairassistant.cpp:162
+#, kde-format
+msgctxt "@info"
+msgid "Do not turn off the computer or remove the USB drive."
+msgstr "No apague el equipo ni retire la memoria USB."
+
+#: app/repairassistant.cpp:164
+#, kde-format
+msgctxt "@info why the computer cannot be switched off"
+msgid "Repairing the installed system"
+msgstr "Reparando el sistema instalado"
+
+#: app/repairassistant.cpp:216
+#, kde-format
+msgctxt "@title"
+msgid "Undoing the Repair"
+msgstr "Deshaciendo la reparación"
+
+#: app/repairassistant.cpp:271
+#, kde-format
+msgctxt "@title"
+msgid "What Cannot Be Repaired Now"
+msgstr "Qué no se puede reparar ahora"
+
+#: app/repairassistant.cpp:284
+#, kde-format
+msgctxt "@title"
+msgid "A Choice Is Missing"
+msgstr "Falta una elección"
+
+#: app/repairassistant.cpp:284
+#, kde-format
+msgctxt "@title"
+msgid "Not Possible Now"
+msgstr "No es posible ahora"
+
+#: app/repairassistant.cpp:289
+#, kde-format
+msgctxt "@info"
+msgid "There is nothing to repair."
+msgstr "No hay nada que reparar."
+
+#: app/repairassistant.cpp:289
+#, kde-format
+msgctxt "@info"
+msgid "Your personal files are not touched."
+msgstr "Sus archivos personales no se tocan."
+
+#: app/repairassistant.cpp:304
+#, kde-format
+msgctxt "@action:button"
+msgid "Set the Password"
+msgstr "Cambiar la contraseña"
+
+#: app/repairassistant.cpp:311
+#, kde-format
+msgctxt "@item state of a repair"
+msgid "Waiting"
+msgstr "En espera"
+
+#: app/repairassistant.cpp:314
+#, kde-format
+msgctxt "@title"
+msgid "Repairing"
+msgstr "Reparando"
+
+#: app/repairassistant.cpp:335
+#, kde-format
+msgctxt "@item state of a repair"
+msgid "In progress"
+msgstr "En curso"
+
+#: app/repairassistant.cpp:340
+#, kde-format
+msgctxt "@item state of a repair"
+msgid "Done"
+msgstr "Hecho"
+
+#: app/repairassistant.cpp:340
+#, kde-format
+msgctxt "@item state of a repair"
+msgid "Not completed"
+msgstr "Sin completar"
+
+#: app/repairassistant.cpp:360
+#, kde-format
+msgctxt "@title:window"
+msgid "Protection of the Password"
+msgstr "Protección de la contraseña"
+
+#: app/repairassistant.cpp:361
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The startup menu of this system only opens the disk if the password has an "
+"older kind of protection. With it, someone who has the disk discovers a "
+"short or common password more easily. A long password is still safe. Change "
+"the protection?"
+msgstr ""
+"El menú de arranque de este sistema solo abre el disco si la contraseña "
+"tiene un tipo de protección más antiguo. Con él, quien tenga el disco "
+"descubre con más facilidad una contraseña corta o común. Una contraseña "
+"larga sigue siendo segura. ¿Cambiar la protección?"
+
+#: app/repairassistant.cpp:365
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Change"
+msgstr "No cambiar"
+
+#: app/repairassistant.cpp:366
+#, kde-format
+msgctxt "@action:button"
+msgid "Change and Continue"
+msgstr "Cambiar y continuar"
+
+#: app/repairassistant.cpp:387
+#, kde-format
+msgctxt "@info"
+msgid "To finish the update, this program has to be removed. Remove it?"
+msgid_plural ""
+"To finish the update, %1 programs have to be removed. Remove them?"
+msgstr[0] ""
+"Para terminar la actualización, hay que quitar este programa. ¿Quitarlo?"
+msgstr[1] ""
+"Para terminar la actualización, hay que quitar %1 programas. ¿Quitarlos?"
+
+#: app/repairassistant.cpp:388
+#, kde-format
+msgctxt "@info %2 is a size"
+msgid ""
+"To finish the update, %1 file (%2) has to be downloaded, and there is no "
+"connection to the Internet."
+msgid_plural ""
+"To finish the update, %1 files (%2) have to be downloaded, and there is no "
+"connection to the Internet."
+msgstr[0] ""
+"Para terminar la actualización, hay que descargar %1 archivo (%2), y no hay "
+"conexión a Internet."
+msgstr[1] ""
+"Para terminar la actualización, hay que descargar %1 archivos (%2), y no hay "
+"conexión a Internet."
+
+#: app/repairassistant.cpp:389
+#, kde-format
+msgctxt "@info"
+msgid ""
+"To finish the update, the list of available programs is needed, and there is "
+"no connection to the Internet."
+msgstr ""
+"Para terminar la actualización, se necesita la lista de programas "
+"disponibles, y no hay conexión a Internet."
+
+#: app/repairassistant.cpp:390
+#, kde-format
+msgctxt "@title:window"
+msgid "Internet Connection"
+msgstr "Conexión a Internet"
+
+#: app/repairassistant.cpp:390
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Programs"
+msgstr "Quitar programas"
+
+#: app/repairassistant.cpp:397
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Without these, the system may not start or may lose its graphical "
+"environment: %1."
+msgstr ""
+"Sin estos, el sistema puede no iniciarse o perder su entorno gráfico: %1."
+
+#: app/repairassistant.cpp:399
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Finish the Update"
+msgstr "No terminar la actualización"
+
+#: app/repairassistant.cpp:399
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Remove"
+msgstr "No quitar"
+
+#: app/repairassistant.cpp:400
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove and Continue"
+msgstr "Quitar y continuar"
+
+#: app/repairassistant.cpp:404
+#, kde-format
+msgctxt "@action:button"
+msgid "Network Settings…"
+msgstr "Configuración de red…"
+
+#: app/stepview.cpp:71
+#, kde-format
+msgctxt "@title:group number and name of a step"
+msgid "%1. %2"
+msgstr "%1. %2"
+
+#: app/stepview.cpp:85
+#, kde-format
+msgctxt "@info"
+msgid "The other repairs depend on this one."
+msgstr "Las demás reparaciones dependen de esta."
+
+#: app/stepview.cpp:89
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The session that hibernation saved is forgotten. The system will start as if "
+"it had been switched off suddenly."
+msgstr ""
+"Se descarta la sesión que guardó la hibernación. El sistema se iniciará como "
+"si se hubiera apagado de golpe."
+
+#: app/stepview.cpp:90
+#, kde-format
+msgctxt "@info"
+msgid "What was open and not saved is lost. It cannot be undone."
+msgstr "Lo que estaba abierto y sin guardar se pierde. No se puede deshacer."
+
+#: app/stepview.cpp:95
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The errors in: %1 are corrected, only as far as it is safe. On large disks "
+"this may take several minutes. It cannot be undone."
+msgstr ""
+"Se corrigen los errores en: %1, solo hasta donde es seguro. En discos "
+"grandes puede tardar varios minutos. No se puede deshacer."
+
+#: app/stepview.cpp:98
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The serious errors in: %1 are corrected too, even if files are lost. What "
+"can be recovered without its name goes to the folder “lost+found”. It cannot "
+"be undone."
+msgstr ""
+"También se corrigen los errores graves en: %1, aunque se pierdan archivos. "
+"Lo que se pueda recuperar sin su nombre va a la carpeta «lost+found». No se "
+"puede deshacer."
+
+#: app/stepview.cpp:100
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The serious errors in: %1 stay as they are. Copy those files to another disk."
+msgstr ""
+"Los errores graves en: %1 quedan como están. Copie esos archivos a otro "
+"disco."
+
+#: app/stepview.cpp:104
+#, kde-format
+msgctxt "@option:check"
+msgid "Correct the serious errors too, even if files are lost"
+msgstr "Corregir también los errores graves, aunque se pierdan archivos"
+
+#: app/stepview.cpp:117
+#, kde-format
+msgctxt "@info"
+msgid ""
+"What was being installed or updated is finished, and your settings are kept. "
+"If something has to be downloaded or removed, you will be asked."
+msgstr ""
+"Se termina lo que se estaba instalando o actualizando, y se conserva su "
+"configuración. Si hay que descargar o quitar algo, se le preguntará."
+
+#: app/stepview.cpp:119
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system are created again."
+msgstr "Se crean de nuevo los archivos que inician el sistema."
+
+#: app/stepview.cpp:120
+#, kde-format
+msgctxt "@info"
+msgid "This may take many minutes and cannot be undone."
+msgstr "Puede tardar muchos minutos y no se puede deshacer."
+
+#: app/stepview.cpp:134
+#, kde-format
+msgctxt "@label"
+msgid "Commands"
+msgstr "Órdenes"
+
+#: app/stepview.cpp:148
+#, kde-format
+msgctxt "@item:inlistbox no person chosen yet"
+msgid "Choose…"
+msgstr "Elija…"
+
+#: app/stepview.cpp:154
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&User:"
+msgstr "&Usuario:"
+
+#: app/stepview.cpp:156
+#, kde-format
+msgctxt "@label"
+msgid "User:"
+msgstr "Usuario:"
+
+#: app/stepview.cpp:172
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&New password:"
+msgstr "&Nueva contraseña:"
+
+#: app/stepview.cpp:173
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&Repeat the password:"
+msgstr "&Repita la contraseña:"
+
+#: app/stepview.cpp:179
+#, kde-format
+msgctxt "@info"
+msgid "The two passwords are different."
+msgstr "Las dos contraseñas son diferentes."
+
+#: app/stepview.cpp:181 app/unlockdialog.cpp:76
+#, kde-format
+msgctxt "@option:check"
+msgid "Show the password"
+msgstr "Mostrar la contraseña"
+
+#: app/stepview.cpp:191
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Check the password before continuing: the keyboard here may be configured "
+"differently from the one of the system."
+msgstr ""
+"Compruebe la contraseña antes de continuar: el teclado puede estar "
+"configurado aquí de forma distinta que en el sistema."
+
+#: app/stepview.cpp:192
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The passwords saved in the KDE wallet (KWallet) stay protected by the old "
+"password, and may be out of reach without it."
+msgstr ""
+"Las contraseñas guardadas en la cartera de KDE (KWallet) siguen protegidas "
+"por la contraseña antigua, y sin ella pueden quedar fuera de su alcance."
+
+#: app/stepview.cpp:193
+#, kde-format
+msgctxt "@info"
+msgid "The password of an encrypted disk is another one, and does not change."
+msgstr "La contraseña de un disco cifrado es otra y no cambia."
+
+#: app/stepview.cpp:194
+#, kde-format
+msgctxt "@info"
+msgid "It cannot be undone."
+msgstr "No se puede deshacer."
+
+#: app/stepview.cpp:195
+#, kde-format
+msgctxt "@option:check"
+msgid "This computer is mine, or its owner authorized me"
+msgstr "Este equipo es mío, o su dueño me autorizó"
+
+#: app/stepview.cpp:232
+#, kde-format
+msgctxt "@option:check %1 is a size"
+msgid "Installation files that were already used (%1)"
+msgstr "Archivos de instalación que ya se usaron (%1)"
+
+#: app/stepview.cpp:233
+#, kde-format
+msgctxt "@option:check %1 is a size"
+msgid "Old records of the system (%1)"
+msgstr "Registros antiguos del sistema (%1)"
+
+#: app/stepview.cpp:234
+#, kde-format
+msgctxt "@option:check %2 are version numbers, %3 is a size"
+msgid "Old version of the core of the system: %2 (%3). The two newest stay"
+msgid_plural ""
+"Old versions of the core of the system: %2 (%3). The two newest stay"
+msgstr[0] ""
+"Versión antigua del núcleo del sistema: %2 (%3). Se quedan las dos más nuevas"
+msgstr[1] ""
+"Versiones antiguas del núcleo del sistema: %2 (%3). Se quedan las dos más "
+"nuevas"
+
+#: app/stepview.cpp:235
+#, kde-format
+msgctxt "@option:check %1 is a size"
+msgid "Startup files that were left unfinished (%1)"
+msgstr "Archivos de arranque que quedaron a medias (%1)"
+
+#: app/stepview.cpp:249
+#, kde-format
+msgctxt "@info"
+msgid "Free space in %1: %2."
+msgstr "Espacio libre en %1: %2."
+
+#: app/stepview.cpp:250
+#, kde-format
+msgctxt "@info"
+msgid "Free space in %1: %2 now, about %3 after."
+msgstr "Espacio libre en %1: %2 ahora, unos %3 después."
+
+#: app/stepview.cpp:253
+#, kde-format
+msgctxt "@info"
+msgid "Nothing personal is deleted. What is deleted cannot be recovered."
+msgstr "No se borra nada personal. Lo que se borra no se puede recuperar."
+
+#: app/stepview.cpp:257
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The space will still be little. To have more, move personal files to another "
+"disk and delete them here with the file manager."
+msgstr ""
+"El espacio seguirá siendo poco. Para tener más, pase archivos personales a "
+"otro disco y bórrelos aquí con el gestor de archivos."
+
+#: app/stepview.cpp:262
+#, kde-format
+msgctxt "@item folder (size)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: app/stepview.cpp:264
+#, kde-format
+msgctxt "@info"
+msgid "What takes the most space among the personal files: %1."
+msgstr "Lo que más espacio ocupa entre los archivos personales: %1."
+
+#: app/stepview.cpp:276
+#, kde-format
+msgctxt "@info %1 is a folder"
+msgid "The system no longer waits for the disk of %1, which is not connected."
+msgstr "El sistema ya no espera el disco de %1, que no está conectado."
+
+#: app/stepview.cpp:278
+#, kde-format
+msgctxt "@info place: partition"
+msgid "The right partition is used for %1: %2."
+msgstr "Se usa la partición correcta para %1: %2."
+
+#: app/stepview.cpp:282
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system no longer looks for a hibernated session on a disk that does not "
+"exist."
+msgstr "El sistema ya no busca una sesión hibernada en un disco que no existe."
+
+#: app/stepview.cpp:285
+#, kde-format
+msgctxt "@info"
+msgid "The partition of %1 was not found. Check whether its disk is connected."
+msgstr ""
+"No se encontró la partición de %1. Compruebe si su disco está conectado."
+
+#: app/stepview.cpp:288
+#, kde-format
+msgctxt "@info"
+msgid "The current list is saved first, and the repair can be undone later."
+msgstr ""
+"Primero se guarda la lista actual, y la reparación se puede deshacer después."
+
+#: app/stepview.cpp:295
+#, kde-format
+msgctxt "@label:listbox %1 is a place on the disk"
+msgid "Partition for %1:"
+msgstr "Partición para %1:"
+
+#: app/stepview.cpp:301
+#, kde-format
+msgctxt "@item:inlistbox no partition chosen yet"
+msgid "I do not know"
+msgstr "No lo sé"
+
+#: app/stepview.cpp:306
+#, kde-format
+msgctxt "@item:inlistbox partition, names of files in it"
+msgid "%1, with %2"
+msgstr "%1, con %2"
+
+#: app/stepview.cpp:322
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The program that starts the system is installed again in the startup "
+"partition %1. What belongs to other systems is kept."
+msgstr ""
+"El programa que inicia el sistema se instala de nuevo en la partición de "
+"arranque %1. Lo que pertenece a otros sistemas se conserva."
+
+#: app/stepview.cpp:325
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The program that starts the system is installed again at the beginning of "
+"this disk: %1. The partitions are not changed. If another system is started "
+"from there, it will be started by the new menu."
+msgstr ""
+"El programa que inicia el sistema se instala de nuevo al principio de este "
+"disco: %1. Las particiones no se modifican. Si otro sistema se inicia desde "
+"ahí, lo iniciará el nuevo menú."
+
+#: app/stepview.cpp:326
+#, kde-format
+msgctxt "@item disk model or device (size)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: app/stepview.cpp:328
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The startup menu is created again, with Windows and the other systems found "
+"on the disks."
+msgstr ""
+"El menú de arranque se crea de nuevo, con Windows y los demás sistemas "
+"encontrados en los discos."
+
+#: app/stepview.cpp:329
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is created again, with the systems found on the disks."
+msgstr ""
+"El menú de arranque se crea de nuevo, con los sistemas encontrados en los "
+"discos."
+
+#: app/stepview.cpp:331
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of systems of the computer is checked, and this one is included if "
+"it is missing."
+msgstr "Se revisa la lista de sistemas del equipo, y este se incluye si falta."
+
+#: app/stepview.cpp:334
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The USB drive was started in BIOS mode, and this system uses UEFI. The "
+"system will be installed in the place that the computer tries when it has "
+"nothing else in its list. It may be necessary to choose the disk in the "
+"startup menu of the computer."
+msgstr ""
+"La memoria USB se inició en modo BIOS, y este sistema usa UEFI. El sistema "
+"se instalará en el lugar que el equipo prueba cuando no tiene nada más en su "
+"lista. Puede ser necesario elegir el disco en el menú de arranque del equipo."
+
+#: app/stepview.cpp:336
+#, kde-format
+msgctxt "@info"
+msgid "The current files are saved first, and the repair can be undone later."
+msgstr ""
+"Primero se guardan los archivos actuales, y la reparación se puede deshacer "
+"después."
+
+#: app/stepview.cpp:343
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&Startup partition:"
+msgstr "Partición de a&rranque:"
+
+#: app/stepview.cpp:349
+#, kde-format
+msgctxt "@item:inlistbox partition"
+msgid "%1, with Windows"
+msgstr "%1, con Windows"
+
+#: app/stepview.cpp:359
+#, kde-format
+msgctxt "@option:check"
+msgid "I could not start the USB drive in UEFI mode. Repair without it"
+msgstr "No pude iniciar la memoria USB en modo UEFI. Reparar sin ese modo"
+
+#: app/stepview.cpp:376
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The key that was in the part without encryption is taken away from there, "
+"and the password will be asked every time."
+msgstr ""
+"La clave que estaba en la parte sin cifrar se retira de ahí, y la contraseña "
+"se pedirá siempre."
+
+#: app/stepview.cpp:378
+#, kde-format
+msgctxt "@info"
+msgid ""
+"No key is used after the password: the computer will ask it more than once "
+"each time that it starts."
+msgstr ""
+"No se usa ninguna clave después de la contraseña: el equipo la pedirá más de "
+"una vez cada vez que se encienda."
+
+#: app/stepview.cpp:380
+#, kde-format
+msgctxt "@info"
+msgid "The instructions to open the disk are corrected."
+msgstr "Se corrigen las instrucciones para abrir el disco."
+
+#: app/stepview.cpp:383
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A key is registered in the disk, so that the password is asked only once. "
+"Your password stays the same."
+msgstr ""
+"Se registra una clave en el disco para que la contraseña se pida una sola "
+"vez. Su contraseña sigue siendo la misma."
+
+#: app/stepview.cpp:386
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Your password gets a kind of protection that the startup menu understands. "
+"It stays the same, but it becomes easier to discover for someone who has the "
+"disk and tries many. You will be asked before."
+msgstr ""
+"Su contraseña recibe un tipo de protección que el menú de arranque entiende. "
+"Sigue siendo la misma, pero es más fácil de descubrir para quien tenga el "
+"disco y pruebe muchas. Se le preguntará antes."
+
+#: app/stepview.cpp:389
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is configured to open the encrypted disk."
+msgstr "El menú de arranque se configura para abrir el disco cifrado."
+
+#: app/stepview.cpp:392
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The program that opens the disk is installed again. A connection to the "
+"Internet is needed."
+msgstr ""
+"Se instala de nuevo el programa que abre el disco. Se necesita conexión a "
+"Internet."
+
+#: app/stepview.cpp:395
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Before that, a safety copy of what protects the disk is saved to a USB "
+"drive. Keep it in a safe place: together with an old password, it opens the "
+"disk even after the password is changed."
+msgstr ""
+"Antes se guarda en una memoria USB una copia de seguridad de lo que protege "
+"el disco. Guárdela en un lugar seguro: junto con una contraseña antigua, "
+"abre el disco incluso después de cambiar la contraseña."
+
+#: app/stepview.cpp:398
+#, kde-format
+msgctxt "@info"
+msgid "The current settings are saved first, and can be put back later."
+msgstr ""
+"Primero se guarda la configuración actual, y se puede recuperar después."
+
+#: app/stepview.cpp:402
+#, kde-format
+msgctxt "@info"
+msgid "The encrypted disk of %1 was not found. Check whether it is connected."
+msgstr "No se encontró el disco cifrado de %1. Compruebe si está conectado."
+
+#: app/stepview.cpp:407
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&USB drive for the safety copy:"
+msgstr "&Memoria USB para la copia de seguridad:"
+
+#: app/stepview.cpp:411
+#, kde-format
+msgctxt "@item:inlistbox no disk chosen yet"
+msgid "Choose…"
+msgstr "Elija…"
+
+#: app/stepview.cpp:430
+#, kde-format
+msgctxt "@option:check"
+msgid ""
+"Do not register a key. The password will be asked more than once at every "
+"start"
+msgstr ""
+"No registrar una clave. La contraseña se pedirá más de una vez cada vez que "
+"se encienda el equipo"
+
+#: app/texts.cpp:27
+#, kde-format
+msgctxt "@item place on the disk"
+msgid "main system area"
+msgstr "área principal del sistema"
+
+#: app/texts.cpp:30
+#, kde-format
+msgctxt "@item place on the disk"
+msgid "personal files"
+msgstr "archivos personales"
+
+#: app/texts.cpp:33
+#, kde-format
+msgctxt "@item place on the disk"
+msgid "startup files (%1)"
+msgstr "archivos de arranque (%1)"
+
+#: app/texts.cpp:60
+#, kde-format
+msgctxt "@info"
+msgid "The disk reports that it is healthy."
+msgstr "El disco informa de que está en buen estado."
+
+#: app/texts.cpp:63
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk reports that it is about to fail. Copy your files to another disk "
+"before anything else."
+msgstr ""
+"El disco informa de que está a punto de fallar. Copie sus archivos a otro "
+"disco antes de hacer cualquier otra cosa."
+
+#: app/texts.cpp:66
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk has areas that it can no longer read. Copy your files to another "
+"disk before anything else."
+msgstr ""
+"El disco tiene zonas que ya no puede leer. Copie sus archivos a otro disco "
+"antes de hacer cualquier otra cosa."
+
+#: app/texts.cpp:68
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk does not report its health. This is common in USB adapters and "
+"virtual machines."
+msgstr ""
+"El disco no informa de su estado. Es habitual en adaptadores USB y máquinas "
+"virtuales."
+
+#: app/texts.cpp:74
+#, kde-format
+msgctxt "@info"
+msgid "The system is not hibernated."
+msgstr "El sistema no está hibernado."
+
+#: app/texts.cpp:77
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system is hibernated, with your session saved. Changing the disk now "
+"would damage it. Start the computer normally and shut it down completely."
+msgstr ""
+"El sistema está hibernado, con su sesión guardada. Modificar el disco ahora "
+"lo dañaría. Inicie el equipo normalmente y apáguelo por completo."
+
+#: app/texts.cpp:80
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The swap space is encrypted, so it is not possible to know whether the "
+"system is hibernated."
+msgstr ""
+"El espacio de intercambio está cifrado, así que no es posible saber si el "
+"sistema está hibernado."
+
+#: app/texts.cpp:82 app/texts.cpp:142
+#, kde-format
+msgctxt "@info"
+msgid "The system could not be read."
+msgstr "No se pudo leer el sistema."
+
+#: app/texts.cpp:88
+#, kde-format
+msgctxt "@info"
+msgid "The organization of the files on the disk is correct."
+msgstr "La organización de los archivos en el disco es correcta."
+
+#: app/texts.cpp:91
+#, kde-format
+msgctxt "@info"
+msgid "There are errors that can be corrected safely in: %1."
+msgstr "Hay errores que se pueden corregir con seguridad en: %1."
+
+#: app/texts.cpp:94
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There are serious errors in: %1. Copy your files to another disk before "
+"repairing."
+msgstr ""
+"Hay errores graves en: %1. Copie sus archivos a otro disco antes de reparar."
+
+#: app/texts.cpp:96
+#, kde-format
+msgctxt "@info"
+msgid "It was not possible to check the organization of the files."
+msgstr "No fue posible comprobar la organización de los archivos."
+
+#: app/texts.cpp:102
+#, kde-format
+msgctxt "@info"
+msgid "There is enough free space for the system to work and be updated."
+msgstr ""
+"Hay suficiente espacio libre para que el sistema funcione y se actualice."
+
+#: app/texts.cpp:110
+#, kde-format
+msgctxt "@item place on the disk (free space)"
+msgid "%1 (%2 free)"
+msgstr "%1 (%2 libres)"
+
+#: app/texts.cpp:112
+#, kde-format
+msgctxt "@info"
+msgid "There is almost no free space in: %1."
+msgstr "Casi no hay espacio libre en: %1."
+
+#: app/texts.cpp:114
+#, kde-format
+msgctxt "@info"
+msgid "Part of the system could not be opened to measure the free space."
+msgstr "No se pudo abrir una parte del sistema para medir el espacio libre."
+
+#: app/texts.cpp:120
+#, kde-format
+msgctxt "@info"
+msgid "The system finds all the disks that it uses when it starts."
+msgstr "El sistema encuentra todos los discos que usa al iniciarse."
+
+#: app/texts.cpp:131
+#, kde-format
+msgctxt "@info"
+msgid ""
+"When it starts, the system looks for a disk that does not exist or is not "
+"connected, for: %1."
+msgstr ""
+"Al iniciarse, el sistema busca un disco que no existe o no está conectado, "
+"para: %1."
+
+#: app/texts.cpp:134
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of disks that the system uses when it starts is missing or "
+"incomplete."
+msgstr ""
+"La lista de discos que el sistema usa al iniciarse falta o está incompleta."
+
+#: app/texts.cpp:137
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of disks that the system uses when it starts has invalid lines."
+msgstr ""
+"La lista de discos que el sistema usa al iniciarse tiene líneas no válidas."
+
+#: app/texts.cpp:140
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Two connected disks have the same identification, perhaps because one is a "
+"copy of the other. Disconnect one of them and examine again."
+msgstr ""
+"Dos discos conectados tienen la misma identificación, quizá porque uno es "
+"una copia del otro. Desconecte uno de ellos y examine otra vez."
+
+#: app/texts.cpp:148
+#, kde-format
+msgctxt "@info"
+msgid "No installation or update was left unfinished."
+msgstr "Ninguna instalación o actualización quedó a medias."
+
+#: app/texts.cpp:151
+#, kde-format
+msgctxt "@info"
+msgid "An installation or update was interrupted before it finished."
+msgstr "Una instalación o actualización se interrumpió antes de terminar."
+
+#: app/texts.cpp:153
+#, kde-format
+msgctxt "@info"
+msgid "The list of installed programs could not be read."
+msgstr "No se pudo leer la lista de programas instalados."
+
+#: app/texts.cpp:159
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system are present."
+msgstr "Los archivos que inician el sistema están presentes."
+
+#: app/texts.cpp:162
+#, kde-format
+msgctxt "@info"
+msgid "The core of the system, which starts everything else, is missing."
+msgstr "Falta el núcleo del sistema, que inicia todo lo demás."
+
+#: app/texts.cpp:165
+#, kde-format
+msgctxt "@info"
+msgid "Some of the files that start the system are missing."
+msgstr "Faltan algunos de los archivos que inician el sistema."
+
+#: app/texts.cpp:167
+#, kde-format
+msgctxt "@info"
+msgid "The folder with the files that start the system could not be opened."
+msgstr "No se pudo abrir la carpeta con los archivos que inician el sistema."
+
+#: app/texts.cpp:173
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is installed and belongs to this system."
+msgstr "El menú de arranque está instalado y pertenece a este sistema."
+
+#: app/texts.cpp:176
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is missing or damaged."
+msgstr "El menú de arranque falta o está dañado."
+
+#: app/texts.cpp:179
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu points to a disk that is not this system's."
+msgstr "El menú de arranque apunta a un disco que no es el de este sistema."
+
+#: app/texts.cpp:182
+#, kde-format
+msgctxt "@info"
+msgid "The program that shows the startup menu is not installed on the disk."
+msgstr ""
+"El programa que muestra el menú de arranque no está instalado en el disco."
+
+#: app/texts.cpp:184
+#, kde-format
+msgctxt "@info"
+msgid "The startup files could not be read."
+msgstr "No se pudieron leer los archivos de arranque."
+
+#: app/texts.cpp:190
+#, kde-format
+msgctxt "@info"
+msgid "The computer knows how to start this system."
+msgstr "El equipo sabe cómo iniciar este sistema."
+
+#: app/texts.cpp:193
+#, kde-format
+msgctxt "@info"
+msgid "The computer has no record of this system, so it may not start it."
+msgstr ""
+"El equipo no tiene registrado este sistema, así que puede no iniciarlo."
+
+#: app/texts.cpp:196
+#, kde-format
+msgctxt "@info"
+msgid "The computer's record of this system is disabled."
+msgstr "El registro de este sistema en el equipo está desactivado."
+
+#: app/texts.cpp:199
+#, kde-format
+msgctxt "@info"
+msgid "The computer starts Windows directly, without showing the startup menu."
+msgstr ""
+"El equipo inicia Windows directamente, sin mostrar el menú de arranque."
+
+#: app/texts.cpp:202
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The USB drive was started in BIOS mode, but this system uses UEFI. To check "
+"this, restart and choose the USB drive option that mentions UEFI."
+msgstr ""
+"La memoria USB se inició en modo BIOS, pero este sistema usa UEFI. Para "
+"comprobar esto, reinicie y elija la opción de la memoria USB que menciona "
+"UEFI."
+
+#: app/texts.cpp:204
+#, kde-format
+msgctxt "@info"
+msgid "The computer's list of systems could not be read."
+msgstr "No se pudo leer la lista de sistemas del equipo."
+
+#: app/texts.cpp:210
+#, kde-format
+msgctxt "@info"
+msgid "Windows is in the startup menu."
+msgstr "Windows está en el menú de arranque."
+
+#: app/texts.cpp:213
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Windows is installed on this computer, but it is not in the startup menu."
+msgstr ""
+"Windows está instalado en este equipo, pero no está en el menú de arranque."
+
+#: app/texts.cpp:215
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu could not be read."
+msgstr "No se pudo leer el menú de arranque."
+
+#: app/texts.cpp:222
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Encryption of the disk"
+msgstr "Cifrado del disco"
+
+#: app/texts.cpp:223
+#, kde-format
+msgctxt "@info"
+msgid "The disk is encrypted, and what protects it is in order."
+msgstr "El disco está cifrado, y lo que lo protege está en orden."
+
+#: app/texts.cpp:223
+#, kde-format
+msgctxt "@info"
+msgid "What protects the encrypted disk could not be read."
+msgstr "No se pudo leer lo que protege el disco cifrado."
+
+#: app/texts.cpp:226
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Settings of the encrypted disk"
+msgstr "Configuración del disco cifrado"
+
+#: app/texts.cpp:228
+#, kde-format
+msgctxt "@info"
+msgid "The system knows which disk to open and how."
+msgstr "El sistema sabe qué disco abrir y cómo."
+
+#: app/texts.cpp:231
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system has no instructions to open its encrypted disk when it starts."
+msgstr ""
+"El sistema no tiene instrucciones para abrir su disco cifrado al iniciarse."
+
+#: app/texts.cpp:234
+#, kde-format
+msgctxt "@info"
+msgid ""
+"When it starts, the system looks for an encrypted disk that does not exist "
+"or is not connected, for: %1."
+msgstr ""
+"Al iniciarse, el sistema busca un disco cifrado que no existe o no está "
+"conectado, para: %1."
+
+#: app/texts.cpp:237
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The instructions to open the encrypted disk use a name that the rest of the "
+"system does not know."
+msgstr ""
+"Las instrucciones para abrir el disco cifrado usan un nombre que el resto "
+"del sistema no conoce."
+
+#: app/texts.cpp:240
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The instructions to open the encrypted disk contradict each other: the "
+"system accepts the password and then looks for a key that does not exist."
+msgstr ""
+"Las instrucciones para abrir el disco cifrado se contradicen: el sistema "
+"acepta la contraseña y luego busca una clave que no existe."
+
+#: app/texts.cpp:242
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A key that opens the disk is in the part that is not encrypted. Whoever "
+"takes this computer can open the disk without the password."
+msgstr ""
+"Una clave que abre el disco está en la parte sin cifrar. Quien se lleve este "
+"equipo puede abrir el disco sin la contraseña."
+
+#: app/texts.cpp:245
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Opening the disk when the system starts"
+msgstr "Apertura del disco al iniciar"
+
+#: app/texts.cpp:247
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system can open the encrypted disk."
+msgstr "Los archivos que inician el sistema pueden abrir el disco cifrado."
+
+#: app/texts.cpp:250
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The program that opens the encrypted disk when the system starts is missing."
+msgstr ""
+"Falta el programa que abre el disco cifrado cuando se inicia el sistema."
+
+#: app/texts.cpp:253
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system cannot open the encrypted disk."
+msgstr "Los archivos que inician el sistema no pueden abrir el disco cifrado."
+
+#: app/texts.cpp:256
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files that start the system do not have the key of the encrypted disk."
+msgstr ""
+"A los archivos que inician el sistema les falta la clave del disco cifrado."
+
+#: app/texts.cpp:259
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files that start the system are older than the settings of the encrypted "
+"disk."
+msgstr ""
+"Los archivos que inician el sistema son más antiguos que la configuración "
+"del disco cifrado."
+
+#: app/texts.cpp:261
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system could not be read."
+msgstr "No se pudieron leer los archivos que inician el sistema."
+
+#: app/texts.cpp:264
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Key used after the password"
+msgstr "Clave usada después de la contraseña"
+
+#: app/texts.cpp:266
+#, kde-format
+msgctxt "@info"
+msgid "The key works, so the password is asked only once."
+msgstr "La clave funciona, por eso la contraseña se pide una sola vez."
+
+#: app/texts.cpp:269
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The key was erased, for: %1. The computer accepts the password and stops "
+"before starting the system."
+msgstr ""
+"La clave se borró, para: %1. El equipo acepta la contraseña y se detiene "
+"antes de iniciar el sistema."
+
+#: app/texts.cpp:272
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The key no longer opens the disk, for: %1. The computer accepts the password "
+"and stops before starting the system."
+msgstr ""
+"La clave ya no abre el disco, para: %1. El equipo acepta la contraseña y se "
+"detiene antes de iniciar el sistema."
+
+#: app/texts.cpp:274
+#, kde-format
+msgctxt "@info"
+msgid "The key could not be tested."
+msgstr "No se pudo probar la clave."
+
+#: app/texts.cpp:276
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Password in the startup menu"
+msgstr "Contraseña en el menú de arranque"
+
+#: app/texts.cpp:278
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu can open the encrypted disk."
+msgstr "El menú de arranque puede abrir el disco cifrado."
+
+#: app/texts.cpp:281
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The startup menu can open the encrypted disk. If it refuses the right "
+"password, the reason is the keyboard: at that moment it works as an American "
+"one, and some symbols and accents of your password are on other keys."
+msgstr ""
+"El menú de arranque puede abrir el disco cifrado. Si rechaza la contraseña "
+"correcta, el motivo es el teclado: en ese momento funciona como uno "
+"estadounidense, y algunos símbolos y acentos de su contraseña están en otras "
+"teclas."
+
+#: app/texts.cpp:284
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is not configured to open the encrypted disk."
+msgstr "El menú de arranque no está configurado para abrir el disco cifrado."
+
+#: app/texts.cpp:286
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The password is protected in a way that the startup menu does not "
+"understand, so it refuses even the right password."
+msgstr ""
+"La contraseña está protegida de una forma que el menú de arranque no "
+"entiende, así que rechaza incluso la contraseña correcta."
+
+#: app/texts.cpp:295
+#, kde-format
+msgctxt ""
+"state of this translation. Write “reviewed” only after a native speaker "
+"checks the warnings about losing data; until then, write “pending”"
+msgid "pending"
+msgstr "pending"
+
+#: app/texts.cpp:306
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This translation was not checked by a native speaker yet. The most important "
+"warnings appear in English too."
+msgstr ""
+"Un hablante nativo todavía no revisó esta traducción. Los avisos más "
+"importantes aparecen también en inglés."
+
+#: app/texts.cpp:339
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Disk health"
+msgstr "Estado del disco"
+
+#: app/texts.cpp:342
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Hibernation"
+msgstr "Hibernación"
+
+#: app/texts.cpp:345
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Organization of the files"
+msgstr "Organización de los archivos"
+
+#: app/texts.cpp:348
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Free space"
+msgstr "Espacio libre"
+
+#: app/texts.cpp:351
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Disks used by the system"
+msgstr "Discos que usa el sistema"
+
+#: app/texts.cpp:354
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Installed programs"
+msgstr "Programas instalados"
+
+#: app/texts.cpp:357
+#, kde-format
+msgctxt "@title what was examined"
+msgid "System startup files"
+msgstr "Archivos de arranque del sistema"
+
+#: app/texts.cpp:360
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Startup menu"
+msgstr "Menú de arranque"
+
+#: app/texts.cpp:363
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Computer's list of systems"
+msgstr "Lista de sistemas del equipo"
+
+#: app/texts.cpp:366
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Windows"
+msgstr "Windows"
+
+#: app/texts.cpp:377
+#, kde-format
+msgctxt "@info result of a check"
+msgid "All right"
+msgstr "Todo bien"
+
+#: app/texts.cpp:380
+#, kde-format
+msgctxt "@info result of a check"
+msgid "Problem found"
+msgstr "Problema encontrado"
+
+#: app/texts.cpp:382
+#, kde-format
+msgctxt "@info result of a check"
+msgid "Could not be checked"
+msgstr "No se pudo comprobar"
+
+#: app/texts.cpp:396
+#, kde-format
+msgctxt "@info"
+msgid "The disk is encrypted: its password will be asked."
+msgstr "El disco está cifrado: se pedirá su contraseña."
+
+#: app/texts.cpp:399
+#, kde-format
+msgctxt "@info"
+msgid "Disks organized with LVM are not supported yet."
+msgstr "Los discos organizados con LVM aún no se admiten."
+
+#: app/texts.cpp:402
+#, kde-format
+msgctxt "@info"
+msgid "Disks combined with RAID are not supported yet."
+msgstr "Los discos combinados con RAID aún no se admiten."
+
+#: app/texts.cpp:405
+#, kde-format
+msgctxt "@info"
+msgid "This disk format (Btrfs, XFS or another) is not supported yet."
+msgstr "Este formato de disco (Btrfs, XFS u otro) aún no se admite."
+
+#: app/texts.cpp:408
+#, kde-format
+msgctxt "@info"
+msgid "This system or version is not supported yet."
+msgstr "Este sistema o esta versión aún no se admite."
+
+#: app/texts.cpp:410
+#, kde-format
+msgctxt "@info"
+msgid "The way this system is divided on the disk is not supported yet."
+msgstr ""
+"La forma en que este sistema está dividido en el disco aún no se admite."
+
+#: app/texts.cpp:416
+#, kde-format
+msgctxt "@info"
+msgid "This program only works from the Br OS USB drive."
+msgstr "Este programa solo funciona desde la memoria USB de Br OS."
+
+#: app/texts.cpp:419
+#, kde-format
+msgctxt "@info"
+msgid "Permission to examine the disks was not granted."
+msgstr "No se concedió permiso para examinar los discos."
+
+#: app/texts.cpp:422
+#, kde-format
+msgctxt "@info"
+msgid "Another copy of this program is already open. Close it and try again."
+msgstr ""
+"Ya hay otra copia de este programa abierta. Ciérrela e inténtelo de nuevo."
+
+#: app/texts.cpp:425
+#, kde-format
+msgctxt "@info"
+msgid "The examination was cancelled. Nothing was changed."
+msgstr "El examen se canceló. No se modificó nada."
+
+#: app/texts.cpp:428
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system was not found any more. Check whether the disk is still connected."
+msgstr "Ya no se encuentra el sistema. Compruebe si el disco sigue conectado."
+
+#: app/texts.cpp:431
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk of this system is in use. Close the windows and programs that use "
+"it and try again."
+msgstr ""
+"El disco de este sistema está en uso. Cierre las ventanas y los programas "
+"que lo usan e inténtelo de nuevo."
+
+#: app/texts.cpp:434
+#, kde-format
+msgctxt "@info"
+msgid "No personal folder was found in this system."
+msgstr "No se encontró ninguna carpeta personal en este sistema."
+
+#: app/texts.cpp:437
+#, kde-format
+msgctxt "@info"
+msgid "The disks changed since the last step. Go back and choose again."
+msgstr ""
+"Los discos cambiaron desde el último paso. Vuelva atrás y elija de nuevo."
+
+#: app/texts.cpp:440
+#, kde-format
+msgctxt "@info"
+msgid "The destination disk is full. The copy was not completed."
+msgstr "El disco de destino está lleno. La copia no se completó."
+
+#: app/texts.cpp:443
+#, kde-format
+msgctxt "@info"
+msgid ""
+"It is not possible to write to the destination disk. If it was used in "
+"Windows, connect it there, choose “Safely Remove Hardware” and try again."
+msgstr ""
+"No es posible escribir en el disco de destino. Si se usó en Windows, "
+"conéctelo allí, elija «Quitar hardware de forma segura» e inténtelo de nuevo."
+
+#: app/texts.cpp:446
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The destination disk is damaged and does not accept new files. This may "
+"happen when it is unplugged during a copy. Use another disk, or have this "
+"one checked for errors, for example in Windows, and try again."
+msgstr ""
+"El disco de destino está dañado y no acepta archivos nuevos. Puede ocurrir "
+"cuando se desconecta durante una copia. Use otro disco, o haga que revisen "
+"los errores de este, por ejemplo en Windows, e inténtelo de nuevo."
+
+#: app/texts.cpp:449
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system is hibernated, and changing the disk now would damage files. "
+"Start it normally and shut it down completely first."
+msgstr ""
+"El sistema está hibernado, y modificar el disco ahora dañaría archivos. "
+"Primero inícielo normalmente y apáguelo por completo."
+
+#: app/texts.cpp:452
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files could not be saved before the repair, so nothing was repaired."
+msgstr ""
+"No se pudieron guardar los archivos antes de la reparación, así que no se "
+"reparó nada."
+
+#: app/texts.cpp:455
+#, kde-format
+msgctxt "@info"
+msgid "The repair did not work, and everything was put back as it was before."
+msgstr "La reparación no funcionó, y todo se dejó como estaba antes."
+
+#: app/texts.cpp:458
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The repair was interrupted, and part of what it wrote may be incomplete. "
+"Repair again or, if it is offered, use “Undo the Last Repair”."
+msgstr ""
+"La reparación se interrumpió, y parte de lo que escribió puede estar "
+"incompleto. Repare otra vez o, si se ofrece, use «Deshacer la última "
+"reparación»."
+
+#: app/texts.cpp:461
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system was used or updated after the repair, and putting the old files "
+"back could keep it from starting. Nothing was changed."
+msgstr ""
+"El sistema se usó o se actualizó después de la reparación, y recuperar los "
+"archivos antiguos podría impedir que se inicie. No se modificó nada."
+
+#: app/texts.cpp:464
+#, kde-format
+msgctxt "@info"
+msgid "The repair could not be undone."
+msgstr "No se pudo deshacer la reparación."
+
+#: app/texts.cpp:467
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The encrypted disk could not be opened, for a reason other than the password."
+msgstr ""
+"No se pudo abrir el disco cifrado, por un motivo que no es la contraseña."
+
+#: app/texts.cpp:470
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The copy stopped before the end. Check whether the destination disk is still "
+"connected and try again: the copy continues from where it stopped."
+msgstr ""
+"La copia se detuvo antes del final. Compruebe si el disco de destino sigue "
+"conectado e inténtelo de nuevo: la copia continúa desde donde se detuvo."
+
+#: app/texts.cpp:472
+#, kde-format
+msgctxt "@info"
+msgid "The disks could not be examined. Nothing was changed."
+msgstr "No se pudieron examinar los discos. No se modificó nada."
+
+#: app/texts.cpp:478
+#, kde-format
+msgctxt "@info:progress"
+msgid "Opening the encrypted disk. This may take a few seconds…"
+msgstr "Abriendo el disco cifrado. Puede tardar unos segundos…"
+
+#: app/texts.cpp:481
+#, kde-format
+msgctxt "@info:progress"
+msgid "Repairing the opening of the encrypted disk…"
+msgstr "Reparando la apertura del disco cifrado…"
+
+#: app/texts.cpp:484
+#, kde-format
+msgctxt "@info:progress"
+msgid "Saving the safety copy to the USB drive. Do not remove it yet…"
+msgstr ""
+"Guardando la copia de seguridad en la memoria USB. No la retire todavía…"
+
+#: app/texts.cpp:487
+#, kde-format
+msgctxt "@info:progress"
+msgid "Changing the password…"
+msgstr "Cambiando la contraseña…"
+
+#: app/texts.cpp:490
+#, kde-format
+msgctxt "@info:progress"
+msgid "Forgetting the hibernated session…"
+msgstr "Descartando la sesión hibernada…"
+
+#: app/texts.cpp:493
+#, kde-format
+msgctxt "@info:progress"
+msgid "Correcting errors in: %1. On large disks this may take several minutes…"
+msgstr ""
+"Corrigiendo errores en: %1. En discos grandes puede tardar varios minutos…"
+
+#: app/texts.cpp:496
+#, kde-format
+msgctxt "@info:progress"
+msgid "Freeing space…"
+msgstr "Liberando espacio…"
+
+#: app/texts.cpp:499
+#, kde-format
+msgctxt "@info:progress"
+msgid "Removing old versions of the core of the system…"
+msgstr "Quitando versiones antiguas del núcleo del sistema…"
+
+#: app/texts.cpp:502
+#, kde-format
+msgctxt "@info:progress"
+msgid "Correcting the list of disks…"
+msgstr "Corrigiendo la lista de discos…"
+
+#: app/texts.cpp:505
+#, kde-format
+msgctxt "@info:progress"
+msgid "Finishing the installation of programs. This may take many minutes…"
+msgstr "Terminando la instalación de programas. Puede tardar muchos minutos…"
+
+#: app/texts.cpp:508
+#, kde-format
+msgctxt "@info:progress"
+msgid "Checking whether anything is missing…"
+msgstr "Comprobando si falta algo…"
+
+#: app/texts.cpp:511
+#, kde-format
+msgctxt "@info:progress"
+msgid "Getting the list of available programs from the Internet…"
+msgstr "Obteniendo de Internet la lista de programas disponibles…"
+
+#: app/texts.cpp:514
+#, kde-format
+msgctxt "@info:progress %2 is a size"
+msgid "Downloading %1 file (%2)…"
+msgid_plural "Downloading %1 files (%2)…"
+msgstr[0] "Descargando %1 archivo (%2)…"
+msgstr[1] "Descargando %1 archivos (%2)…"
+
+#: app/texts.cpp:517
+#, kde-format
+msgctxt "@info:progress"
+msgid "Installing what was missing. This may take many minutes…"
+msgstr "Instalando lo que faltaba. Puede tardar muchos minutos…"
+
+#: app/texts.cpp:520
+#, kde-format
+msgctxt "@info:progress %1 of %2 versions of the kernel"
+msgid "Creating the files that start the system (%1 of %2)…"
+msgstr "Creando los archivos que inician el sistema (%1 de %2)…"
+
+#: app/texts.cpp:523
+#, kde-format
+msgctxt "@info:progress"
+msgid ""
+"Checking the organization of the files. On large disks this may take several "
+"minutes…"
+msgstr ""
+"Comprobando la organización de los archivos. En discos grandes puede tardar "
+"varios minutos…"
+
+#: app/texts.cpp:526
+#, kde-format
+msgctxt "@info:progress"
+msgid "Looking for personal folders and external disks…"
+msgstr "Buscando carpetas personales y discos externos…"
+
+#: app/texts.cpp:529
+#, kde-format
+msgctxt "@info:progress"
+msgid "Measuring the files. This may take a few minutes…"
+msgstr "Midiendo los archivos. Puede tardar unos minutos…"
+
+#: app/texts.cpp:532
+#, kde-format
+msgctxt "@info:progress"
+msgid "Saving the files that will be changed…"
+msgstr "Guardando los archivos que se van a modificar…"
+
+#: app/texts.cpp:535
+#, kde-format
+msgctxt "@info:progress"
+msgid "Installing the program that starts the system…"
+msgstr "Instalando el programa que inicia el sistema…"
+
+#: app/texts.cpp:538
+#, kde-format
+msgctxt "@info:progress"
+msgid "Creating the startup menu and looking for other systems…"
+msgstr "Creando el menú de arranque y buscando otros sistemas…"
+
+#: app/texts.cpp:541
+#, kde-format
+msgctxt "@info:progress"
+msgid "Checking the list of systems of the computer…"
+msgstr "Revisando la lista de sistemas del equipo…"
+
+#: app/texts.cpp:544
+#, kde-format
+msgctxt "@info:progress"
+msgid "Finishing and checking what was written…"
+msgstr "Terminando y comprobando lo que se escribió…"
+
+#: app/texts.cpp:547
+#, kde-format
+msgctxt "@info:progress"
+msgid "Putting the files back as they were before…"
+msgstr "Dejando los archivos como estaban antes…"
+
+#: app/texts.cpp:550
+#, kde-format
+msgctxt "@info:progress"
+msgid "Finishing. Do not remove the disk yet…"
+msgstr "Terminando. No retire el disco todavía…"
+
+#: app/texts.cpp:553
+#, kde-format
+msgctxt "@info:progress"
+msgid "Checking the system and its startup…"
+msgstr "Comprobando el sistema y su arranque…"
+
+#: app/texts.cpp:555
+#, kde-format
+msgctxt "@info:progress"
+msgid "Examining the disks…"
+msgstr "Examinando los discos…"
+
+#: app/texts.cpp:562
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Forget the hibernated session"
+msgstr "Descartar la sesión hibernada"
+
+#: app/texts.cpp:565
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Set a new password"
+msgstr "Poner una nueva contraseña"
+
+#: app/texts.cpp:568
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Correct the organization of the files"
+msgstr "Corregir la organización de los archivos"
+
+#: app/texts.cpp:571
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Free space"
+msgstr "Liberar espacio"
+
+#: app/texts.cpp:574
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Correct the list of disks"
+msgstr "Corregir la lista de discos"
+
+#: app/texts.cpp:577
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Create the startup files again"
+msgstr "Crear de nuevo los archivos de arranque"
+
+#: app/texts.cpp:577
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Finish the interrupted update"
+msgstr "Terminar la actualización interrumpida"
+
+#: app/texts.cpp:580
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Repair the opening of the encrypted disk"
+msgstr "Reparar la apertura del disco cifrado"
+
+#: app/texts.cpp:582
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Repair the startup menu"
+msgstr "Reparar el menú de arranque"
+
+#: app/texts.cpp:587
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of systems of the computer could not be changed. If this system "
+"does not start, choose it in the startup menu of the computer."
+msgstr ""
+"No se pudo cambiar la lista de sistemas del equipo. Si este sistema no se "
+"inicia, elíjalo en el menú de arranque del equipo."
+
+#: app/texts.cpp:596
+#, kde-format
+msgctxt "@info %1 are names of files"
+msgid "The safety copy is in the USB drive: %1. Keep it in a safe place."
+msgstr ""
+"La copia de seguridad está en la memoria USB: %1. Guárdela en un lugar "
+"seguro."
+
+#: app/texts.cpp:605
+#, kde-format
+msgctxt "@info name of a repair that did not start"
+msgid "Not done: %1."
+msgstr "No se hizo: %1."
+
+#: app/texts.cpp:609
+#, kde-format
+msgctxt "@info"
+msgid "The hibernated session was forgotten."
+msgstr "La sesión hibernada se descartó."
+
+#: app/texts.cpp:612
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The organization of the files was corrected, including the serious errors. "
+"If a file is missing, look in the folder “lost+found” of the disk."
+msgstr ""
+"Se corrigió la organización de los archivos, incluidos los errores graves. "
+"Si falta un archivo, búsquelo en la carpeta «lost+found» del disco."
+
+#: app/texts.cpp:613
+#, kde-format
+msgctxt "@info"
+msgid "The organization of the files was corrected."
+msgstr "Se corrigió la organización de los archivos."
+
+#: app/texts.cpp:616
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The password was changed, but the account has an expiration date that has "
+"already passed, and it may not be possible to use it."
+msgstr ""
+"La contraseña se cambió, pero la cuenta tiene una fecha de caducidad que ya "
+"pasó, y puede que no sea posible usarla."
+
+#: app/texts.cpp:617
+#, kde-format
+msgctxt "@info"
+msgid "The password was changed."
+msgstr "La contraseña se cambió."
+
+#: app/texts.cpp:620
+#, kde-format
+msgctxt "@info %1 is a size"
+msgid "%1 of space was freed."
+msgstr "Se liberaron %1 de espacio."
+
+#: app/texts.cpp:623
+#, kde-format
+msgctxt "@info"
+msgid "The list of disks was corrected."
+msgstr "Se corrigió la lista de discos."
+
+#: app/texts.cpp:626
+#, kde-format
+msgctxt "@info"
+msgid "The installed programs and the startup files are complete."
+msgstr "Los programas instalados y los archivos de arranque están completos."
+
+#: app/texts.cpp:629
+#, kde-format
+msgctxt "@info"
+msgid "The opening of the encrypted disk was repaired."
+msgstr "Se reparó la apertura del disco cifrado."
+
+#: app/texts.cpp:631
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu was repaired."
+msgstr "Se reparó el menú de arranque."
+
+#: app/texts.cpp:648
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There are errors in: %1 that cannot be corrected safely. Copy your files to "
+"another disk."
+msgstr ""
+"Hay errores en: %1 que no se pueden corregir con seguridad. Copie sus "
+"archivos a otro disco."
+
+#: app/texts.cpp:650
+#, kde-format
+msgctxt "@info"
+msgid "The programs of the installed system reported an error."
+msgstr "Los programas del sistema instalado informaron de un error."
+
+#: app/texts.cpp:650
+#, kde-format
+msgctxt "@info"
+msgid "These programs could not be finished: %1."
+msgstr "Estos programas no se pudieron terminar: %1."
+
+#: app/texts.cpp:652
+#, kde-format
+msgctxt "@info"
+msgid ""
+"It would be necessary to remove programs that the system needs: %1. Nothing "
+"was removed."
+msgstr ""
+"Habría que quitar programas que el sistema necesita: %1. No se quitó nada."
+
+#: app/texts.cpp:654
+#, kde-format
+msgctxt "@info"
+msgid "The removal of programs was refused."
+msgstr "Se rechazó quitar programas."
+
+#: app/texts.cpp:656
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The installed system did not accept the new password. The old one still "
+"works."
+msgstr ""
+"El sistema instalado no aceptó la nueva contraseña. La antigua sigue "
+"funcionando."
+
+#: app/texts.cpp:658
+#, kde-format
+msgctxt "@info"
+msgid "It was cancelled."
+msgstr "Se canceló."
+
+#: app/texts.cpp:660
+#, kde-format
+msgctxt "@info"
+msgid "A program that it needs reported an error."
+msgstr "Un programa que necesita informó de un error."
+
+#: app/texts.cpp:662
+#, kde-format
+msgctxt "@info"
+msgid "There was no connection to the Internet."
+msgstr "No había conexión a Internet."
+
+#: app/texts.cpp:664
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The safety copy could not be saved to the USB drive, so nothing was changed. "
+"Try with another one."
+msgstr ""
+"No se pudo guardar la copia de seguridad en la memoria USB, así que no se "
+"modificó nada. Pruebe con otra."
+
+#: app/texts.cpp:666
+#, kde-format
+msgctxt "@info"
+msgid "The disk did not accept the change. Your password still works."
+msgstr "El disco no aceptó el cambio. Su contraseña sigue funcionando."
+
+#: app/texts.cpp:668
+#, kde-format
+msgctxt "@info"
+msgid ""
+"You chose not to change the protection of the password, so the startup menu "
+"still does not accept it."
+msgstr ""
+"Eligió no cambiar la protección de la contraseña, así que el menú de "
+"arranque sigue sin aceptarla."
+
+#: app/texts.cpp:670
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files that start these versions of the core of the system would still "
+"not open the encrypted disk: %1."
+msgstr ""
+"Los archivos que inician estas versiones del núcleo del sistema aún no "
+"abrirían el disco cifrado: %1."
+
+#: app/texts.cpp:672
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files that start these versions of the core of the system could not be "
+"created: %1."
+msgstr ""
+"No se pudieron crear los archivos que inician estas versiones del núcleo del "
+"sistema: %1."
+
+#: app/texts.cpp:674
+#, kde-format
+msgctxt "@info name of a repair and why it failed"
+msgid "Not completed: %1. %2"
+msgstr "Sin completar: %1. %2"
+
+#: app/texts.cpp:680
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Before changing what protects the disk, a safety copy has to be saved. "
+"Connect a USB drive other than the one you started from, and look again."
+msgstr ""
+"Antes de cambiar lo que protege el disco, hay que guardar una copia de "
+"seguridad. Conecte una memoria USB distinta de la que usó para iniciar y "
+"busque otra vez."
+
+#: app/texts.cpp:683
+#, kde-format
+msgctxt "@info"
+msgid "Choose the USB drive where the safety copy will be saved."
+msgstr "Elija la memoria USB donde se guardará la copia de seguridad."
+
+#: app/texts.cpp:686
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The encrypted disk already has the maximum number of passwords and keys, and "
+"this program does not remove any."
+msgstr ""
+"El disco cifrado ya tiene el número máximo de contraseñas y claves, y este "
+"programa no quita ninguna."
+
+#: app/texts.cpp:689
+#, kde-format
+msgctxt "@info"
+msgid "There is nothing to repair here."
+msgstr "Aquí no hay nada que reparar."
+
+#: app/texts.cpp:692
+#, kde-format
+msgctxt "@info"
+msgid "It depends on another repair that cannot be done now."
+msgstr "Depende de otra reparación que no se puede hacer ahora."
+
+#: app/texts.cpp:695
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The errors are serious, and correcting them may lose files. Copy your files "
+"to another disk first. After that, the advanced mode offers the correction."
+msgstr ""
+"Los errores son graves, y corregirlos puede perder archivos. Copie primero "
+"sus archivos a otro disco. Después, el modo avanzado ofrece la corrección."
+
+#: app/texts.cpp:698
+#, kde-format
+msgctxt "@info"
+msgid "No user account was found in this system."
+msgstr "No se encontró ninguna cuenta de usuario en este sistema."
+
+#: app/texts.cpp:701
+#, kde-format
+msgctxt "@info"
+msgid "Choose who will have a new password."
+msgstr "Elija quién tendrá una nueva contraseña."
+
+#: app/texts.cpp:704
+#, kde-format
+msgctxt "@info"
+msgid "The program that changes passwords is missing in the installed system."
+msgstr "En el sistema instalado falta el programa que cambia las contraseñas."
+
+#: app/texts.cpp:707
+#, kde-format
+msgctxt "@info"
+msgid "Nothing that takes space can be deleted without losing personal files."
+msgstr ""
+"Nada de lo que ocupa espacio se puede borrar sin perder archivos personales."
+
+#: app/texts.cpp:710
+#, kde-format
+msgctxt "@info"
+msgid "Choose at least one item to delete."
+msgstr "Elija al menos un elemento que borrar."
+
+#: app/texts.cpp:713
+#, kde-format
+msgctxt "@info"
+msgid "More than one partition may be the right one. Choose it below."
+msgstr "Más de una partición puede ser la correcta. Elíjala abajo."
+
+#: app/texts.cpp:716
+#, kde-format
+msgctxt "@info"
+msgid "The disk that the system looks for was not found."
+msgstr "No se encontró el disco que busca el sistema."
+
+#: app/texts.cpp:719
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of disks has lines that this program does not understand, and it "
+"does not change them. They have to be corrected by someone who knows the "
+"system."
+msgstr ""
+"La lista de discos tiene líneas que este programa no entiende y que no "
+"modifica. Debe corregirlas alguien que conozca el sistema."
+
+#: app/texts.cpp:722
+#, kde-format
+msgctxt "@info"
+msgid "The programs that install and update the system are missing in it."
+msgstr "En el sistema faltan los programas que lo instalan y actualizan."
+
+#: app/texts.cpp:725
+#, kde-format
+msgctxt "@info"
+msgid "The disk of the system could not be opened for writing."
+msgstr "No se pudo abrir el disco del sistema para escribir."
+
+#: app/texts.cpp:728
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The organization of the files on the disk has serious errors, or could not "
+"be checked, and writing there could make it worse. Copy your files to "
+"another disk."
+msgstr ""
+"La organización de los archivos en el disco tiene errores graves, o no se "
+"pudo comprobar, y escribir ahí podría empeorarla. Copie sus archivos a otro "
+"disco."
+
+#: app/texts.cpp:731
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A partition that the system uses was not found. Check whether its disk is "
+"connected, or correct the list of disks first."
+msgstr ""
+"No se encontró una partición que usa el sistema. Compruebe si su disco está "
+"conectado, o corrija primero la lista de discos."
+
+#: app/texts.cpp:734
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The programs that install the startup menu are missing in the installed "
+"system."
+msgstr ""
+"En el sistema instalado faltan los programas que instalan el menú de "
+"arranque."
+
+#: app/texts.cpp:737
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The installed system has no kernel, its main part, and a new menu would have "
+"nothing to start."
+msgstr ""
+"El sistema instalado no tiene núcleo, su parte principal, y un menú nuevo no "
+"tendría nada que iniciar."
+
+#: app/texts.cpp:740
+#, kde-format
+msgctxt "@info"
+msgid "There is not enough free space on the disk of the system."
+msgstr "No hay suficiente espacio libre en el disco del sistema."
+
+#: app/texts.cpp:743
+#, kde-format
+msgctxt "@info"
+msgid "The startup partition (EFI) of this system was not found."
+msgstr "No se encontró la partición de arranque (EFI) de este sistema."
+
+#: app/texts.cpp:746
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There is more than one startup partition. Choose the one of this system "
+"below."
+msgstr "Hay más de una partición de arranque. Elija abajo la de este sistema."
+
+#: app/texts.cpp:749
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The USB drive was started in BIOS mode, but this system uses UEFI. Restart "
+"the computer and, in its startup menu, choose the option of the USB drive "
+"that mentions UEFI."
+msgstr ""
+"La memoria USB se inició en modo BIOS, pero este sistema usa UEFI. Reinicie "
+"el equipo y, en su menú de arranque, elija la opción de la memoria USB que "
+"menciona UEFI."
+
+#: app/texts.cpp:752
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk has no partition reserved for starting in BIOS mode, and this "
+"program does not create partitions."
+msgstr ""
+"El disco no tiene una partición reservada para iniciar en modo BIOS, y este "
+"programa no crea particiones."
+
+#: app/texts.cpp:755
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There is no room before the first partition of the disk for the startup "
+"program."
+msgstr ""
+"No hay sitio antes de la primera partición del disco para el programa de "
+"arranque."
+
+#: app/texts.cpp:757
+#, kde-format
+msgctxt "@info"
+msgid "The reason could not be identified."
+msgstr "No se pudo identificar el motivo."
+
+#: app/texts.cpp:763
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Correcting serious errors may make files disappear, including personal ones. "
+"Copy your files to another disk before continuing."
+msgstr ""
+"Corregir errores graves puede hacer desaparecer archivos, incluidos los "
+"personales. Copie sus archivos a otro disco antes de continuar."
+
+#: app/texts.cpp:766
+#, kde-format
+msgctxt "@info"
+msgid ""
+"What was open and not saved when the system hibernated will be lost. If the "
+"system still starts, start it instead and shut it down completely."
+msgstr ""
+"Lo que estaba abierto y sin guardar cuando el sistema hibernó se perderá. Si "
+"el sistema aún se inicia, inícielo y apáguelo por completo en lugar de hacer "
+"esto."
+
+#: app/texts.cpp:769
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk shows signs of failure, and writing to it may make it worse. Copy "
+"your files to another disk before repairing."
+msgstr ""
+"El disco muestra señales de fallo, y escribir en él puede empeorarlo. Copie "
+"sus archivos a otro disco antes de reparar."
+
+#: app/texts.cpp:772
+#, kde-format
+msgctxt "@info"
+msgid ""
+"It could not be checked whether the system is hibernated. If it is, changing "
+"the disk may damage files. Continue only if you are sure that it was shut "
+"down."
+msgstr ""
+"No se pudo comprobar si el sistema está hibernado. Si lo está, modificar el "
+"disco puede dañar archivos. Continúe solo si está seguro de que se apagó."
+
+#: app/texts.cpp:780
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid "the name has characters that the destination disk does not accept"
+msgstr "el nombre tiene caracteres que el disco de destino no admite"
+
+#: app/texts.cpp:783
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid ""
+"there is another with the same name, except for capital letters, and the "
+"destination disk accepts only one"
+msgstr ""
+"hay otro con el mismo nombre, salvo por las mayúsculas, y el disco de "
+"destino solo admite uno"
+
+#: app/texts.cpp:786
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid "larger than 4 GiB, the limit of the destination disk"
+msgstr "mayor de 4 GiB, el límite del disco de destino"
+
+#: app/texts.cpp:789
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid "could not be read"
+msgstr "no se pudo leer"
+
+#: app/texts.cpp:791
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid "there was an error, and the copy may be missing or incomplete"
+msgstr "hubo un error, y la copia puede faltar o estar incompleta"
+
+#: app/texts.cpp:796
+#, kde-format
+msgctxt "@item place on the disk"
+msgid "swap space"
+msgstr "espacio de intercambio"
+
+#: app/unlockdialog.cpp:69
+#, kde-format
+msgctxt "@title:window"
+msgid "Encrypted Disk"
+msgstr "Disco cifrado"
+
+#: app/unlockdialog.cpp:85
+#, kde-format
+msgctxt "@action:button"
+msgid "Open the Disk"
+msgstr "Abrir el disco"
+
+#: app/unlockdialog.cpp:101
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&Password:"
+msgstr "&Contraseña:"
+
+#: app/unlockdialog.cpp:116
+#, kde-format
+msgctxt "@info %1 is the name of a keyboard layout"
+msgid "Keyboard in use here: %1."
+msgstr "Teclado en uso aquí: %1."
+
+#: app/unlockdialog.cpp:129
+#, kde-format
+msgctxt "@info %1 is a disk: model, name, size"
+msgid ""
+"Type the password that the computer asks to open this disk when it starts: "
+"%1.\n"
+"For now, the disk is opened only for reading."
+msgstr ""
+"Escriba la contraseña que el equipo pide para abrir este disco al "
+"encenderse: %1.\n"
+"Por ahora, el disco se abre solo para lectura."
+
+#: app/unlockdialog.cpp:130
+#, kde-format
+msgctxt "@info %1 is a folder, %2 is a disk: model, name, size"
+msgid ""
+"This system has another encrypted disk, with another password, for: %1. Type "
+"the password of: %2."
+msgstr ""
+"Este sistema tiene otro disco cifrado, con otra contraseña, para: %1. "
+"Escriba la contraseña de: %2."
+
+#: app/unlockdialog.cpp:131
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk did not open with this password. Check the capital letters and the "
+"keyboard, and try again."
+msgstr ""
+"El disco no se abrió con esta contraseña. Compruebe las mayúsculas y el "
+"teclado e inténtelo de nuevo."

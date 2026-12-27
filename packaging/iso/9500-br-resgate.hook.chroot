@@ -1,0 +1,10 @@
+#!/bin/bash
+#####################################################################
+# Opcional: instala o Br Resgate na ISO sem abrir o chroot à mão.
+# Antes, copie o dist/ para includes.chroot/opt/br-resgate-dist/.
+# Qualquer falha interrompe a geração da ISO.
+#####################################################################
+set -e
+
+bash /opt/br-resgate-dist/deploy.sh
+rm -rf /opt/br-resgate-dist

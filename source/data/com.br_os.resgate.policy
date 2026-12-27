@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Br OS</vendor>
+  <action id="com.br_os.resgate.helper">
+    <description>Examine and repair an installed system</description>
+    <description xml:lang="pt_BR">Examinar e reparar um sistema instalado</description>
+    <description xml:lang="es">Examinar y reparar un sistema instalado</description>
+    <description xml:lang="fr">Examiner et réparer un système installé</description>
+    <description xml:lang="it">Esaminare e riparare un sistema installato</description>
+    <description xml:lang="de">Ein installiertes System untersuchen und reparieren</description>
+    <description xml:lang="id">Periksa dan perbaiki sistem yang terpasang</description>
+    <description xml:lang="ru">Проверка и восстановление установленной системы</description>
+    <description xml:lang="zh_CN">检查并修复已安装的系统</description>
+    <description xml:lang="ja">インストール済みのシステムを検査して修復</description>
+    <description xml:lang="hi">इंस्टॉल किए गए सिस्टम की जाँच और मरम्मत करें</description>
+    <description xml:lang="bn">ইনস্টল করা সিস্টেম পরীক্ষা ও মেরামত করুন</description>
+    <description xml:lang="mr">स्थापित सिस्टीम तपासा आणि दुरुस्त करा</description>
+    <message>Authentication is required to examine the disks of this computer</message>
+    <message xml:lang="pt_BR">É necessário autenticar-se para examinar os discos deste computador</message>
+    <message xml:lang="es">Es necesario autenticarse para examinar los discos de este equipo</message>
+    <message xml:lang="fr">Une authentification est nécessaire pour examiner les disques de cet ordinateur</message>
+    <message xml:lang="it">È necessario autenticarsi per esaminare i dischi di questo computer</message>
+    <message xml:lang="de">Zum Untersuchen der Festplatten dieses Computers ist eine Anmeldung erforderlich</message>
+    <message xml:lang="id">Autentikasi diperlukan untuk memeriksa disk komputer ini</message>
+    <message xml:lang="ru">Для проверки дисков этого компьютера требуется аутентификация</message>
+    <message xml:lang="zh_CN">检查这台计算机的磁盘需要身份验证</message>
+    <message xml:lang="ja">このコンピューターのディスクを検査するには認証が必要です</message>
+    <message xml:lang="hi">इस कंप्यूटर की डिस्क की जाँच के लिए प्रमाणीकरण आवश्यक है</message>
+    <message xml:lang="bn">এই কম্পিউটারের ডিস্ক পরীক্ষা করতে প্রমাণীকরণ প্রয়োজন</message>
+    <message xml:lang="mr">या संगणकाच्या डिस्क तपासण्यासाठी प्रमाणीकरण आवश्यक आहे</message>
+    <icon_name>com.br_os.resgate</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/opt/br-resgate/libexec/br-resgate-helper</annotate>
+  </action>
+</policyconfig>

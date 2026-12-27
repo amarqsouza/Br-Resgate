@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Br Resgate, simplified for 16, 22 and 24 px (specs.md, seção 9): the circle keeps
+       the proportion of the scalable icon (27 of 32), and the ring is a little larger. -->
+  <circle cx="8" cy="8" r="6.75" fill="#3a4654"/>
+  <circle cx="8" cy="8" r="3.55" fill="none" stroke="#ff8a4c" stroke-width="2.9"/>
+  <path fill="#f7f9fa" d="M12.29 10.58A5 5 0 0 1 10.58 12.29L9.08 9.8A2.1 2.1 0 0 0 9.8 9.08ZM5.42 12.29A5 5 0 0 1 3.71 10.58L6.2 9.08A2.1 2.1 0 0 0 6.92 9.8ZM3.71 5.42A5 5 0 0 1 5.42 3.71L6.92 6.2A2.1 2.1 0 0 0 6.2 6.92ZM10.58 3.71A5 5 0 0 1 12.29 5.42L9.8 6.92A2.1 2.1 0 0 0 9.08 6.2Z"/>
+</svg>

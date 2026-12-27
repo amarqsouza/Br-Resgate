@@ -1,0 +1,19 @@
+[Desktop Entry]
+Type=Application
+Name=Br Resgate: shortcut of the live session
+Name[pt_BR]=Br Resgate: atalho da sessão live
+Name[es]=Br Resgate: acceso directo de la sesión live
+Name[fr]=Br Resgate : raccourci de la session live
+Name[it]=Br Resgate: collegamento della sessione live
+Name[de]=Br Resgate: Verknüpfung der Live-Sitzung
+Name[id]=Br Resgate: pintasan sesi live
+Name[ru]=Br Resgate: ярлык live-сеанса
+Name[zh_CN]=Br Resgate：Live 会话的快捷方式
+Name[ja]=Br Resgate: ライブセッションのショートカット
+Name[hi]=Br Resgate: लाइव सत्र का शॉर्टकट
+Name[bn]=Br Resgate: লাইভ সেশনের শর্টকাট
+Name[mr]=Br Resgate: लाइव्ह सत्राचा शॉर्टकट
+Exec=/opt/br-resgate/libexec/br-resgate-live-shortcut
+Icon=com.br_os.resgate
+Terminal=false
+NoDisplay=true

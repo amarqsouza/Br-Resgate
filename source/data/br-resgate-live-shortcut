@@ -1,0 +1,15 @@
+#!/bin/sh
+# Puts the shortcut of Br Resgate on the desktop of the live session, next to the one
+# of the installer, which calamares-settings-debian creates in the same way.
+# Runs at the start of every session (specs.md, seção 10) and does nothing outside the live.
+set -eu
+
+application=/usr/local/share/applications/com.br_os.resgate.desktop
+
+grep -qw 'boot=live' /proc/cmdline || exit 0
+[ -d /run/live ] && [ -f "$application" ] || exit 0
+
+desktop="$(xdg-user-dir DESKTOP)"
+mkdir -p "$desktop"
+# Executable: without it, Plasma asks before opening a shortcut that is not from root.
+install -m 0755 "$application" "$desktop/com.br_os.resgate.desktop"

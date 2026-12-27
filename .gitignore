@@ -1,0 +1,12 @@
+# Gerados pelo packaging/build.sh
+/build/
+/dist/
+/br-resgate-*.tar.gz
+
+# Especificação interna, não publicada
+/specs.md
+
+__pycache__/
+CMakeLists.txt.user*
+.vscode/
+.idea/

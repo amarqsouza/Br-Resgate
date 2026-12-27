@@ -1,0 +1,3091 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: br-resgate 1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 19:29-0300\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Hindi\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: app/copyassistant.cpp:47
+#, kde-format
+msgctxt "@item file: why it is not copied"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: app/copyassistant.cpp:51
+#, kde-format
+msgctxt "@item end of a long list"
+msgid "and %1 more"
+msgid_plural "and %1 more"
+msgstr[0] "और %1 अन्य"
+msgstr[1] "और %1 अन्य"
+
+#: app/copyassistant.cpp:133
+#, kde-format
+msgctxt "@label"
+msgid "Folders to copy"
+msgstr "कॉपी किए जाने वाले फ़ोल्डर"
+
+#: app/copyassistant.cpp:137
+#, kde-format
+msgctxt "@option:check"
+msgid "Also copy program settings and other hidden files"
+msgstr "प्रोग्राम की सेटिंग और अन्य छिपी हुई फ़ाइलें भी कॉपी करें"
+
+#: app/copyassistant.cpp:139
+#, kde-format
+msgctxt "@option:check"
+msgid "Include temporary files and the trash"
+msgstr "अस्थायी फ़ाइलें और रद्दी भी शामिल करें"
+
+#: app/copyassistant.cpp:149
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Copy &to:"
+msgstr "यहाँ कॉपी करें(&T):"
+
+#: app/copyassistant.cpp:151 app/stepview.cpp:419
+#, kde-format
+msgctxt "@action:button"
+msgid "Look for Disks Again"
+msgstr "डिस्क फिर से खोजें"
+
+#: app/copyassistant.cpp:160 app/copyassistant.cpp:197
+#: app/repairassistant.cpp:44
+#, kde-format
+msgctxt "@action:button"
+msgid "Back"
+msgstr "वापस"
+
+#: app/copyassistant.cpp:162 app/copyassistant.cpp:236 app/diskcloser.cpp:53
+#: app/mainwindow.cpp:393 app/mainwindow.cpp:685 app/unlockdialog.cpp:83
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: app/copyassistant.cpp:164
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue"
+msgstr "जारी रखें"
+
+#: app/copyassistant.cpp:178
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Choose what to copy and connect an external disk or USB drive to receive the "
+"copy. The files of this system are only read, never changed."
+msgstr ""
+"चुनें कि क्या कॉपी करना है और कॉपी रखने के लिए कोई बाहरी डिस्क या USB ड्राइव लगाएँ। इस "
+"सिस्टम की फ़ाइलें सिर्फ़ पढ़ी जाती हैं, कभी बदली नहीं जातीं।"
+
+#: app/copyassistant.cpp:195
+#, kde-format
+msgctxt "@label"
+msgid "Files that will not be copied"
+msgstr "वे फ़ाइलें जो कॉपी नहीं होंगी"
+
+#: app/copyassistant.cpp:201
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy"
+msgstr "कॉपी करें"
+
+#: app/copyassistant.cpp:209 app/repairassistant.cpp:225
+#: app/repairassistant.cpp:284
+#, kde-format
+msgctxt "@title"
+msgid "What Will Be Done"
+msgstr "क्या किया जाएगा"
+
+#: app/copyassistant.cpp:225
+#, kde-format
+msgctxt "@label"
+msgid "Copy in progress"
+msgstr "कॉपी जारी है"
+
+#: app/copyassistant.cpp:226
+#, kde-format
+msgctxt "@label"
+msgid "Files that could not be copied"
+msgstr "वे फ़ाइलें जो कॉपी नहीं हो सकीं"
+
+#: app/copyassistant.cpp:228
+#, kde-format
+msgctxt "@action:button copies the text of the list to the clipboard"
+msgid "Copy This List"
+msgstr "यह सूची कॉपी करें"
+
+#: app/copyassistant.cpp:242 app/repairassistant.cpp:400
+#, kde-format
+msgctxt "@action:button"
+msgid "Try Again"
+msgstr "फिर से कोशिश करें"
+
+#: app/copyassistant.cpp:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Done"
+msgstr "हो गया"
+
+#: app/copyassistant.cpp:279
+#, kde-format
+msgctxt "@info why the computer cannot be switched off"
+msgid "Copying personal files"
+msgstr "निजी फ़ाइलें कॉपी हो रही हैं"
+
+#: app/copyassistant.cpp:293
+#, kde-format
+msgctxt "@title %1 is the name of a system"
+msgid "Copy My Files from %1"
+msgstr "%1 से मेरी फ़ाइलें कॉपी करें"
+
+#: app/copyassistant.cpp:331
+#, kde-format
+msgctxt "@item files directly in the personal folder"
+msgid "Files outside folders"
+msgstr "फ़ोल्डरों के बाहर की फ़ाइलें"
+
+#: app/copyassistant.cpp:344
+#, kde-format
+msgctxt "@item:inlistbox name of the disk (size)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: app/copyassistant.cpp:345
+#, kde-format
+msgctxt "@item:inlistbox name of the disk (size, free space)"
+msgid "%1 (%2, %3 free)"
+msgstr "%1 (%2, %3 खाली)"
+
+#: app/copyassistant.cpp:351
+#, kde-format
+msgctxt "@info"
+msgid ""
+"No external disk was found. Connect one, other than the Br OS USB drive, and "
+"look again."
+msgstr ""
+"कोई बाहरी डिस्क नहीं मिली। Br OS की USB ड्राइव के अलावा कोई डिस्क लगाएँ और फिर से "
+"खोजें।"
+
+#: app/copyassistant.cpp:411
+#, kde-format
+msgctxt "@info"
+msgid "There is no file to copy in the chosen folders."
+msgstr "चुने गए फ़ोल्डरों में कॉपी करने के लिए कोई फ़ाइल नहीं है।"
+
+#: app/copyassistant.cpp:413
+#, kde-format
+msgctxt "@info %2 is a size"
+msgid "%1 file will be copied (%2)."
+msgid_plural "%1 files will be copied (%2)."
+msgstr[0] "%1 फ़ाइल कॉपी की जाएगी (%2)।"
+msgstr[1] "%1 फ़ाइलें कॉपी की जाएँगी (%2)।"
+
+#: app/copyassistant.cpp:414
+#, kde-format
+msgctxt "@info"
+msgid "Destination: folder “%1” on %2."
+msgstr "गंतव्य: %2 पर फ़ोल्डर “%1”।"
+
+#: app/copyassistant.cpp:416
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There is an unfinished copy of this system on that disk. It will be "
+"continued."
+msgstr "उस डिस्क पर इस सिस्टम की एक अधूरी कॉपी है। वह आगे जारी रहेगी।"
+
+#: app/copyassistant.cpp:418
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The original files are not changed. The other files on the destination disk "
+"are kept."
+msgstr "मूल फ़ाइलें बदली नहीं जातीं। गंतव्य डिस्क की बाकी फ़ाइलें वैसी ही रहती हैं।"
+
+#: app/copyassistant.cpp:420
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There is not enough space: %1 are needed and %2 are free. Go back and choose "
+"fewer folders or another disk."
+msgstr ""
+"पर्याप्त जगह नहीं है: %1 चाहिए और %2 खाली है। वापस जाएँ और कम फ़ोल्डर या कोई दूसरी "
+"डिस्क चुनें।"
+
+#: app/copyassistant.cpp:428
+#, kde-format
+msgctxt "@info"
+msgid "Attention: %1 file or folder will NOT be copied:"
+msgid_plural "Attention: %1 files or folders will NOT be copied:"
+msgstr[0] "ध्यान दें: %1 फ़ाइल या फ़ोल्डर कॉपी नहीं होगा:"
+msgstr[1] "ध्यान दें: %1 फ़ाइलें या फ़ोल्डर कॉपी नहीं होंगे:"
+
+#: app/copyassistant.cpp:432
+#, kde-format
+msgctxt "@info"
+msgid ""
+"%1 shortcut to another place will not be copied, because the destination "
+"disk does not accept it."
+msgid_plural ""
+"%1 shortcuts to other places will not be copied, because the destination "
+"disk does not accept them."
+msgstr[0] ""
+"किसी दूसरी जगह का %1 शॉर्टकट कॉपी नहीं होगा, क्योंकि गंतव्य डिस्क उसे स्वीकार नहीं करती।"
+msgstr[1] ""
+"दूसरी जगहों के %1 शॉर्टकट कॉपी नहीं होंगे, क्योंकि गंतव्य डिस्क उन्हें स्वीकार नहीं करती।"
+
+#: app/copyassistant.cpp:443
+#, kde-format
+msgctxt "@title"
+msgid "Copying"
+msgstr "कॉपी हो रहा है"
+
+#: app/copyassistant.cpp:459
+#, kde-format
+msgctxt "@info:progress amounts of data"
+msgid "%1 of %2 copied. Do not remove the disk."
+msgstr "%2 में से %1 कॉपी हुआ। डिस्क न निकालें।"
+
+#: app/copyassistant.cpp:469
+#, kde-format
+msgctxt "@title"
+msgid "Copy Finished with Errors"
+msgstr "कॉपी त्रुटियों के साथ पूरी हुई"
+
+#: app/copyassistant.cpp:471
+#, kde-format
+msgctxt "@title"
+msgid "Copy Finished"
+msgstr "कॉपी पूरी हुई"
+
+#: app/copyassistant.cpp:473
+#, kde-format
+msgctxt "@info"
+msgid "The files are in the folder “%1” of the destination disk."
+msgstr "फ़ाइलें गंतव्य डिस्क के फ़ोल्डर “%1” में हैं।"
+
+#: app/copyassistant.cpp:474
+#, kde-format
+msgctxt "@info"
+msgid "The disk can be removed now."
+msgstr "अब डिस्क निकाली जा सकती है।"
+
+#: app/copyassistant.cpp:476
+#, kde-format
+msgctxt "@info"
+msgid "%1 file or folder could not be copied completely:"
+msgid_plural "%1 files or folders could not be copied completely:"
+msgstr[0] "%1 फ़ाइल या फ़ोल्डर पूरी तरह कॉपी नहीं हो सका:"
+msgstr[1] "%1 फ़ाइलें या फ़ोल्डर पूरी तरह कॉपी नहीं हो सके:"
+
+#: app/copyassistant.cpp:512
+#, kde-format
+msgctxt "@title"
+msgid "Copy Not Finished"
+msgstr "कॉपी पूरी नहीं हुई"
+
+#: app/copyassistant.cpp:513
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The copy was cancelled. What was already copied is on the destination disk, "
+"and a new copy continues from there. The disk can be removed now."
+msgstr ""
+"कॉपी रद्द कर दी गई। जो कॉपी हो चुका है वह गंतव्य डिस्क पर है, और नई कॉपी वहीं से आगे "
+"बढ़ेगी। अब डिस्क निकाली जा सकती है।"
+
+#: app/diskcloser.cpp:51
+#, kde-format
+msgctxt "@title:window"
+msgid "Disk in Use"
+msgstr "डिस्क उपयोग में है"
+
+#: app/diskcloser.cpp:52
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk is open in the file manager or in another program. To continue, it "
+"has to be closed. Close it now?"
+msgstr ""
+"डिस्क फ़ाइल प्रबंधक या किसी दूसरे प्रोग्राम में खुली है। आगे बढ़ने के लिए उसे बंद करना होगा। "
+"अभी बंद करें?"
+
+#: app/diskcloser.cpp:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Close the Disk and Continue"
+msgstr "डिस्क बंद करें और जारी रखें"
+
+#: app/logview.cpp:16
+#, kde-format
+msgctxt "@label"
+msgid "Commands and their output"
+msgstr "कमांड और उनका आउटपुट"
+
+#: app/main.cpp:26
+#, kde-format
+msgctxt "@info application description"
+msgid "Repairs an installed system"
+msgstr "इंस्टॉल किए गए सिस्टम की मरम्मत करता है"
+
+#: app/main.cpp:39 app/mainwindow.cpp:138
+#, kde-format
+msgctxt "@title:window"
+msgid "Repair an Installed System"
+msgstr "इंस्टॉल किए गए सिस्टम की मरम्मत"
+
+#: app/main.cpp:40
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This program only works from the Br OS USB drive. Start the computer from "
+"the USB drive and open it again."
+msgstr ""
+"यह प्रोग्राम सिर्फ़ Br OS की USB ड्राइव से चलता है। कंप्यूटर को USB ड्राइव से शुरू करें और "
+"इसे फिर से खोलें।"
+
+#: app/mainwindow.cpp:87
+#, kde-format
+msgctxt "@item a system on an encrypted disk"
+msgid "Encrypted system"
+msgstr "एन्क्रिप्ट किया गया सिस्टम"
+
+#: app/mainwindow.cpp:88
+#, kde-format
+msgctxt "@item a system that could not be identified"
+msgid "Unidentified system"
+msgstr "अज्ञात सिस्टम"
+
+#: app/mainwindow.cpp:90
+#, kde-format
+msgctxt "@item name and version of a system"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: app/mainwindow.cpp:95
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy My Files…"
+msgstr "मेरी फ़ाइलें कॉपी करें…"
+
+#: app/mainwindow.cpp:110
+#, kde-format
+msgctxt "@item partition, size"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: app/mainwindow.cpp:110
+#, kde-format
+msgctxt "@item disk model, partition, size"
+msgid "%1, %2, %3"
+msgstr "%1, %2, %3"
+
+#: app/mainwindow.cpp:117
+#, kde-format
+msgctxt "@item list of user names"
+msgid "Users: %1"
+msgstr "उपयोगकर्ता: %1"
+
+#: app/mainwindow.cpp:131
+#, kde-format
+msgctxt "@option:check"
+msgid "&Advanced mode"
+msgstr "उन्नत मोड(&A)"
+
+#: app/mainwindow.cpp:154
+#, kde-format
+msgctxt "@title:group in the report"
+msgid "Result"
+msgstr "परिणाम"
+
+#: app/mainwindow.cpp:170
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Shows the commands and technical names, and offers corrections that may lose "
+"something. For who knows the system."
+msgstr ""
+"कमांड और तकनीकी नाम दिखाता है, और ऐसे सुधार देता है जिनसे कुछ खो सकता है। उनके लिए जो "
+"सिस्टम को जानते हैं।"
+
+#: app/mainwindow.cpp:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Look for Systems"
+msgstr "सिस्टम खोजें"
+
+#: app/mainwindow.cpp:257
+#, kde-format
+msgctxt "@title"
+msgid "Repair an Installed System"
+msgstr "इंस्टॉल किए गए सिस्टम की मरम्मत"
+
+#: app/mainwindow.cpp:263
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This program looks for the systems installed on this computer and finds out "
+"why they do not start. Nothing on the disks is changed without your "
+"confirmation."
+msgstr ""
+"यह प्रोग्राम इस कंप्यूटर पर इंस्टॉल किए गए सिस्टम खोजता है और पता लगाता है कि वे शुरू क्यों "
+"नहीं होते। आपकी पुष्टि के बिना डिस्क पर कुछ भी बदला नहीं जाता।"
+
+#: app/mainwindow.cpp:280
+#, kde-format
+msgctxt "@label"
+msgid "Systems found"
+msgstr "मिले हुए सिस्टम"
+
+#: app/mainwindow.cpp:286
+#, kde-format
+msgctxt "@action:button"
+msgid "Look Again"
+msgstr "फिर से खोजें"
+
+#: app/mainwindow.cpp:298
+#, kde-format
+msgctxt "@action:button closes an encrypted disk"
+msgid "Lock the Disk"
+msgstr "डिस्क लॉक करें"
+
+#: app/mainwindow.cpp:307
+#, kde-format
+msgctxt "@action:button"
+msgid "Examine"
+msgstr "जाँच करें"
+
+#: app/mainwindow.cpp:332
+#, kde-format
+msgctxt "@title"
+msgid "Choose the System"
+msgstr "सिस्टम चुनें"
+
+#: app/mainwindow.cpp:347
+#, kde-format
+msgctxt "@label"
+msgid "Examination in progress"
+msgstr "जाँच जारी है"
+
+#: app/mainwindow.cpp:350
+#, kde-format
+msgctxt "@label"
+msgid "Results of the examination"
+msgstr "जाँच के परिणाम"
+
+#: app/mainwindow.cpp:351
+#, kde-format
+msgctxt "@title:column what was examined"
+msgid "Item"
+msgstr "मद"
+
+#: app/mainwindow.cpp:351
+#, kde-format
+msgctxt "@title:column"
+msgid "Result"
+msgstr "परिणाम"
+
+#: app/mainwindow.cpp:361
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose Another System"
+msgstr "दूसरा सिस्टम चुनें"
+
+#: app/mainwindow.cpp:363
+#, kde-format
+msgctxt "@action:button"
+msgid "Examine Again"
+msgstr "फिर से जाँच करें"
+
+#: app/mainwindow.cpp:369
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo the Last Repair…"
+msgstr "पिछली मरम्मत वापस लें…"
+
+#: app/mainwindow.cpp:372
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair the Startup…"
+msgstr "सिस्टम की शुरुआत ठीक करें…"
+
+#: app/mainwindow.cpp:377
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair Everything Recommended…"
+msgstr "सुझाई गई सभी मरम्मत करें…"
+
+#: app/mainwindow.cpp:382
+#, kde-format
+msgctxt "@action:button"
+msgid "New Password…"
+msgstr "नया पासवर्ड…"
+
+#: app/mainwindow.cpp:387
+#, kde-format
+msgctxt "@action:button"
+msgid "Save Report…"
+msgstr "रिपोर्ट सहेजें…"
+
+#: app/mainwindow.cpp:390
+#, kde-format
+msgctxt "@action:button"
+msgid "Restart…"
+msgstr "फिर से शुरू करें…"
+
+#: app/mainwindow.cpp:491
+#, kde-format
+msgctxt "@info"
+msgid "No installed system was found on the disks of this computer."
+msgstr "इस कंप्यूटर की डिस्क पर कोई इंस्टॉल किया हुआ सिस्टम नहीं मिला।"
+
+#: app/mainwindow.cpp:492
+#, kde-format
+msgctxt "@info"
+msgid "%1 system found."
+msgid_plural "%1 systems found."
+msgstr[0] "%1 सिस्टम मिला।"
+msgstr[1] "%1 सिस्टम मिले।"
+
+#: app/mainwindow.cpp:544
+#, kde-format
+msgctxt "@info"
+msgid "The disk was opened, but there is no system in it."
+msgstr "डिस्क खुल गई, लेकिन उसमें कोई सिस्टम नहीं है।"
+
+#: app/mainwindow.cpp:571
+#, kde-format
+msgctxt "@title:group in the report: name of a system"
+msgid "Examination of %1"
+msgstr "%1 की जाँच"
+
+#: app/mainwindow.cpp:609
+#, kde-format
+msgctxt "@item state of an item that had a problem before the repair"
+msgid "Repaired"
+msgstr "ठीक किया गया"
+
+#: app/mainwindow.cpp:619
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair…"
+msgstr "मरम्मत करें…"
+
+#: app/mainwindow.cpp:624
+#, kde-format
+msgctxt "@action:button %1 is an item with a problem"
+msgid "Repair: %1"
+msgstr "मरम्मत करें: %1"
+
+#: app/mainwindow.cpp:637
+#, kde-format
+msgctxt "@info"
+msgid "%1 problem was found."
+msgid_plural "%1 problems were found."
+msgstr[0] "%1 समस्या मिली।"
+msgstr[1] "%1 समस्याएँ मिलीं।"
+
+#: app/mainwindow.cpp:639
+#, kde-format
+msgctxt "@info"
+msgid "No repair is possible while the system is hibernated."
+msgstr "जब तक सिस्टम हाइबरनेशन में है, तब तक कोई मरम्मत संभव नहीं है।"
+
+#: app/mainwindow.cpp:642
+#, kde-format
+msgctxt "@info"
+msgid "No problem was found."
+msgstr "कोई समस्या नहीं मिली।"
+
+#: app/mainwindow.cpp:645
+#, kde-format
+msgctxt "@info"
+msgid "%1 item could not be checked."
+msgid_plural "%1 items could not be checked."
+msgstr[0] "%1 मद की जाँच नहीं हो सकी।"
+msgstr[1] "%1 मदों की जाँच नहीं हो सकी।"
+
+#: app/mainwindow.cpp:648
+#, kde-format
+msgctxt "@info"
+msgid "Nothing on the disk was changed."
+msgstr "डिस्क पर कुछ भी नहीं बदला गया।"
+
+#: app/mainwindow.cpp:683
+#, kde-format
+msgctxt "@title:window"
+msgid "Restart the Computer"
+msgstr "कंप्यूटर फिर से शुरू करें"
+
+#: app/mainwindow.cpp:684
+#, kde-format
+msgctxt "@info"
+msgid ""
+"To start the installed system, remove the USB drive when the screen goes "
+"dark. What is open in this session is lost. Restart now?"
+msgstr ""
+"इंस्टॉल किए गए सिस्टम को शुरू करने के लिए, स्क्रीन काली होने पर USB ड्राइव निकाल लें। इस "
+"सत्र में जो खुला है वह खो जाएगा। अभी फिर से शुरू करें?"
+
+#: app/mainwindow.cpp:689
+#, kde-format
+msgctxt "@action:button"
+msgid "Restart"
+msgstr "फिर से शुरू करें"
+
+#: app/mainwindow.cpp:715
+#, kde-format
+msgctxt "@title of the report"
+msgid "Br Resgate, report"
+msgstr "Br Resgate, रिपोर्ट"
+
+#: app/mainwindow.cpp:716 app/mainwindow.cpp:731
+#, kde-format
+msgctxt "@title:window"
+msgid "Save the Report"
+msgstr "रिपोर्ट सहेजें"
+
+#: app/mainwindow.cpp:732
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The report was saved, but this folder is lost when the computer is switched "
+"off. Save it also to another disk."
+msgstr ""
+"रिपोर्ट सहेजी गई, लेकिन कंप्यूटर बंद होने पर यह फ़ोल्डर मिट जाता है। इसे किसी दूसरी डिस्क "
+"पर भी सहेजें।"
+
+#: app/mainwindow.cpp:733
+#, kde-format
+msgctxt "@info"
+msgid "The report could not be saved there. Choose another place."
+msgstr "रिपोर्ट वहाँ सहेजी नहीं जा सकी। कोई दूसरी जगह चुनें।"
+
+#: app/mainwindow.cpp:734 app/widgets.cpp:44
+#, kde-format
+msgctxt "@action:button closes a message"
+msgid "Close"
+msgstr "बंद करें"
+
+#: app/mainwindow.cpp:754
+#, kde-format
+msgctxt "@title:window"
+msgid "Undo the Last Repair"
+msgstr "पिछली मरम्मत वापस लें"
+
+#: app/mainwindow.cpp:756
+#, kde-format
+msgctxt "@info %1 is a date and time"
+msgid ""
+"Put the settings of the encrypted disk back as they were before the repair "
+"of %1? The problems that the repair solved will come back. The password does "
+"not change."
+msgstr ""
+"एन्क्रिप्ट की गई डिस्क की सेटिंग को %1 की मरम्मत से पहले जैसा कर दें? उस मरम्मत से हल हुई "
+"समस्याएँ वापस आ जाएँगी। पासवर्ड नहीं बदलेगा।"
+
+#: app/mainwindow.cpp:758
+#, kde-format
+msgctxt "@info %1 is a date and time"
+msgid ""
+"Put the list of disks back as it was before the repair of %1? The problems "
+"that the repair solved will come back."
+msgstr ""
+"डिस्क की सूची को %1 की मरम्मत से पहले जैसा कर दें? उस मरम्मत से हल हुई समस्याएँ वापस आ "
+"जाएँगी।"
+
+#: app/mainwindow.cpp:759
+#, kde-format
+msgctxt "@info %1 is a date and time"
+msgid ""
+"Put the startup files back as they were before the repair of %1? The "
+"problems that the repair solved will come back."
+msgstr ""
+"स्टार्टअप फ़ाइलों को %1 की मरम्मत से पहले जैसा कर दें? उस मरम्मत से हल हुई समस्याएँ वापस आ "
+"जाएँगी।"
+
+#: app/mainwindow.cpp:760
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo the Repair"
+msgstr "मरम्मत वापस लें"
+
+#: app/mainwindow.cpp:762
+#, kde-format
+msgctxt "@action:button"
+msgid "Keep the Repair"
+msgstr "मरम्मत बनी रहने दें"
+
+#: app/mainwindow.cpp:780
+#, kde-format
+msgctxt "@title:window"
+msgid "Repair in Progress"
+msgstr "मरम्मत जारी है"
+
+#: app/mainwindow.cpp:780
+#, kde-format
+msgctxt "@info"
+msgid "The system is being repaired. Wait until it ends to close the program."
+msgstr ""
+"सिस्टम की मरम्मत हो रही है। प्रोग्राम बंद करने के लिए इसके पूरा होने तक प्रतीक्षा करें।"
+
+#: app/mainwindow.cpp:786
+#, kde-format
+msgctxt "@title:window"
+msgid "Stop the Copy"
+msgstr "कॉपी रोकें"
+
+#: app/mainwindow.cpp:787
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Your files are still being copied. Stop now? The copy can be continued later "
+"from where it stopped."
+msgstr ""
+"आपकी फ़ाइलें अभी कॉपी हो रही हैं। अभी रोकें? कॉपी बाद में वहीं से जारी की जा सकती है जहाँ "
+"रुकी थी।"
+
+#: app/mainwindow.cpp:788
+#, kde-format
+msgctxt "@action:button"
+msgid "Stop the Copy"
+msgstr "कॉपी रोकें"
+
+#: app/mainwindow.cpp:789
+#, kde-format
+msgctxt "@action:button"
+msgid "Keep Copying"
+msgstr "कॉपी जारी रखें"
+
+#: app/mainwindow.cpp:829
+#, kde-format
+msgctxt "@info"
+msgid "The disk stays locked."
+msgstr "डिस्क लॉक ही रहेगी।"
+
+#: app/preferences.cpp:148
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&Language:"
+msgstr "भाषा(&L):"
+
+#: app/preferences.cpp:161
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&Colors:"
+msgstr "रंग(&C):"
+
+#: app/preferences.cpp:163
+#, kde-format
+msgctxt "@item:inlistbox colors of the program"
+msgid "Same as the system"
+msgstr "सिस्टम जैसा"
+
+#: app/preferences.cpp:165
+#, kde-format
+msgctxt "@item:inlistbox colors of the program"
+msgid "Light"
+msgstr "हल्का"
+
+#: app/preferences.cpp:168
+#, kde-format
+msgctxt "@item:inlistbox colors of the program"
+msgid "Dark"
+msgstr "गहरा"
+
+#: app/repairassistant.cpp:43
+#, kde-format
+msgctxt "@option:check"
+msgid "I understand the risk and want to continue"
+msgstr "मैं जोखिम समझता/समझती हूँ और आगे बढ़ना चाहता/चाहती हूँ"
+
+#: app/repairassistant.cpp:45 app/repairassistant.cpp:159
+#, kde-format
+msgctxt "@action:button"
+msgid "Stop After This Repair"
+msgstr "इस मरम्मत के बाद रुकें"
+
+#: app/repairassistant.cpp:46 app/repairassistant.cpp:304
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair"
+msgstr "मरम्मत करें"
+
+#: app/repairassistant.cpp:56
+#, kde-format
+msgctxt "@label"
+msgid "Repair in progress"
+msgstr "मरम्मत जारी है"
+
+#: app/repairassistant.cpp:62
+#, kde-format
+msgctxt "@label"
+msgid "What will be done"
+msgstr "क्या किया जाएगा"
+
+#: app/repairassistant.cpp:68
+#, kde-format
+msgctxt "@label"
+msgid "Repairs and how each one is"
+msgstr "मरम्मत और हर एक की स्थिति"
+
+#: app/repairassistant.cpp:69
+#, kde-format
+msgctxt "@title:column"
+msgid "Repair"
+msgstr "मरम्मत"
+
+#: app/repairassistant.cpp:69
+#, kde-format
+msgctxt "@title:column how a repair is"
+msgid "State"
+msgstr "स्थिति"
+
+#: app/repairassistant.cpp:80
+#, kde-format
+msgctxt "@action:button already pressed"
+msgid "Stopping After This Repair"
+msgstr "इस मरम्मत के बाद रुकेगा"
+
+#: app/repairassistant.cpp:110
+#, kde-format
+msgctxt "@info"
+msgid "The repair was undone."
+msgstr "मरम्मत वापस ले ली गई।"
+
+#: app/repairassistant.cpp:162
+#, kde-format
+msgctxt "@info"
+msgid "Do not turn off the computer or remove the USB drive."
+msgstr "कंप्यूटर बंद न करें और USB ड्राइव न निकालें।"
+
+#: app/repairassistant.cpp:164
+#, kde-format
+msgctxt "@info why the computer cannot be switched off"
+msgid "Repairing the installed system"
+msgstr "इंस्टॉल किए गए सिस्टम की मरम्मत हो रही है"
+
+#: app/repairassistant.cpp:216
+#, kde-format
+msgctxt "@title"
+msgid "Undoing the Repair"
+msgstr "मरम्मत वापस ली जा रही है"
+
+#: app/repairassistant.cpp:271
+#, kde-format
+msgctxt "@title"
+msgid "What Cannot Be Repaired Now"
+msgstr "जिसकी मरम्मत अभी नहीं हो सकती"
+
+#: app/repairassistant.cpp:284
+#, kde-format
+msgctxt "@title"
+msgid "A Choice Is Missing"
+msgstr "एक विकल्प चुनना बाकी है"
+
+#: app/repairassistant.cpp:284
+#, kde-format
+msgctxt "@title"
+msgid "Not Possible Now"
+msgstr "अभी संभव नहीं"
+
+#: app/repairassistant.cpp:289
+#, kde-format
+msgctxt "@info"
+msgid "There is nothing to repair."
+msgstr "मरम्मत के लिए कुछ नहीं है।"
+
+#: app/repairassistant.cpp:289
+#, kde-format
+msgctxt "@info"
+msgid "Your personal files are not touched."
+msgstr "आपकी निजी फ़ाइलों को छुआ नहीं जाता।"
+
+#: app/repairassistant.cpp:304
+#, kde-format
+msgctxt "@action:button"
+msgid "Set the Password"
+msgstr "पासवर्ड सेट करें"
+
+#: app/repairassistant.cpp:311
+#, kde-format
+msgctxt "@item state of a repair"
+msgid "Waiting"
+msgstr "प्रतीक्षा में"
+
+#: app/repairassistant.cpp:314
+#, kde-format
+msgctxt "@title"
+msgid "Repairing"
+msgstr "मरम्मत हो रही है"
+
+#: app/repairassistant.cpp:335
+#, kde-format
+msgctxt "@item state of a repair"
+msgid "In progress"
+msgstr "जारी है"
+
+#: app/repairassistant.cpp:340
+#, kde-format
+msgctxt "@item state of a repair"
+msgid "Done"
+msgstr "हो गया"
+
+#: app/repairassistant.cpp:340
+#, kde-format
+msgctxt "@item state of a repair"
+msgid "Not completed"
+msgstr "पूरा नहीं हुआ"
+
+#: app/repairassistant.cpp:360
+#, kde-format
+msgctxt "@title:window"
+msgid "Protection of the Password"
+msgstr "पासवर्ड की सुरक्षा"
+
+#: app/repairassistant.cpp:361
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The startup menu of this system only opens the disk if the password has an "
+"older kind of protection. With it, someone who has the disk discovers a "
+"short or common password more easily. A long password is still safe. Change "
+"the protection?"
+msgstr ""
+"इस सिस्टम का स्टार्टअप मेनू डिस्क को तभी खोलता है जब पासवर्ड की सुरक्षा पुराने प्रकार की "
+"हो। इससे जिसके पास डिस्क है, वह छोटा या आम पासवर्ड ज़्यादा आसानी से पता कर सकता है। "
+"लंबा पासवर्ड फिर भी सुरक्षित रहता है। सुरक्षा बदलें?"
+
+#: app/repairassistant.cpp:365
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Change"
+msgstr "न बदलें"
+
+#: app/repairassistant.cpp:366
+#, kde-format
+msgctxt "@action:button"
+msgid "Change and Continue"
+msgstr "बदलें और जारी रखें"
+
+#: app/repairassistant.cpp:387
+#, kde-format
+msgctxt "@info"
+msgid "To finish the update, this program has to be removed. Remove it?"
+msgid_plural ""
+"To finish the update, %1 programs have to be removed. Remove them?"
+msgstr[0] "अपडेट पूरा करने के लिए %1 प्रोग्राम हटाना होगा। हटाएँ?"
+msgstr[1] "अपडेट पूरा करने के लिए %1 प्रोग्राम हटाने होंगे। हटाएँ?"
+
+#: app/repairassistant.cpp:388
+#, kde-format
+msgctxt "@info %2 is a size"
+msgid ""
+"To finish the update, %1 file (%2) has to be downloaded, and there is no "
+"connection to the Internet."
+msgid_plural ""
+"To finish the update, %1 files (%2) have to be downloaded, and there is no "
+"connection to the Internet."
+msgstr[0] ""
+"अपडेट पूरा करने के लिए %1 फ़ाइल (%2) डाउनलोड करनी होगी, और इंटरनेट कनेक्शन नहीं है।"
+msgstr[1] ""
+"अपडेट पूरा करने के लिए %1 फ़ाइलें (%2) डाउनलोड करनी होंगी, और इंटरनेट कनेक्शन नहीं है।"
+
+#: app/repairassistant.cpp:389
+#, kde-format
+msgctxt "@info"
+msgid ""
+"To finish the update, the list of available programs is needed, and there is "
+"no connection to the Internet."
+msgstr "अपडेट पूरा करने के लिए उपलब्ध प्रोग्रामों की सूची चाहिए, और इंटरनेट कनेक्शन नहीं है।"
+
+#: app/repairassistant.cpp:390
+#, kde-format
+msgctxt "@title:window"
+msgid "Internet Connection"
+msgstr "इंटरनेट कनेक्शन"
+
+#: app/repairassistant.cpp:390
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Programs"
+msgstr "प्रोग्राम हटाएँ"
+
+#: app/repairassistant.cpp:397
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Without these, the system may not start or may lose its graphical "
+"environment: %1."
+msgstr "इनके बिना सिस्टम शायद शुरू न हो या उसका ग्राफ़िकल वातावरण चला जाए: %1।"
+
+#: app/repairassistant.cpp:399
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Finish the Update"
+msgstr "अपडेट पूरा न करें"
+
+#: app/repairassistant.cpp:399
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Remove"
+msgstr "न हटाएँ"
+
+#: app/repairassistant.cpp:400
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove and Continue"
+msgstr "हटाएँ और जारी रखें"
+
+#: app/repairassistant.cpp:404
+#, kde-format
+msgctxt "@action:button"
+msgid "Network Settings…"
+msgstr "नेटवर्क सेटिंग…"
+
+#: app/stepview.cpp:71
+#, kde-format
+msgctxt "@title:group number and name of a step"
+msgid "%1. %2"
+msgstr "%1. %2"
+
+#: app/stepview.cpp:85
+#, kde-format
+msgctxt "@info"
+msgid "The other repairs depend on this one."
+msgstr "बाकी मरम्मत इस पर निर्भर हैं।"
+
+#: app/stepview.cpp:89
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The session that hibernation saved is forgotten. The system will start as if "
+"it had been switched off suddenly."
+msgstr ""
+"हाइबरनेशन में सहेजा गया सत्र छोड़ दिया जाएगा। सिस्टम ऐसे शुरू होगा जैसे वह अचानक बंद हो "
+"गया हो।"
+
+#: app/stepview.cpp:90
+#, kde-format
+msgctxt "@info"
+msgid "What was open and not saved is lost. It cannot be undone."
+msgstr "जो खुला था और सहेजा नहीं गया था, वह खो जाएगा। इसे वापस नहीं लिया जा सकता।"
+
+#: app/stepview.cpp:95
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The errors in: %1 are corrected, only as far as it is safe. On large disks "
+"this may take several minutes. It cannot be undone."
+msgstr ""
+"यहाँ की त्रुटियाँ सुधारी जाएँगी: %1, सिर्फ़ वहीं तक जहाँ तक सुरक्षित है। बड़ी डिस्क पर इसमें "
+"कई मिनट लग सकते हैं। इसे वापस नहीं लिया जा सकता।"
+
+#: app/stepview.cpp:98
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The serious errors in: %1 are corrected too, even if files are lost. What "
+"can be recovered without its name goes to the folder “lost+found”. It cannot "
+"be undone."
+msgstr ""
+"यहाँ की गंभीर त्रुटियाँ भी सुधारी जाएँगी: %1, भले ही फ़ाइलें खो जाएँ। जो बिना नाम के वापस "
+"मिल सके, वह फ़ोल्डर “lost+found” में जाएगा। इसे वापस नहीं लिया जा सकता।"
+
+#: app/stepview.cpp:100
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The serious errors in: %1 stay as they are. Copy those files to another disk."
+msgstr ""
+"यहाँ की गंभीर त्रुटियाँ वैसी ही रहेंगी: %1। उन फ़ाइलों को किसी दूसरी डिस्क पर कॉपी करें।"
+
+#: app/stepview.cpp:104
+#, kde-format
+msgctxt "@option:check"
+msgid "Correct the serious errors too, even if files are lost"
+msgstr "गंभीर त्रुटियाँ भी सुधारें, भले ही फ़ाइलें खो जाएँ"
+
+#: app/stepview.cpp:117
+#, kde-format
+msgctxt "@info"
+msgid ""
+"What was being installed or updated is finished, and your settings are kept. "
+"If something has to be downloaded or removed, you will be asked."
+msgstr ""
+"जो इंस्टॉल या अपडेट हो रहा था वह पूरा किया जाएगा, और आपकी सेटिंग बनी रहेंगी। अगर कुछ "
+"डाउनलोड करना या हटाना होगा, तो आपसे पूछा जाएगा।"
+
+#: app/stepview.cpp:119
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system are created again."
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलें फिर से बनाई जाएँगी।"
+
+#: app/stepview.cpp:120
+#, kde-format
+msgctxt "@info"
+msgid "This may take many minutes and cannot be undone."
+msgstr "इसमें कई मिनट लग सकते हैं और इसे वापस नहीं लिया जा सकता।"
+
+#: app/stepview.cpp:134
+#, kde-format
+msgctxt "@label"
+msgid "Commands"
+msgstr "कमांड"
+
+#: app/stepview.cpp:148
+#, kde-format
+msgctxt "@item:inlistbox no person chosen yet"
+msgid "Choose…"
+msgstr "चुनें…"
+
+#: app/stepview.cpp:154
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&User:"
+msgstr "उपयोगकर्ता(&U):"
+
+#: app/stepview.cpp:156
+#, kde-format
+msgctxt "@label"
+msgid "User:"
+msgstr "उपयोगकर्ता:"
+
+#: app/stepview.cpp:172
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&New password:"
+msgstr "नया पासवर्ड(&N):"
+
+#: app/stepview.cpp:173
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&Repeat the password:"
+msgstr "पासवर्ड दोबारा लिखें(&R):"
+
+#: app/stepview.cpp:179
+#, kde-format
+msgctxt "@info"
+msgid "The two passwords are different."
+msgstr "दोनों पासवर्ड अलग हैं।"
+
+#: app/stepview.cpp:181 app/unlockdialog.cpp:76
+#, kde-format
+msgctxt "@option:check"
+msgid "Show the password"
+msgstr "पासवर्ड दिखाएँ"
+
+#: app/stepview.cpp:191
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Check the password before continuing: the keyboard here may be configured "
+"differently from the one of the system."
+msgstr ""
+"आगे बढ़ने से पहले पासवर्ड जाँच लें: यहाँ कीबोर्ड की सेटिंग सिस्टम की सेटिंग से अलग हो सकती है।"
+
+#: app/stepview.cpp:192
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The passwords saved in the KDE wallet (KWallet) stay protected by the old "
+"password, and may be out of reach without it."
+msgstr ""
+"KDE वॉलेट (KWallet) में सहेजे गए पासवर्ड पुराने पासवर्ड से ही सुरक्षित रहेंगे, और उसके बिना "
+"शायद पहुँच से बाहर हो जाएँ।"
+
+#: app/stepview.cpp:193
+#, kde-format
+msgctxt "@info"
+msgid "The password of an encrypted disk is another one, and does not change."
+msgstr "एन्क्रिप्ट की गई डिस्क का पासवर्ड अलग होता है, और वह नहीं बदलता।"
+
+#: app/stepview.cpp:194
+#, kde-format
+msgctxt "@info"
+msgid "It cannot be undone."
+msgstr "इसे वापस नहीं लिया जा सकता।"
+
+#: app/stepview.cpp:195
+#, kde-format
+msgctxt "@option:check"
+msgid "This computer is mine, or its owner authorized me"
+msgstr "यह कंप्यूटर मेरा है, या इसके मालिक ने मुझे अनुमति दी है"
+
+#: app/stepview.cpp:232
+#, kde-format
+msgctxt "@option:check %1 is a size"
+msgid "Installation files that were already used (%1)"
+msgstr "पहले ही उपयोग हो चुकी इंस्टॉलेशन फ़ाइलें (%1)"
+
+#: app/stepview.cpp:233
+#, kde-format
+msgctxt "@option:check %1 is a size"
+msgid "Old records of the system (%1)"
+msgstr "सिस्टम के पुराने रिकॉर्ड (%1)"
+
+#: app/stepview.cpp:234
+#, kde-format
+msgctxt "@option:check %2 are version numbers, %3 is a size"
+msgid "Old version of the core of the system: %2 (%3). The two newest stay"
+msgid_plural ""
+"Old versions of the core of the system: %2 (%3). The two newest stay"
+msgstr[0] "सिस्टम के मूल भाग (कर्नेल) का पुराना संस्करण: %2 (%3)। दो सबसे नए बने रहेंगे"
+msgstr[1] "सिस्टम के मूल भाग (कर्नेल) के पुराने संस्करण: %2 (%3)। दो सबसे नए बने रहेंगे"
+
+#: app/stepview.cpp:235
+#, kde-format
+msgctxt "@option:check %1 is a size"
+msgid "Startup files that were left unfinished (%1)"
+msgstr "अधूरी रह गई स्टार्टअप फ़ाइलें (%1)"
+
+#: app/stepview.cpp:249
+#, kde-format
+msgctxt "@info"
+msgid "Free space in %1: %2."
+msgstr "%1 में खाली जगह: %2।"
+
+#: app/stepview.cpp:250
+#, kde-format
+msgctxt "@info"
+msgid "Free space in %1: %2 now, about %3 after."
+msgstr "%1 में खाली जगह: अभी %2, बाद में लगभग %3।"
+
+#: app/stepview.cpp:253
+#, kde-format
+msgctxt "@info"
+msgid "Nothing personal is deleted. What is deleted cannot be recovered."
+msgstr "कुछ भी निजी नहीं मिटाया जाता। जो मिटाया जाता है उसे वापस नहीं पाया जा सकता।"
+
+#: app/stepview.cpp:257
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The space will still be little. To have more, move personal files to another "
+"disk and delete them here with the file manager."
+msgstr ""
+"जगह फिर भी कम रहेगी। ज़्यादा जगह के लिए, निजी फ़ाइलें किसी दूसरी डिस्क पर ले जाएँ और "
+"उन्हें फ़ाइल प्रबंधक से यहाँ मिटाएँ।"
+
+#: app/stepview.cpp:262
+#, kde-format
+msgctxt "@item folder (size)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: app/stepview.cpp:264
+#, kde-format
+msgctxt "@info"
+msgid "What takes the most space among the personal files: %1."
+msgstr "निजी फ़ाइलों में सबसे ज़्यादा जगह लेने वाली चीज़ें: %1।"
+
+#: app/stepview.cpp:276
+#, kde-format
+msgctxt "@info %1 is a folder"
+msgid "The system no longer waits for the disk of %1, which is not connected."
+msgstr "सिस्टम अब %1 की डिस्क की प्रतीक्षा नहीं करेगा, जो जुड़ी नहीं है।"
+
+#: app/stepview.cpp:278
+#, kde-format
+msgctxt "@info place: partition"
+msgid "The right partition is used for %1: %2."
+msgstr "%1 के लिए सही पार्टिशन का उपयोग किया जाएगा: %2।"
+
+#: app/stepview.cpp:282
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system no longer looks for a hibernated session on a disk that does not "
+"exist."
+msgstr "सिस्टम अब ऐसी डिस्क पर हाइबरनेशन सत्र नहीं खोजेगा जो मौजूद नहीं है।"
+
+#: app/stepview.cpp:285
+#, kde-format
+msgctxt "@info"
+msgid "The partition of %1 was not found. Check whether its disk is connected."
+msgstr "%1 का पार्टिशन नहीं मिला। जाँचें कि उसकी डिस्क जुड़ी है या नहीं।"
+
+#: app/stepview.cpp:288
+#, kde-format
+msgctxt "@info"
+msgid "The current list is saved first, and the repair can be undone later."
+msgstr "पहले मौजूदा सूची सहेजी जाती है, और मरम्मत बाद में वापस ली जा सकती है।"
+
+#: app/stepview.cpp:295
+#, kde-format
+msgctxt "@label:listbox %1 is a place on the disk"
+msgid "Partition for %1:"
+msgstr "%1 के लिए पार्टिशन:"
+
+#: app/stepview.cpp:301
+#, kde-format
+msgctxt "@item:inlistbox no partition chosen yet"
+msgid "I do not know"
+msgstr "मुझे नहीं पता"
+
+#: app/stepview.cpp:306
+#, kde-format
+msgctxt "@item:inlistbox partition, names of files in it"
+msgid "%1, with %2"
+msgstr "%1, जिसमें %2 है"
+
+#: app/stepview.cpp:322
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The program that starts the system is installed again in the startup "
+"partition %1. What belongs to other systems is kept."
+msgstr ""
+"सिस्टम को शुरू करने वाला प्रोग्राम स्टार्टअप पार्टिशन %1 में फिर से इंस्टॉल किया जाएगा। जो "
+"दूसरे सिस्टम का है वह बना रहेगा।"
+
+#: app/stepview.cpp:325
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The program that starts the system is installed again at the beginning of "
+"this disk: %1. The partitions are not changed. If another system is started "
+"from there, it will be started by the new menu."
+msgstr ""
+"सिस्टम को शुरू करने वाला प्रोग्राम इस डिस्क की शुरुआत में फिर से इंस्टॉल किया जाएगा: %1। "
+"पार्टिशन नहीं बदले जाते। अगर वहाँ से कोई दूसरा सिस्टम शुरू होता है, तो उसे नया मेनू शुरू "
+"करेगा।"
+
+#: app/stepview.cpp:326
+#, kde-format
+msgctxt "@item disk model or device (size)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: app/stepview.cpp:328
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The startup menu is created again, with Windows and the other systems found "
+"on the disks."
+msgstr ""
+"स्टार्टअप मेनू फिर से बनाया जाएगा, जिसमें Windows और डिस्क पर मिले दूसरे सिस्टम होंगे।"
+
+#: app/stepview.cpp:329
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is created again, with the systems found on the disks."
+msgstr "स्टार्टअप मेनू फिर से बनाया जाएगा, जिसमें डिस्क पर मिले सिस्टम होंगे।"
+
+#: app/stepview.cpp:331
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of systems of the computer is checked, and this one is included if "
+"it is missing."
+msgstr ""
+"कंप्यूटर की सिस्टम सूची जाँची जाएगी, और अगर यह सिस्टम उसमें नहीं है तो जोड़ा जाएगा।"
+
+#: app/stepview.cpp:334
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The USB drive was started in BIOS mode, and this system uses UEFI. The "
+"system will be installed in the place that the computer tries when it has "
+"nothing else in its list. It may be necessary to choose the disk in the "
+"startup menu of the computer."
+msgstr ""
+"USB ड्राइव BIOS मोड में शुरू हुई थी, और यह सिस्टम UEFI का उपयोग करता है। सिस्टम उस "
+"जगह इंस्टॉल किया जाएगा जहाँ कंप्यूटर तब देखता है जब उसकी सूची में और कुछ नहीं होता। हो "
+"सकता है कि कंप्यूटर के स्टार्टअप मेनू में डिस्क चुननी पड़े।"
+
+#: app/stepview.cpp:336
+#, kde-format
+msgctxt "@info"
+msgid "The current files are saved first, and the repair can be undone later."
+msgstr "पहले मौजूदा फ़ाइलें सहेजी जाती हैं, और मरम्मत बाद में वापस ली जा सकती है।"
+
+#: app/stepview.cpp:343
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&Startup partition:"
+msgstr "स्टार्टअप पार्टिशन(&S):"
+
+#: app/stepview.cpp:349
+#, kde-format
+msgctxt "@item:inlistbox partition"
+msgid "%1, with Windows"
+msgstr "%1, Windows के साथ"
+
+#: app/stepview.cpp:359
+#, kde-format
+msgctxt "@option:check"
+msgid "I could not start the USB drive in UEFI mode. Repair without it"
+msgstr "मैं USB ड्राइव को UEFI मोड में शुरू नहीं कर सका/सकी। उसके बिना मरम्मत करें"
+
+#: app/stepview.cpp:376
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The key that was in the part without encryption is taken away from there, "
+"and the password will be asked every time."
+msgstr ""
+"बिना एन्क्रिप्शन वाले हिस्से में रखी कुंजी वहाँ से हटा दी जाएगी, और पासवर्ड हर बार पूछा "
+"जाएगा।"
+
+#: app/stepview.cpp:378
+#, kde-format
+msgctxt "@info"
+msgid ""
+"No key is used after the password: the computer will ask it more than once "
+"each time that it starts."
+msgstr ""
+"पासवर्ड के बाद कोई कुंजी उपयोग नहीं होती: कंप्यूटर हर बार शुरू होने पर उसे एक से ज़्यादा "
+"बार पूछेगा।"
+
+#: app/stepview.cpp:380
+#, kde-format
+msgctxt "@info"
+msgid "The instructions to open the disk are corrected."
+msgstr "डिस्क खोलने के निर्देश सुधारे जाएँगे।"
+
+#: app/stepview.cpp:383
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A key is registered in the disk, so that the password is asked only once. "
+"Your password stays the same."
+msgstr ""
+"डिस्क में एक कुंजी दर्ज की जाएगी, ताकि पासवर्ड सिर्फ़ एक बार पूछा जाए। आपका पासवर्ड वही "
+"रहेगा।"
+
+#: app/stepview.cpp:386
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Your password gets a kind of protection that the startup menu understands. "
+"It stays the same, but it becomes easier to discover for someone who has the "
+"disk and tries many. You will be asked before."
+msgstr ""
+"आपके पासवर्ड को ऐसी सुरक्षा दी जाएगी जिसे स्टार्टअप मेनू समझता है। पासवर्ड वही रहता है, "
+"लेकिन जिसके पास डिस्क है और जो कई पासवर्ड आज़माए, उसके लिए इसे पता करना आसान हो जाता "
+"है। पहले आपसे पूछा जाएगा।"
+
+#: app/stepview.cpp:389
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is configured to open the encrypted disk."
+msgstr "स्टार्टअप मेनू को एन्क्रिप्ट की गई डिस्क खोलने के लिए सेट किया जाएगा।"
+
+#: app/stepview.cpp:392
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The program that opens the disk is installed again. A connection to the "
+"Internet is needed."
+msgstr "डिस्क खोलने वाला प्रोग्राम फिर से इंस्टॉल किया जाएगा। इंटरनेट कनेक्शन चाहिए।"
+
+#: app/stepview.cpp:395
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Before that, a safety copy of what protects the disk is saved to a USB "
+"drive. Keep it in a safe place: together with an old password, it opens the "
+"disk even after the password is changed."
+msgstr ""
+"उससे पहले, डिस्क की सुरक्षा के डेटा की एक सुरक्षित कॉपी USB ड्राइव पर सहेजी जाएगी। उसे "
+"सुरक्षित जगह रखें: पुराने पासवर्ड के साथ मिलकर वह पासवर्ड बदलने के बाद भी डिस्क खोल सकती "
+"है।"
+
+#: app/stepview.cpp:398
+#, kde-format
+msgctxt "@info"
+msgid "The current settings are saved first, and can be put back later."
+msgstr "पहले मौजूदा सेटिंग सहेजी जाती हैं, और उन्हें बाद में वापस लाया जा सकता है।"
+
+#: app/stepview.cpp:402
+#, kde-format
+msgctxt "@info"
+msgid "The encrypted disk of %1 was not found. Check whether it is connected."
+msgstr "%1 की एन्क्रिप्ट की गई डिस्क नहीं मिली। जाँचें कि वह जुड़ी है या नहीं।"
+
+#: app/stepview.cpp:407
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&USB drive for the safety copy:"
+msgstr "सुरक्षित कॉपी के लिए USB ड्राइव(&U):"
+
+#: app/stepview.cpp:411
+#, kde-format
+msgctxt "@item:inlistbox no disk chosen yet"
+msgid "Choose…"
+msgstr "चुनें…"
+
+#: app/stepview.cpp:430
+#, kde-format
+msgctxt "@option:check"
+msgid ""
+"Do not register a key. The password will be asked more than once at every "
+"start"
+msgstr "कुंजी दर्ज न करें। हर बार शुरू होने पर पासवर्ड एक से ज़्यादा बार पूछा जाएगा"
+
+#: app/texts.cpp:27
+#, kde-format
+msgctxt "@item place on the disk"
+msgid "main system area"
+msgstr "सिस्टम का मुख्य क्षेत्र"
+
+#: app/texts.cpp:30
+#, kde-format
+msgctxt "@item place on the disk"
+msgid "personal files"
+msgstr "निजी फ़ाइलें"
+
+#: app/texts.cpp:33
+#, kde-format
+msgctxt "@item place on the disk"
+msgid "startup files (%1)"
+msgstr "स्टार्टअप फ़ाइलें (%1)"
+
+#: app/texts.cpp:60
+#, kde-format
+msgctxt "@info"
+msgid "The disk reports that it is healthy."
+msgstr "डिस्क बताती है कि वह ठीक है।"
+
+#: app/texts.cpp:63
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk reports that it is about to fail. Copy your files to another disk "
+"before anything else."
+msgstr ""
+"डिस्क बताती है कि वह जल्द ही ख़राब होने वाली है। सबसे पहले अपनी फ़ाइलें किसी दूसरी डिस्क "
+"पर कॉपी करें।"
+
+#: app/texts.cpp:66
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk has areas that it can no longer read. Copy your files to another "
+"disk before anything else."
+msgstr ""
+"डिस्क के कुछ हिस्से अब पढ़े नहीं जा सकते। सबसे पहले अपनी फ़ाइलें किसी दूसरी डिस्क पर कॉपी करें।"
+
+#: app/texts.cpp:68
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk does not report its health. This is common in USB adapters and "
+"virtual machines."
+msgstr "डिस्क अपनी स्थिति नहीं बताती। USB अडैप्टर और वर्चुअल मशीनों में यह आम है।"
+
+#: app/texts.cpp:74
+#, kde-format
+msgctxt "@info"
+msgid "The system is not hibernated."
+msgstr "सिस्टम हाइबरनेशन में नहीं है।"
+
+#: app/texts.cpp:77
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system is hibernated, with your session saved. Changing the disk now "
+"would damage it. Start the computer normally and shut it down completely."
+msgstr ""
+"सिस्टम हाइबरनेशन में है, और आपका सत्र सहेजा हुआ है। अभी डिस्क बदलने से वह ख़राब हो जाएगी। "
+"कंप्यूटर को सामान्य रूप से शुरू करें और पूरी तरह बंद करें।"
+
+#: app/texts.cpp:80
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The swap space is encrypted, so it is not possible to know whether the "
+"system is hibernated."
+msgstr ""
+"स्वैप की जगह एन्क्रिप्ट की हुई है, इसलिए यह जानना संभव नहीं कि सिस्टम हाइबरनेशन में है या "
+"नहीं।"
+
+#: app/texts.cpp:82 app/texts.cpp:142
+#, kde-format
+msgctxt "@info"
+msgid "The system could not be read."
+msgstr "सिस्टम पढ़ा नहीं जा सका।"
+
+#: app/texts.cpp:88
+#, kde-format
+msgctxt "@info"
+msgid "The organization of the files on the disk is correct."
+msgstr "डिस्क पर फ़ाइलों की व्यवस्था सही है।"
+
+#: app/texts.cpp:91
+#, kde-format
+msgctxt "@info"
+msgid "There are errors that can be corrected safely in: %1."
+msgstr "यहाँ ऐसी त्रुटियाँ हैं जिन्हें सुरक्षित रूप से सुधारा जा सकता है: %1।"
+
+#: app/texts.cpp:94
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There are serious errors in: %1. Copy your files to another disk before "
+"repairing."
+msgstr ""
+"यहाँ गंभीर त्रुटियाँ हैं: %1। मरम्मत से पहले अपनी फ़ाइलें किसी दूसरी डिस्क पर कॉपी करें।"
+
+#: app/texts.cpp:96
+#, kde-format
+msgctxt "@info"
+msgid "It was not possible to check the organization of the files."
+msgstr "फ़ाइलों की व्यवस्था की जाँच नहीं हो सकी।"
+
+#: app/texts.cpp:102
+#, kde-format
+msgctxt "@info"
+msgid "There is enough free space for the system to work and be updated."
+msgstr "सिस्टम के चलने और अपडेट होने के लिए पर्याप्त खाली जगह है।"
+
+#: app/texts.cpp:110
+#, kde-format
+msgctxt "@item place on the disk (free space)"
+msgid "%1 (%2 free)"
+msgstr "%1 (%2 खाली)"
+
+#: app/texts.cpp:112
+#, kde-format
+msgctxt "@info"
+msgid "There is almost no free space in: %1."
+msgstr "यहाँ लगभग कोई खाली जगह नहीं है: %1।"
+
+#: app/texts.cpp:114
+#, kde-format
+msgctxt "@info"
+msgid "Part of the system could not be opened to measure the free space."
+msgstr "खाली जगह मापने के लिए सिस्टम का एक हिस्सा खोला नहीं जा सका।"
+
+#: app/texts.cpp:120
+#, kde-format
+msgctxt "@info"
+msgid "The system finds all the disks that it uses when it starts."
+msgstr "सिस्टम को शुरू होते समय काम आने वाली सभी डिस्क मिल जाती हैं।"
+
+#: app/texts.cpp:131
+#, kde-format
+msgctxt "@info"
+msgid ""
+"When it starts, the system looks for a disk that does not exist or is not "
+"connected, for: %1."
+msgstr ""
+"शुरू होते समय सिस्टम ऐसी डिस्क खोजता है जो मौजूद नहीं है या जुड़ी नहीं है, इसके लिए: %1।"
+
+#: app/texts.cpp:134
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of disks that the system uses when it starts is missing or "
+"incomplete."
+msgstr "शुरू होते समय काम आने वाली डिस्क की सूची नहीं है या अधूरी है।"
+
+#: app/texts.cpp:137
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of disks that the system uses when it starts has invalid lines."
+msgstr "शुरू होते समय काम आने वाली डिस्क की सूची में अमान्य पंक्तियाँ हैं।"
+
+#: app/texts.cpp:140
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Two connected disks have the same identification, perhaps because one is a "
+"copy of the other. Disconnect one of them and examine again."
+msgstr ""
+"जुड़ी हुई दो डिस्क की पहचान एक जैसी है, शायद इसलिए कि एक दूसरी की कॉपी है। उनमें से एक "
+"को निकालें और फिर से जाँच करें।"
+
+#: app/texts.cpp:148
+#, kde-format
+msgctxt "@info"
+msgid "No installation or update was left unfinished."
+msgstr "कोई इंस्टॉलेशन या अपडेट अधूरा नहीं है।"
+
+#: app/texts.cpp:151
+#, kde-format
+msgctxt "@info"
+msgid "An installation or update was interrupted before it finished."
+msgstr "कोई इंस्टॉलेशन या अपडेट पूरा होने से पहले रुक गया था।"
+
+#: app/texts.cpp:153
+#, kde-format
+msgctxt "@info"
+msgid "The list of installed programs could not be read."
+msgstr "इंस्टॉल किए गए प्रोग्रामों की सूची पढ़ी नहीं जा सकी।"
+
+#: app/texts.cpp:159
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system are present."
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलें मौजूद हैं।"
+
+#: app/texts.cpp:162
+#, kde-format
+msgctxt "@info"
+msgid "The core of the system, which starts everything else, is missing."
+msgstr "सिस्टम का मूल भाग (कर्नेल), जो बाकी सब कुछ शुरू करता है, मौजूद नहीं है।"
+
+#: app/texts.cpp:165
+#, kde-format
+msgctxt "@info"
+msgid "Some of the files that start the system are missing."
+msgstr "सिस्टम को शुरू करने वाली कुछ फ़ाइलें मौजूद नहीं हैं।"
+
+#: app/texts.cpp:167
+#, kde-format
+msgctxt "@info"
+msgid "The folder with the files that start the system could not be opened."
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलों का फ़ोल्डर खोला नहीं जा सका।"
+
+#: app/texts.cpp:173
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is installed and belongs to this system."
+msgstr "स्टार्टअप मेनू इंस्टॉल है और इसी सिस्टम का है।"
+
+#: app/texts.cpp:176
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is missing or damaged."
+msgstr "स्टार्टअप मेनू मौजूद नहीं है या ख़राब है।"
+
+#: app/texts.cpp:179
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu points to a disk that is not this system's."
+msgstr "स्टार्टअप मेनू ऐसी डिस्क की ओर जाता है जो इस सिस्टम की नहीं है।"
+
+#: app/texts.cpp:182
+#, kde-format
+msgctxt "@info"
+msgid "The program that shows the startup menu is not installed on the disk."
+msgstr "स्टार्टअप मेनू दिखाने वाला प्रोग्राम डिस्क पर इंस्टॉल नहीं है।"
+
+#: app/texts.cpp:184
+#, kde-format
+msgctxt "@info"
+msgid "The startup files could not be read."
+msgstr "स्टार्टअप फ़ाइलें पढ़ी नहीं जा सकीं।"
+
+#: app/texts.cpp:190
+#, kde-format
+msgctxt "@info"
+msgid "The computer knows how to start this system."
+msgstr "कंप्यूटर जानता है कि इस सिस्टम को कैसे शुरू करना है।"
+
+#: app/texts.cpp:193
+#, kde-format
+msgctxt "@info"
+msgid "The computer has no record of this system, so it may not start it."
+msgstr ""
+"कंप्यूटर में इस सिस्टम का कोई रिकॉर्ड नहीं है, इसलिए हो सकता है कि वह इसे शुरू न करे।"
+
+#: app/texts.cpp:196
+#, kde-format
+msgctxt "@info"
+msgid "The computer's record of this system is disabled."
+msgstr "कंप्यूटर में इस सिस्टम का रिकॉर्ड बंद है।"
+
+#: app/texts.cpp:199
+#, kde-format
+msgctxt "@info"
+msgid "The computer starts Windows directly, without showing the startup menu."
+msgstr "कंप्यूटर स्टार्टअप मेनू दिखाए बिना सीधे Windows शुरू करता है।"
+
+#: app/texts.cpp:202
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The USB drive was started in BIOS mode, but this system uses UEFI. To check "
+"this, restart and choose the USB drive option that mentions UEFI."
+msgstr ""
+"USB ड्राइव BIOS मोड में शुरू हुई थी, लेकिन यह सिस्टम UEFI का उपयोग करता है। इसे जाँचने के "
+"लिए, फिर से शुरू करें और USB ड्राइव का वह विकल्प चुनें जिसमें UEFI लिखा है।"
+
+#: app/texts.cpp:204
+#, kde-format
+msgctxt "@info"
+msgid "The computer's list of systems could not be read."
+msgstr "कंप्यूटर की सिस्टम सूची पढ़ी नहीं जा सकी।"
+
+#: app/texts.cpp:210
+#, kde-format
+msgctxt "@info"
+msgid "Windows is in the startup menu."
+msgstr "Windows स्टार्टअप मेनू में है।"
+
+#: app/texts.cpp:213
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Windows is installed on this computer, but it is not in the startup menu."
+msgstr "Windows इस कंप्यूटर पर इंस्टॉल है, लेकिन स्टार्टअप मेनू में नहीं है।"
+
+#: app/texts.cpp:215
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu could not be read."
+msgstr "स्टार्टअप मेनू पढ़ा नहीं जा सका।"
+
+#: app/texts.cpp:222
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Encryption of the disk"
+msgstr "डिस्क का एन्क्रिप्शन"
+
+#: app/texts.cpp:223
+#, kde-format
+msgctxt "@info"
+msgid "The disk is encrypted, and what protects it is in order."
+msgstr "डिस्क एन्क्रिप्ट की हुई है, और उसकी सुरक्षा का डेटा ठीक है।"
+
+#: app/texts.cpp:223
+#, kde-format
+msgctxt "@info"
+msgid "What protects the encrypted disk could not be read."
+msgstr "एन्क्रिप्ट की गई डिस्क की सुरक्षा का डेटा पढ़ा नहीं जा सका।"
+
+#: app/texts.cpp:226
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Settings of the encrypted disk"
+msgstr "एन्क्रिप्ट की गई डिस्क की सेटिंग"
+
+#: app/texts.cpp:228
+#, kde-format
+msgctxt "@info"
+msgid "The system knows which disk to open and how."
+msgstr "सिस्टम जानता है कि कौन-सी डिस्क खोलनी है और कैसे।"
+
+#: app/texts.cpp:231
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system has no instructions to open its encrypted disk when it starts."
+msgstr "शुरू होते समय एन्क्रिप्ट की गई डिस्क खोलने के निर्देश सिस्टम के पास नहीं हैं।"
+
+#: app/texts.cpp:234
+#, kde-format
+msgctxt "@info"
+msgid ""
+"When it starts, the system looks for an encrypted disk that does not exist "
+"or is not connected, for: %1."
+msgstr ""
+"शुरू होते समय सिस्टम ऐसी एन्क्रिप्ट की गई डिस्क खोजता है जो मौजूद नहीं है या जुड़ी नहीं है, "
+"इसके लिए: %1।"
+
+#: app/texts.cpp:237
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The instructions to open the encrypted disk use a name that the rest of the "
+"system does not know."
+msgstr "एन्क्रिप्ट की गई डिस्क खोलने के निर्देशों में ऐसा नाम है जिसे बाकी सिस्टम नहीं जानता।"
+
+#: app/texts.cpp:240
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The instructions to open the encrypted disk contradict each other: the "
+"system accepts the password and then looks for a key that does not exist."
+msgstr ""
+"एन्क्रिप्ट की गई डिस्क खोलने के निर्देश एक-दूसरे से मेल नहीं खाते: सिस्टम पासवर्ड स्वीकार "
+"करता है और फिर ऐसी कुंजी खोजता है जो मौजूद नहीं है।"
+
+#: app/texts.cpp:242
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A key that opens the disk is in the part that is not encrypted. Whoever "
+"takes this computer can open the disk without the password."
+msgstr ""
+"डिस्क खोलने वाली एक कुंजी बिना एन्क्रिप्शन वाले हिस्से में है। जो भी यह कंप्यूटर ले जाए, वह "
+"पासवर्ड के बिना डिस्क खोल सकता है।"
+
+#: app/texts.cpp:245
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Opening the disk when the system starts"
+msgstr "सिस्टम शुरू होते समय डिस्क का खुलना"
+
+#: app/texts.cpp:247
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system can open the encrypted disk."
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलें एन्क्रिप्ट की गई डिस्क खोल सकती हैं।"
+
+#: app/texts.cpp:250
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The program that opens the encrypted disk when the system starts is missing."
+msgstr "सिस्टम शुरू होते समय एन्क्रिप्ट की गई डिस्क खोलने वाला प्रोग्राम मौजूद नहीं है।"
+
+#: app/texts.cpp:253
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system cannot open the encrypted disk."
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलें एन्क्रिप्ट की गई डिस्क नहीं खोल सकतीं।"
+
+#: app/texts.cpp:256
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files that start the system do not have the key of the encrypted disk."
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलों में एन्क्रिप्ट की गई डिस्क की कुंजी नहीं है।"
+
+#: app/texts.cpp:259
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files that start the system are older than the settings of the encrypted "
+"disk."
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलें एन्क्रिप्ट की गई डिस्क की सेटिंग से पुरानी हैं।"
+
+#: app/texts.cpp:261
+#, kde-format
+msgctxt "@info"
+msgid "The files that start the system could not be read."
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलें पढ़ी नहीं जा सकीं।"
+
+#: app/texts.cpp:264
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Key used after the password"
+msgstr "पासवर्ड के बाद उपयोग होने वाली कुंजी"
+
+#: app/texts.cpp:266
+#, kde-format
+msgctxt "@info"
+msgid "The key works, so the password is asked only once."
+msgstr "कुंजी काम करती है, इसलिए पासवर्ड सिर्फ़ एक बार पूछा जाता है।"
+
+#: app/texts.cpp:269
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The key was erased, for: %1. The computer accepts the password and stops "
+"before starting the system."
+msgstr ""
+"कुंजी मिट गई है, इसके लिए: %1। कंप्यूटर पासवर्ड स्वीकार करता है और सिस्टम शुरू करने से पहले "
+"रुक जाता है।"
+
+#: app/texts.cpp:272
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The key no longer opens the disk, for: %1. The computer accepts the password "
+"and stops before starting the system."
+msgstr ""
+"कुंजी अब डिस्क नहीं खोलती, इसके लिए: %1। कंप्यूटर पासवर्ड स्वीकार करता है और सिस्टम शुरू "
+"करने से पहले रुक जाता है।"
+
+#: app/texts.cpp:274
+#, kde-format
+msgctxt "@info"
+msgid "The key could not be tested."
+msgstr "कुंजी की जाँच नहीं हो सकी।"
+
+#: app/texts.cpp:276
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Password in the startup menu"
+msgstr "स्टार्टअप मेनू में पासवर्ड"
+
+#: app/texts.cpp:278
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu can open the encrypted disk."
+msgstr "स्टार्टअप मेनू एन्क्रिप्ट की गई डिस्क खोल सकता है।"
+
+#: app/texts.cpp:281
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The startup menu can open the encrypted disk. If it refuses the right "
+"password, the reason is the keyboard: at that moment it works as an American "
+"one, and some symbols and accents of your password are on other keys."
+msgstr ""
+"स्टार्टअप मेनू एन्क्रिप्ट की गई डिस्क खोल सकता है। अगर वह सही पासवर्ड न माने, तो कारण "
+"कीबोर्ड है: उस समय वह अमेरिकी कीबोर्ड की तरह काम करता है, और आपके पासवर्ड के कुछ चिह्न "
+"और अक्षर दूसरी कुंजियों पर होते हैं।"
+
+#: app/texts.cpp:284
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu is not configured to open the encrypted disk."
+msgstr "स्टार्टअप मेनू एन्क्रिप्ट की गई डिस्क खोलने के लिए सेट नहीं है।"
+
+#: app/texts.cpp:286
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The password is protected in a way that the startup menu does not "
+"understand, so it refuses even the right password."
+msgstr ""
+"पासवर्ड की सुरक्षा ऐसे प्रकार की है जिसे स्टार्टअप मेनू नहीं समझता, इसलिए वह सही पासवर्ड "
+"भी नहीं मानता।"
+
+#: app/texts.cpp:295
+#, kde-format
+msgctxt ""
+"state of this translation. Write “reviewed” only after a native speaker "
+"checks the warnings about losing data; until then, write “pending”"
+msgid "pending"
+msgstr "pending"
+
+#: app/texts.cpp:306
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This translation was not checked by a native speaker yet. The most important "
+"warnings appear in English too."
+msgstr ""
+"इस अनुवाद की जाँच अभी किसी मातृभाषी ने नहीं की है। सबसे ज़रूरी चेतावनियाँ अंग्रेज़ी में भी "
+"दिखाई जाती हैं।"
+
+#: app/texts.cpp:339
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Disk health"
+msgstr "डिस्क की स्थिति"
+
+#: app/texts.cpp:342
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Hibernation"
+msgstr "हाइबरनेशन"
+
+#: app/texts.cpp:345
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Organization of the files"
+msgstr "फ़ाइलों की व्यवस्था"
+
+#: app/texts.cpp:348
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Free space"
+msgstr "खाली जगह"
+
+#: app/texts.cpp:351
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Disks used by the system"
+msgstr "सिस्टम की उपयोग की डिस्क"
+
+#: app/texts.cpp:354
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Installed programs"
+msgstr "इंस्टॉल किए गए प्रोग्राम"
+
+#: app/texts.cpp:357
+#, kde-format
+msgctxt "@title what was examined"
+msgid "System startup files"
+msgstr "सिस्टम की स्टार्टअप फ़ाइलें"
+
+#: app/texts.cpp:360
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Startup menu"
+msgstr "स्टार्टअप मेनू"
+
+#: app/texts.cpp:363
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Computer's list of systems"
+msgstr "कंप्यूटर की सिस्टम सूची"
+
+#: app/texts.cpp:366
+#, kde-format
+msgctxt "@title what was examined"
+msgid "Windows"
+msgstr "Windows"
+
+#: app/texts.cpp:377
+#, kde-format
+msgctxt "@info result of a check"
+msgid "All right"
+msgstr "सब ठीक है"
+
+#: app/texts.cpp:380
+#, kde-format
+msgctxt "@info result of a check"
+msgid "Problem found"
+msgstr "समस्या मिली"
+
+#: app/texts.cpp:382
+#, kde-format
+msgctxt "@info result of a check"
+msgid "Could not be checked"
+msgstr "जाँच नहीं हो सकी"
+
+#: app/texts.cpp:396
+#, kde-format
+msgctxt "@info"
+msgid "The disk is encrypted: its password will be asked."
+msgstr "डिस्क एन्क्रिप्ट की हुई है: उसका पासवर्ड पूछा जाएगा।"
+
+#: app/texts.cpp:399
+#, kde-format
+msgctxt "@info"
+msgid "Disks organized with LVM are not supported yet."
+msgstr "LVM वाली डिस्क अभी समर्थित नहीं हैं।"
+
+#: app/texts.cpp:402
+#, kde-format
+msgctxt "@info"
+msgid "Disks combined with RAID are not supported yet."
+msgstr "RAID से जोड़ी गई डिस्क अभी समर्थित नहीं हैं।"
+
+#: app/texts.cpp:405
+#, kde-format
+msgctxt "@info"
+msgid "This disk format (Btrfs, XFS or another) is not supported yet."
+msgstr "डिस्क का यह प्रारूप (Btrfs, XFS या कोई और) अभी समर्थित नहीं है।"
+
+#: app/texts.cpp:408
+#, kde-format
+msgctxt "@info"
+msgid "This system or version is not supported yet."
+msgstr "यह सिस्टम या संस्करण अभी समर्थित नहीं है।"
+
+#: app/texts.cpp:410
+#, kde-format
+msgctxt "@info"
+msgid "The way this system is divided on the disk is not supported yet."
+msgstr "यह सिस्टम डिस्क पर जिस तरह बँटा है, वह अभी समर्थित नहीं है।"
+
+#: app/texts.cpp:416
+#, kde-format
+msgctxt "@info"
+msgid "This program only works from the Br OS USB drive."
+msgstr "यह प्रोग्राम सिर्फ़ Br OS की USB ड्राइव से चलता है।"
+
+#: app/texts.cpp:419
+#, kde-format
+msgctxt "@info"
+msgid "Permission to examine the disks was not granted."
+msgstr "डिस्क की जाँच की अनुमति नहीं मिली।"
+
+#: app/texts.cpp:422
+#, kde-format
+msgctxt "@info"
+msgid "Another copy of this program is already open. Close it and try again."
+msgstr "इस प्रोग्राम की एक और प्रति पहले से खुली है। उसे बंद करें और फिर से कोशिश करें।"
+
+#: app/texts.cpp:425
+#, kde-format
+msgctxt "@info"
+msgid "The examination was cancelled. Nothing was changed."
+msgstr "जाँच रद्द कर दी गई। कुछ भी नहीं बदला गया।"
+
+#: app/texts.cpp:428
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system was not found any more. Check whether the disk is still connected."
+msgstr "सिस्टम अब नहीं मिल रहा। जाँचें कि डिस्क अब भी जुड़ी है या नहीं।"
+
+#: app/texts.cpp:431
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk of this system is in use. Close the windows and programs that use "
+"it and try again."
+msgstr ""
+"इस सिस्टम की डिस्क उपयोग में है। उसका उपयोग करने वाली विंडो और प्रोग्राम बंद करें और फिर "
+"से कोशिश करें।"
+
+#: app/texts.cpp:434
+#, kde-format
+msgctxt "@info"
+msgid "No personal folder was found in this system."
+msgstr "इस सिस्टम में कोई निजी फ़ोल्डर नहीं मिला।"
+
+#: app/texts.cpp:437
+#, kde-format
+msgctxt "@info"
+msgid "The disks changed since the last step. Go back and choose again."
+msgstr "पिछले चरण के बाद डिस्क बदल गई हैं। वापस जाएँ और फिर से चुनें।"
+
+#: app/texts.cpp:440
+#, kde-format
+msgctxt "@info"
+msgid "The destination disk is full. The copy was not completed."
+msgstr "गंतव्य डिस्क भर गई है। कॉपी पूरी नहीं हुई।"
+
+#: app/texts.cpp:443
+#, kde-format
+msgctxt "@info"
+msgid ""
+"It is not possible to write to the destination disk. If it was used in "
+"Windows, connect it there, choose “Safely Remove Hardware” and try again."
+msgstr ""
+"गंतव्य डिस्क पर लिखना संभव नहीं है। अगर उसका उपयोग Windows में हुआ था, तो उसे वहाँ "
+"लगाएँ, “हार्डवेयर सुरक्षित रूप से निकालें” चुनें और फिर से कोशिश करें।"
+
+#: app/texts.cpp:446
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The destination disk is damaged and does not accept new files. This may "
+"happen when it is unplugged during a copy. Use another disk, or have this "
+"one checked for errors, for example in Windows, and try again."
+msgstr ""
+"गंतव्य डिस्क ख़राब है और नई फ़ाइलें स्वीकार नहीं करती। ऐसा तब हो सकता है जब कॉपी के "
+"दौरान उसे निकाल दिया जाए। कोई दूसरी डिस्क लें, या इसकी त्रुटियाँ जँचवाएँ, जैसे Windows "
+"में, और फिर से कोशिश करें।"
+
+#: app/texts.cpp:449
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system is hibernated, and changing the disk now would damage files. "
+"Start it normally and shut it down completely first."
+msgstr ""
+"सिस्टम हाइबरनेशन में है, और अभी डिस्क बदलने से फ़ाइलें ख़राब हो जाएँगी। पहले उसे सामान्य रूप "
+"से शुरू करें और पूरी तरह बंद करें।"
+
+#: app/texts.cpp:452
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files could not be saved before the repair, so nothing was repaired."
+msgstr "मरम्मत से पहले फ़ाइलें सहेजी नहीं जा सकीं, इसलिए कोई मरम्मत नहीं की गई।"
+
+#: app/texts.cpp:455
+#, kde-format
+msgctxt "@info"
+msgid "The repair did not work, and everything was put back as it was before."
+msgstr "मरम्मत सफल नहीं हुई, और सब कुछ पहले जैसा कर दिया गया।"
+
+#: app/texts.cpp:458
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The repair was interrupted, and part of what it wrote may be incomplete. "
+"Repair again or, if it is offered, use “Undo the Last Repair”."
+msgstr ""
+"मरम्मत बीच में रुक गई, और जो लिखा गया उसका कुछ हिस्सा अधूरा हो सकता है। फिर से मरम्मत "
+"करें या, अगर विकल्प दिखे, तो “पिछली मरम्मत वापस लें” का उपयोग करें।"
+
+#: app/texts.cpp:461
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The system was used or updated after the repair, and putting the old files "
+"back could keep it from starting. Nothing was changed."
+msgstr ""
+"मरम्मत के बाद सिस्टम का उपयोग या अपडेट हुआ है, और पुरानी फ़ाइलें वापस रखने से वह शायद शुरू "
+"न हो। कुछ भी नहीं बदला गया।"
+
+#: app/texts.cpp:464
+#, kde-format
+msgctxt "@info"
+msgid "The repair could not be undone."
+msgstr "मरम्मत वापस नहीं ली जा सकी।"
+
+#: app/texts.cpp:467
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The encrypted disk could not be opened, for a reason other than the password."
+msgstr "एन्क्रिप्ट की गई डिस्क नहीं खुल सकी, और कारण पासवर्ड नहीं है।"
+
+#: app/texts.cpp:470
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The copy stopped before the end. Check whether the destination disk is still "
+"connected and try again: the copy continues from where it stopped."
+msgstr ""
+"कॉपी पूरी होने से पहले रुक गई। जाँचें कि गंतव्य डिस्क अब भी जुड़ी है या नहीं और फिर से कोशिश "
+"करें: कॉपी वहीं से जारी रहेगी जहाँ रुकी थी।"
+
+#: app/texts.cpp:472
+#, kde-format
+msgctxt "@info"
+msgid "The disks could not be examined. Nothing was changed."
+msgstr "डिस्क की जाँच नहीं हो सकी। कुछ भी नहीं बदला गया।"
+
+#: app/texts.cpp:478
+#, kde-format
+msgctxt "@info:progress"
+msgid "Opening the encrypted disk. This may take a few seconds…"
+msgstr "एन्क्रिप्ट की गई डिस्क खोली जा रही है। इसमें कुछ सेकंड लग सकते हैं…"
+
+#: app/texts.cpp:481
+#, kde-format
+msgctxt "@info:progress"
+msgid "Repairing the opening of the encrypted disk…"
+msgstr "एन्क्रिप्ट की गई डिस्क के खुलने की मरम्मत हो रही है…"
+
+#: app/texts.cpp:484
+#, kde-format
+msgctxt "@info:progress"
+msgid "Saving the safety copy to the USB drive. Do not remove it yet…"
+msgstr "सुरक्षित कॉपी USB ड्राइव पर सहेजी जा रही है। उसे अभी न निकालें…"
+
+#: app/texts.cpp:487
+#, kde-format
+msgctxt "@info:progress"
+msgid "Changing the password…"
+msgstr "पासवर्ड बदला जा रहा है…"
+
+#: app/texts.cpp:490
+#, kde-format
+msgctxt "@info:progress"
+msgid "Forgetting the hibernated session…"
+msgstr "हाइबरनेशन सत्र छोड़ा जा रहा है…"
+
+#: app/texts.cpp:493
+#, kde-format
+msgctxt "@info:progress"
+msgid "Correcting errors in: %1. On large disks this may take several minutes…"
+msgstr "यहाँ की त्रुटियाँ सुधारी जा रही हैं: %1। बड़ी डिस्क पर इसमें कई मिनट लग सकते हैं…"
+
+#: app/texts.cpp:496
+#, kde-format
+msgctxt "@info:progress"
+msgid "Freeing space…"
+msgstr "जगह खाली की जा रही है…"
+
+#: app/texts.cpp:499
+#, kde-format
+msgctxt "@info:progress"
+msgid "Removing old versions of the core of the system…"
+msgstr "सिस्टम के मूल भाग (कर्नेल) के पुराने संस्करण हटाए जा रहे हैं…"
+
+#: app/texts.cpp:502
+#, kde-format
+msgctxt "@info:progress"
+msgid "Correcting the list of disks…"
+msgstr "डिस्क की सूची सुधारी जा रही है…"
+
+#: app/texts.cpp:505
+#, kde-format
+msgctxt "@info:progress"
+msgid "Finishing the installation of programs. This may take many minutes…"
+msgstr "प्रोग्रामों का इंस्टॉलेशन पूरा किया जा रहा है। इसमें कई मिनट लग सकते हैं…"
+
+#: app/texts.cpp:508
+#, kde-format
+msgctxt "@info:progress"
+msgid "Checking whether anything is missing…"
+msgstr "जाँचा जा रहा है कि कुछ छूटा तो नहीं…"
+
+#: app/texts.cpp:511
+#, kde-format
+msgctxt "@info:progress"
+msgid "Getting the list of available programs from the Internet…"
+msgstr "इंटरनेट से उपलब्ध प्रोग्रामों की सूची ली जा रही है…"
+
+#: app/texts.cpp:514
+#, kde-format
+msgctxt "@info:progress %2 is a size"
+msgid "Downloading %1 file (%2)…"
+msgid_plural "Downloading %1 files (%2)…"
+msgstr[0] "%1 फ़ाइल (%2) डाउनलोड हो रही है…"
+msgstr[1] "%1 फ़ाइलें (%2) डाउनलोड हो रही हैं…"
+
+#: app/texts.cpp:517
+#, kde-format
+msgctxt "@info:progress"
+msgid "Installing what was missing. This may take many minutes…"
+msgstr "जो कमी थी उसे इंस्टॉल किया जा रहा है। इसमें कई मिनट लग सकते हैं…"
+
+#: app/texts.cpp:520
+#, kde-format
+msgctxt "@info:progress %1 of %2 versions of the kernel"
+msgid "Creating the files that start the system (%1 of %2)…"
+msgstr "सिस्टम को शुरू करने वाली फ़ाइलें बनाई जा रही हैं (%2 में से %1)…"
+
+#: app/texts.cpp:523
+#, kde-format
+msgctxt "@info:progress"
+msgid ""
+"Checking the organization of the files. On large disks this may take several "
+"minutes…"
+msgstr "फ़ाइलों की व्यवस्था जाँची जा रही है। बड़ी डिस्क पर इसमें कई मिनट लग सकते हैं…"
+
+#: app/texts.cpp:526
+#, kde-format
+msgctxt "@info:progress"
+msgid "Looking for personal folders and external disks…"
+msgstr "निजी फ़ोल्डर और बाहरी डिस्क खोजी जा रही हैं…"
+
+#: app/texts.cpp:529
+#, kde-format
+msgctxt "@info:progress"
+msgid "Measuring the files. This may take a few minutes…"
+msgstr "फ़ाइलों का आकार मापा जा रहा है। इसमें कुछ मिनट लग सकते हैं…"
+
+#: app/texts.cpp:532
+#, kde-format
+msgctxt "@info:progress"
+msgid "Saving the files that will be changed…"
+msgstr "जो फ़ाइलें बदली जाएँगी उन्हें सहेजा जा रहा है…"
+
+#: app/texts.cpp:535
+#, kde-format
+msgctxt "@info:progress"
+msgid "Installing the program that starts the system…"
+msgstr "सिस्टम को शुरू करने वाला प्रोग्राम इंस्टॉल हो रहा है…"
+
+#: app/texts.cpp:538
+#, kde-format
+msgctxt "@info:progress"
+msgid "Creating the startup menu and looking for other systems…"
+msgstr "स्टार्टअप मेनू बनाया जा रहा है और दूसरे सिस्टम खोजे जा रहे हैं…"
+
+#: app/texts.cpp:541
+#, kde-format
+msgctxt "@info:progress"
+msgid "Checking the list of systems of the computer…"
+msgstr "कंप्यूटर की सिस्टम सूची जाँची जा रही है…"
+
+#: app/texts.cpp:544
+#, kde-format
+msgctxt "@info:progress"
+msgid "Finishing and checking what was written…"
+msgstr "जो लिखा गया उसे पूरा किया और जाँचा जा रहा है…"
+
+#: app/texts.cpp:547
+#, kde-format
+msgctxt "@info:progress"
+msgid "Putting the files back as they were before…"
+msgstr "फ़ाइलें पहले जैसी की जा रही हैं…"
+
+#: app/texts.cpp:550
+#, kde-format
+msgctxt "@info:progress"
+msgid "Finishing. Do not remove the disk yet…"
+msgstr "पूरा किया जा रहा है। डिस्क अभी न निकालें…"
+
+#: app/texts.cpp:553
+#, kde-format
+msgctxt "@info:progress"
+msgid "Checking the system and its startup…"
+msgstr "सिस्टम और उसकी शुरुआत जाँची जा रही है…"
+
+#: app/texts.cpp:555
+#, kde-format
+msgctxt "@info:progress"
+msgid "Examining the disks…"
+msgstr "डिस्क की जाँच हो रही है…"
+
+#: app/texts.cpp:562
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Forget the hibernated session"
+msgstr "हाइबरनेशन सत्र छोड़ें"
+
+#: app/texts.cpp:565
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Set a new password"
+msgstr "नया पासवर्ड सेट करें"
+
+#: app/texts.cpp:568
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Correct the organization of the files"
+msgstr "फ़ाइलों की व्यवस्था सुधारें"
+
+#: app/texts.cpp:571
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Free space"
+msgstr "जगह खाली करें"
+
+#: app/texts.cpp:574
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Correct the list of disks"
+msgstr "डिस्क की सूची सुधारें"
+
+#: app/texts.cpp:577
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Create the startup files again"
+msgstr "स्टार्टअप फ़ाइलें फिर से बनाएँ"
+
+#: app/texts.cpp:577
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Finish the interrupted update"
+msgstr "बीच में रुका अपडेट पूरा करें"
+
+#: app/texts.cpp:580
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Repair the opening of the encrypted disk"
+msgstr "एन्क्रिप्ट की गई डिस्क के खुलने की मरम्मत करें"
+
+#: app/texts.cpp:582
+#, kde-format
+msgctxt "@title name of a repair"
+msgid "Repair the startup menu"
+msgstr "स्टार्टअप मेनू की मरम्मत करें"
+
+#: app/texts.cpp:587
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of systems of the computer could not be changed. If this system "
+"does not start, choose it in the startup menu of the computer."
+msgstr ""
+"कंप्यूटर की सिस्टम सूची बदली नहीं जा सकी। अगर यह सिस्टम शुरू न हो, तो इसे कंप्यूटर के "
+"स्टार्टअप मेनू में चुनें।"
+
+#: app/texts.cpp:596
+#, kde-format
+msgctxt "@info %1 are names of files"
+msgid "The safety copy is in the USB drive: %1. Keep it in a safe place."
+msgstr "सुरक्षित कॉपी USB ड्राइव में है: %1। उसे सुरक्षित जगह रखें।"
+
+#: app/texts.cpp:605
+#, kde-format
+msgctxt "@info name of a repair that did not start"
+msgid "Not done: %1."
+msgstr "नहीं किया गया: %1।"
+
+#: app/texts.cpp:609
+#, kde-format
+msgctxt "@info"
+msgid "The hibernated session was forgotten."
+msgstr "हाइबरनेशन सत्र छोड़ दिया गया।"
+
+#: app/texts.cpp:612
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The organization of the files was corrected, including the serious errors. "
+"If a file is missing, look in the folder “lost+found” of the disk."
+msgstr ""
+"फ़ाइलों की व्यवस्था सुधार दी गई, गंभीर त्रुटियाँ भी। अगर कोई फ़ाइल न मिले, तो डिस्क के "
+"फ़ोल्डर “lost+found” में देखें।"
+
+#: app/texts.cpp:613
+#, kde-format
+msgctxt "@info"
+msgid "The organization of the files was corrected."
+msgstr "फ़ाइलों की व्यवस्था सुधार दी गई।"
+
+#: app/texts.cpp:616
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The password was changed, but the account has an expiration date that has "
+"already passed, and it may not be possible to use it."
+msgstr ""
+"पासवर्ड बदल दिया गया, लेकिन खाते की समाप्ति तिथि बीत चुकी है, और शायद उसका उपयोग न "
+"हो सके।"
+
+#: app/texts.cpp:617
+#, kde-format
+msgctxt "@info"
+msgid "The password was changed."
+msgstr "पासवर्ड बदल दिया गया।"
+
+#: app/texts.cpp:620
+#, kde-format
+msgctxt "@info %1 is a size"
+msgid "%1 of space was freed."
+msgstr "%1 जगह खाली हुई।"
+
+#: app/texts.cpp:623
+#, kde-format
+msgctxt "@info"
+msgid "The list of disks was corrected."
+msgstr "डिस्क की सूची सुधार दी गई।"
+
+#: app/texts.cpp:626
+#, kde-format
+msgctxt "@info"
+msgid "The installed programs and the startup files are complete."
+msgstr "इंस्टॉल किए गए प्रोग्राम और स्टार्टअप फ़ाइलें पूरी हैं।"
+
+#: app/texts.cpp:629
+#, kde-format
+msgctxt "@info"
+msgid "The opening of the encrypted disk was repaired."
+msgstr "एन्क्रिप्ट की गई डिस्क के खुलने की मरम्मत हो गई।"
+
+#: app/texts.cpp:631
+#, kde-format
+msgctxt "@info"
+msgid "The startup menu was repaired."
+msgstr "स्टार्टअप मेनू की मरम्मत हो गई।"
+
+#: app/texts.cpp:648
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There are errors in: %1 that cannot be corrected safely. Copy your files to "
+"another disk."
+msgstr ""
+"यहाँ ऐसी त्रुटियाँ हैं जिन्हें सुरक्षित रूप से नहीं सुधारा जा सकता: %1। अपनी फ़ाइलें किसी दूसरी "
+"डिस्क पर कॉपी करें।"
+
+#: app/texts.cpp:650
+#, kde-format
+msgctxt "@info"
+msgid "The programs of the installed system reported an error."
+msgstr "इंस्टॉल किए गए सिस्टम के प्रोग्रामों ने त्रुटि बताई।"
+
+#: app/texts.cpp:650
+#, kde-format
+msgctxt "@info"
+msgid "These programs could not be finished: %1."
+msgstr "ये प्रोग्राम पूरे नहीं हो सके: %1।"
+
+#: app/texts.cpp:652
+#, kde-format
+msgctxt "@info"
+msgid ""
+"It would be necessary to remove programs that the system needs: %1. Nothing "
+"was removed."
+msgstr "ऐसे प्रोग्राम हटाने पड़ते जिनकी सिस्टम को ज़रूरत है: %1। कुछ भी नहीं हटाया गया।"
+
+#: app/texts.cpp:654
+#, kde-format
+msgctxt "@info"
+msgid "The removal of programs was refused."
+msgstr "प्रोग्राम हटाने से मना कर दिया गया।"
+
+#: app/texts.cpp:656
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The installed system did not accept the new password. The old one still "
+"works."
+msgstr ""
+"इंस्टॉल किए गए सिस्टम ने नया पासवर्ड स्वीकार नहीं किया। पुराना अब भी काम करता है।"
+
+#: app/texts.cpp:658
+#, kde-format
+msgctxt "@info"
+msgid "It was cancelled."
+msgstr "इसे रद्द कर दिया गया।"
+
+#: app/texts.cpp:660
+#, kde-format
+msgctxt "@info"
+msgid "A program that it needs reported an error."
+msgstr "ज़रूरी प्रोग्राम ने त्रुटि बताई।"
+
+#: app/texts.cpp:662
+#, kde-format
+msgctxt "@info"
+msgid "There was no connection to the Internet."
+msgstr "इंटरनेट कनेक्शन नहीं था।"
+
+#: app/texts.cpp:664
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The safety copy could not be saved to the USB drive, so nothing was changed. "
+"Try with another one."
+msgstr ""
+"सुरक्षित कॉपी USB ड्राइव पर सहेजी नहीं जा सकी, इसलिए कुछ भी नहीं बदला गया। किसी "
+"दूसरी ड्राइव से कोशिश करें।"
+
+#: app/texts.cpp:666
+#, kde-format
+msgctxt "@info"
+msgid "The disk did not accept the change. Your password still works."
+msgstr "डिस्क ने बदलाव स्वीकार नहीं किया। आपका पासवर्ड अब भी काम करता है।"
+
+#: app/texts.cpp:668
+#, kde-format
+msgctxt "@info"
+msgid ""
+"You chose not to change the protection of the password, so the startup menu "
+"still does not accept it."
+msgstr ""
+"आपने पासवर्ड की सुरक्षा न बदलने का विकल्प चुना, इसलिए स्टार्टअप मेनू उसे अब भी स्वीकार "
+"नहीं करता।"
+
+#: app/texts.cpp:670
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files that start these versions of the core of the system would still "
+"not open the encrypted disk: %1."
+msgstr ""
+"सिस्टम के मूल भाग (कर्नेल) के इन संस्करणों को शुरू करने वाली फ़ाइलें अब भी एन्क्रिप्ट की गई "
+"डिस्क नहीं खोलेंगी: %1।"
+
+#: app/texts.cpp:672
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files that start these versions of the core of the system could not be "
+"created: %1."
+msgstr ""
+"सिस्टम के मूल भाग (कर्नेल) के इन संस्करणों को शुरू करने वाली फ़ाइलें नहीं बनाई जा सकीं: %1।"
+
+#: app/texts.cpp:674
+#, kde-format
+msgctxt "@info name of a repair and why it failed"
+msgid "Not completed: %1. %2"
+msgstr "पूरा नहीं हुआ: %1। %2"
+
+#: app/texts.cpp:680
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Before changing what protects the disk, a safety copy has to be saved. "
+"Connect a USB drive other than the one you started from, and look again."
+msgstr ""
+"डिस्क की सुरक्षा का डेटा बदलने से पहले उसकी एक सुरक्षित कॉपी सहेजनी होगी। जिस ड्राइव से "
+"आपने शुरू किया उसके अलावा कोई USB ड्राइव लगाएँ और फिर से खोजें।"
+
+#: app/texts.cpp:683
+#, kde-format
+msgctxt "@info"
+msgid "Choose the USB drive where the safety copy will be saved."
+msgstr "वह USB ड्राइव चुनें जिस पर सुरक्षित कॉपी सहेजी जाएगी।"
+
+#: app/texts.cpp:686
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The encrypted disk already has the maximum number of passwords and keys, and "
+"this program does not remove any."
+msgstr ""
+"एन्क्रिप्ट की गई डिस्क में पासवर्ड और कुंजियों की अधिकतम संख्या पहले से है, और यह प्रोग्राम "
+"उनमें से किसी को नहीं हटाता।"
+
+#: app/texts.cpp:689
+#, kde-format
+msgctxt "@info"
+msgid "There is nothing to repair here."
+msgstr "यहाँ मरम्मत के लिए कुछ नहीं है।"
+
+#: app/texts.cpp:692
+#, kde-format
+msgctxt "@info"
+msgid "It depends on another repair that cannot be done now."
+msgstr "यह ऐसी दूसरी मरम्मत पर निर्भर है जो अभी नहीं हो सकती।"
+
+#: app/texts.cpp:695
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The errors are serious, and correcting them may lose files. Copy your files "
+"to another disk first. After that, the advanced mode offers the correction."
+msgstr ""
+"त्रुटियाँ गंभीर हैं, और उन्हें सुधारने से फ़ाइलें खो सकती हैं। पहले अपनी फ़ाइलें किसी दूसरी डिस्क "
+"पर कॉपी करें। उसके बाद उन्नत मोड में सुधार का विकल्प मिलेगा।"
+
+#: app/texts.cpp:698
+#, kde-format
+msgctxt "@info"
+msgid "No user account was found in this system."
+msgstr "इस सिस्टम में कोई उपयोगकर्ता खाता नहीं मिला।"
+
+#: app/texts.cpp:701
+#, kde-format
+msgctxt "@info"
+msgid "Choose who will have a new password."
+msgstr "चुनें कि किसे नया पासवर्ड मिलेगा।"
+
+#: app/texts.cpp:704
+#, kde-format
+msgctxt "@info"
+msgid "The program that changes passwords is missing in the installed system."
+msgstr "इंस्टॉल किए गए सिस्टम में पासवर्ड बदलने वाला प्रोग्राम मौजूद नहीं है।"
+
+#: app/texts.cpp:707
+#, kde-format
+msgctxt "@info"
+msgid "Nothing that takes space can be deleted without losing personal files."
+msgstr "जगह लेने वाली ऐसी कोई चीज़ नहीं है जिसे निजी फ़ाइलें खोए बिना मिटाया जा सके।"
+
+#: app/texts.cpp:710
+#, kde-format
+msgctxt "@info"
+msgid "Choose at least one item to delete."
+msgstr "मिटाने के लिए कम से कम एक मद चुनें।"
+
+#: app/texts.cpp:713
+#, kde-format
+msgctxt "@info"
+msgid "More than one partition may be the right one. Choose it below."
+msgstr "एक से ज़्यादा पार्टिशन सही हो सकते हैं। नीचे से चुनें।"
+
+#: app/texts.cpp:716
+#, kde-format
+msgctxt "@info"
+msgid "The disk that the system looks for was not found."
+msgstr "जिस डिस्क को सिस्टम खोजता है वह नहीं मिली।"
+
+#: app/texts.cpp:719
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The list of disks has lines that this program does not understand, and it "
+"does not change them. They have to be corrected by someone who knows the "
+"system."
+msgstr ""
+"डिस्क की सूची में ऐसी पंक्तियाँ हैं जिन्हें यह प्रोग्राम नहीं समझता, और वह उन्हें नहीं बदलता। "
+"उन्हें किसी ऐसे व्यक्ति को सुधारना होगा जो सिस्टम को जानता हो।"
+
+#: app/texts.cpp:722
+#, kde-format
+msgctxt "@info"
+msgid "The programs that install and update the system are missing in it."
+msgstr "सिस्टम को इंस्टॉल और अपडेट करने वाले प्रोग्राम उसमें मौजूद नहीं हैं।"
+
+#: app/texts.cpp:725
+#, kde-format
+msgctxt "@info"
+msgid "The disk of the system could not be opened for writing."
+msgstr "सिस्टम की डिस्क लिखने के लिए खोली नहीं जा सकी।"
+
+#: app/texts.cpp:728
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The organization of the files on the disk has serious errors, or could not "
+"be checked, and writing there could make it worse. Copy your files to "
+"another disk."
+msgstr ""
+"डिस्क पर फ़ाइलों की व्यवस्था में गंभीर त्रुटियाँ हैं, या उसकी जाँच नहीं हो सकी, और वहाँ लिखने "
+"से हालत और बिगड़ सकती है। अपनी फ़ाइलें किसी दूसरी डिस्क पर कॉपी करें।"
+
+#: app/texts.cpp:731
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A partition that the system uses was not found. Check whether its disk is "
+"connected, or correct the list of disks first."
+msgstr ""
+"सिस्टम के उपयोग का एक पार्टिशन नहीं मिला। जाँचें कि उसकी डिस्क जुड़ी है या नहीं, या पहले "
+"डिस्क की सूची सुधारें।"
+
+#: app/texts.cpp:734
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The programs that install the startup menu are missing in the installed "
+"system."
+msgstr "इंस्टॉल किए गए सिस्टम में स्टार्टअप मेनू इंस्टॉल करने वाले प्रोग्राम मौजूद नहीं हैं।"
+
+#: app/texts.cpp:737
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The installed system has no kernel, its main part, and a new menu would have "
+"nothing to start."
+msgstr ""
+"इंस्टॉल किए गए सिस्टम में कर्नेल, यानी उसका मुख्य भाग, नहीं है, और नए मेनू के पास शुरू करने के "
+"लिए कुछ नहीं होगा।"
+
+#: app/texts.cpp:740
+#, kde-format
+msgctxt "@info"
+msgid "There is not enough free space on the disk of the system."
+msgstr "सिस्टम की डिस्क पर पर्याप्त खाली जगह नहीं है।"
+
+#: app/texts.cpp:743
+#, kde-format
+msgctxt "@info"
+msgid "The startup partition (EFI) of this system was not found."
+msgstr "इस सिस्टम का स्टार्टअप पार्टिशन (EFI) नहीं मिला।"
+
+#: app/texts.cpp:746
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There is more than one startup partition. Choose the one of this system "
+"below."
+msgstr "एक से ज़्यादा स्टार्टअप पार्टिशन हैं। नीचे से इस सिस्टम का पार्टिशन चुनें।"
+
+#: app/texts.cpp:749
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The USB drive was started in BIOS mode, but this system uses UEFI. Restart "
+"the computer and, in its startup menu, choose the option of the USB drive "
+"that mentions UEFI."
+msgstr ""
+"USB ड्राइव BIOS मोड में शुरू हुई थी, लेकिन यह सिस्टम UEFI का उपयोग करता है। कंप्यूटर फिर "
+"से शुरू करें और उसके स्टार्टअप मेनू में USB ड्राइव का वह विकल्प चुनें जिसमें UEFI लिखा है।"
+
+#: app/texts.cpp:752
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk has no partition reserved for starting in BIOS mode, and this "
+"program does not create partitions."
+msgstr ""
+"डिस्क में BIOS मोड में शुरू होने के लिए सुरक्षित पार्टिशन नहीं है, और यह प्रोग्राम पार्टिशन "
+"नहीं बनाता।"
+
+#: app/texts.cpp:755
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There is no room before the first partition of the disk for the startup "
+"program."
+msgstr "डिस्क के पहले पार्टिशन से पहले स्टार्टअप प्रोग्राम के लिए जगह नहीं है।"
+
+#: app/texts.cpp:757
+#, kde-format
+msgctxt "@info"
+msgid "The reason could not be identified."
+msgstr "कारण का पता नहीं चल सका।"
+
+#: app/texts.cpp:763
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Correcting serious errors may make files disappear, including personal ones. "
+"Copy your files to another disk before continuing."
+msgstr ""
+"गंभीर त्रुटियाँ सुधारने से फ़ाइलें ग़ायब हो सकती हैं, निजी फ़ाइलें भी। आगे बढ़ने से पहले अपनी "
+"फ़ाइलें किसी दूसरी डिस्क पर कॉपी करें।"
+
+#: app/texts.cpp:766
+#, kde-format
+msgctxt "@info"
+msgid ""
+"What was open and not saved when the system hibernated will be lost. If the "
+"system still starts, start it instead and shut it down completely."
+msgstr ""
+"हाइबरनेशन के समय जो खुला था और सहेजा नहीं गया था, वह खो जाएगा। अगर सिस्टम अब भी शुरू "
+"होता है, तो इसके बजाय उसे शुरू करें और पूरी तरह बंद करें।"
+
+#: app/texts.cpp:769
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk shows signs of failure, and writing to it may make it worse. Copy "
+"your files to another disk before repairing."
+msgstr ""
+"डिस्क में ख़राबी के संकेत हैं, और उस पर लिखने से हालत और बिगड़ सकती है। मरम्मत से पहले अपनी "
+"फ़ाइलें किसी दूसरी डिस्क पर कॉपी करें।"
+
+#: app/texts.cpp:772
+#, kde-format
+msgctxt "@info"
+msgid ""
+"It could not be checked whether the system is hibernated. If it is, changing "
+"the disk may damage files. Continue only if you are sure that it was shut "
+"down."
+msgstr ""
+"यह जाँचा नहीं जा सका कि सिस्टम हाइबरनेशन में है या नहीं। अगर है, तो डिस्क बदलने से फ़ाइलें "
+"ख़राब हो सकती हैं। तभी आगे बढ़ें जब आपको यकीन हो कि सिस्टम बंद किया गया था।"
+
+#: app/texts.cpp:780
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid "the name has characters that the destination disk does not accept"
+msgstr "नाम में ऐसे अक्षर हैं जिन्हें गंतव्य डिस्क स्वीकार नहीं करती"
+
+#: app/texts.cpp:783
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid ""
+"there is another with the same name, except for capital letters, and the "
+"destination disk accepts only one"
+msgstr ""
+"इसी नाम की एक और फ़ाइल है, सिर्फ़ बड़े-छोटे अक्षरों का फ़र्क है, और गंतव्य डिस्क एक ही "
+"स्वीकार करती है"
+
+#: app/texts.cpp:786
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid "larger than 4 GiB, the limit of the destination disk"
+msgstr "4 GiB से बड़ी, जो गंतव्य डिस्क की सीमा है"
+
+#: app/texts.cpp:789
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid "could not be read"
+msgstr "पढ़ी नहीं जा सकी"
+
+#: app/texts.cpp:791
+#, kde-format
+msgctxt "@item why a file is not copied"
+msgid "there was an error, and the copy may be missing or incomplete"
+msgstr "त्रुटि हुई, और कॉपी शायद न हो या अधूरी हो"
+
+#: app/texts.cpp:796
+#, kde-format
+msgctxt "@item place on the disk"
+msgid "swap space"
+msgstr "स्वैप की जगह"
+
+#: app/unlockdialog.cpp:69
+#, kde-format
+msgctxt "@title:window"
+msgid "Encrypted Disk"
+msgstr "एन्क्रिप्ट की गई डिस्क"
+
+#: app/unlockdialog.cpp:85
+#, kde-format
+msgctxt "@action:button"
+msgid "Open the Disk"
+msgstr "डिस्क खोलें"
+
+#: app/unlockdialog.cpp:101
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&Password:"
+msgstr "पासवर्ड(&P):"
+
+#: app/unlockdialog.cpp:116
+#, kde-format
+msgctxt "@info %1 is the name of a keyboard layout"
+msgid "Keyboard in use here: %1."
+msgstr "यहाँ उपयोग में कीबोर्ड: %1।"
+
+#: app/unlockdialog.cpp:129
+#, kde-format
+msgctxt "@info %1 is a disk: model, name, size"
+msgid ""
+"Type the password that the computer asks to open this disk when it starts: "
+"%1.\n"
+"For now, the disk is opened only for reading."
+msgstr ""
+"वह पासवर्ड लिखें जो कंप्यूटर शुरू होते समय इस डिस्क को खोलने के लिए पूछता है: %1।\n"
+"अभी डिस्क सिर्फ़ पढ़ने के लिए खोली जाएगी।"
+
+#: app/unlockdialog.cpp:130
+#, kde-format
+msgctxt "@info %1 is a folder, %2 is a disk: model, name, size"
+msgid ""
+"This system has another encrypted disk, with another password, for: %1. Type "
+"the password of: %2."
+msgstr ""
+"इस सिस्टम में एक और एन्क्रिप्ट की गई डिस्क है, जिसका पासवर्ड अलग है, इसके लिए: %1। इस "
+"डिस्क का पासवर्ड लिखें: %2।"
+
+#: app/unlockdialog.cpp:131
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The disk did not open with this password. Check the capital letters and the "
+"keyboard, and try again."
+msgstr ""
+"इस पासवर्ड से डिस्क नहीं खुली। बड़े-छोटे अक्षर और कीबोर्ड जाँचें, और फिर से कोशिश करें।"

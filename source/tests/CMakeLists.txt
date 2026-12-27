@@ -1,0 +1,27 @@
+# Testes automáticos (specs.md, seção 11.1). Rodam no build.sh; não vão para o dist/.
+ecm_add_test(tst_core.cpp TEST_NAME core LINK_LIBRARIES resgatecore Qt6::Test)
+ecm_add_test(tst_parsers.cpp TEST_NAME parsers LINK_LIBRARIES resgatecore Qt6::Test)
+ecm_add_test(tst_helper.cpp TEST_NAME helper LINK_LIBRARIES resgatehelper Qt6::Test)
+ecm_add_test(tst_checks.cpp TEST_NAME checks LINK_LIBRARIES resgatehelper Qt6::Test)
+ecm_add_test(tst_repair.cpp TEST_NAME repair LINK_LIBRARIES resgatehelper Qt6::Test)
+ecm_add_test(tst_packages.cpp TEST_NAME packages LINK_LIBRARIES resgatecore Qt6::Test)
+ecm_add_test(tst_setup.cpp TEST_NAME setup LINK_LIBRARIES resgatehelper Qt6::Test)
+ecm_add_test(tst_encryption.cpp TEST_NAME encryption LINK_LIBRARIES resgatehelper Qt6::Test)
+ecm_add_test(tst_report.cpp TEST_NAME report LINK_LIBRARIES resgatehelper Qt6::Test)
+ecm_add_test(tst_app.cpp TEST_NAME app LINK_LIBRARIES resgateapp Qt6::Test)
+# Um teste por idioma, para rodarem ao mesmo tempo. O build.sh compila os .po para
+# build/locales antes dos testes.
+add_executable(translations tst_translations.cpp)
+target_link_libraries(translations PRIVATE resgateapp Qt6::Test)
+target_compile_definitions(translations PRIVATE LOCALES_PATH="${CMAKE_BINARY_DIR}/locales" FAKE_HELPER="${CMAKE_CURRENT_SOURCE_DIR}/fake-helper.sh")
+file(GLOB translated RELATIVE "${CMAKE_SOURCE_DIR}/po" CONFIGURE_DEPENDS "${CMAKE_SOURCE_DIR}/po/*/br-resgate.po")
+foreach(language IN LISTS translated ITEMS en_US)
+    string(REPLACE "/br-resgate.po" "" language "${language}")
+    add_test(NAME "screens-${language}" COMMAND translations "screens:${language}")
+    set_tests_properties("screens-${language}" PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen" TIMEOUT 120)
+endforeach()
+add_dependencies(helper br-resgate-helper)
+target_compile_definitions(helper PRIVATE HELPER_PATH="$<TARGET_FILE:br-resgate-helper>")
+# Os outros têm esperas curtas e não dividem o processador.
+set_tests_properties(core parsers helper checks repair packages setup encryption report app PROPERTIES RUN_SERIAL TRUE)
+set_tests_properties(app PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen;LC_ALL=C.UTF-8;LANGUAGE=C")
