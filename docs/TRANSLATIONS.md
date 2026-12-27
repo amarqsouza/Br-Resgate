@@ -20,7 +20,7 @@ O texto original é em inglês, no código. Cada tradução é um arquivo: `sour
 | Bengali | bn | a revisar |
 | Marati | mr | a revisar |
 
-"A revisar" quer dizer que a tradução está completa, feita pelo Claude, mas nenhum falante nativo a conferiu. Enquanto isso:
+"A revisar" quer dizer que a tradução está completa, mas é automática, e nenhum falante nativo a conferiu. Enquanto isso:
 
 - a primeira tela diz que a tradução ainda não foi conferida;
 - os avisos sobre perda de dados aparecem no idioma escolhido e, na linha de baixo, em inglês.
