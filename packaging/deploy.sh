@@ -362,6 +362,8 @@ install_files() {
         cp -R -- "$SELF_DIR/locales/." "$staging/locales/"
     fi
     [[ -f "$SELF_DIR/VERSION" ]] && cp -- "$SELF_DIR/VERSION" "$staging/VERSION"
+    # A GPL pede que o texto dela acompanhe o programa.
+    [[ -f "$SELF_DIR/LICENSE" ]] && cp -- "$SELF_DIR/LICENSE" "$staging/LICENSE"
     cp -- "$SELF_DIR/deploy.sh" "$staging/deploy.sh"
     chmod -R u=rwX,go=rX -- "$staging"
     chmod 0755 -- "$staging/bin/br-resgate" "$staging"/libexec/* "$staging/deploy.sh"

@@ -139,6 +139,7 @@ rm -rf -- "$DIST"
 cmake --install "$BUILD" --prefix "$DIST" >/dev/null
 cp -R -- "$BUILD/locales" "$DIST/locales"
 install -m 0755 -- "$ROOT/packaging/deploy.sh" "$DIST/deploy.sh"
+install -m 0644 -- "$ROOT/LICENSE" "$DIST/LICENSE"
 mkdir -p -- "$DIST/iso"
 install -m 0755 -- "$ROOT"/packaging/iso/*.hook.chroot "$DIST/iso/"
 install -m 0644 -- "$ROOT"/packaging/iso/*.md "$DIST/iso/"

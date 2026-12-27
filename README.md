@@ -101,4 +101,6 @@ Cada idioma é um arquivo em `source/po/`. O guia para revisar, corrigir ou acre
 
 ## Licença
 
-Ainda não definida.
+Br Resgate é software livre, sob a [GNU GPL, versão 3](LICENSE) ou, se você preferir, qualquer versão posterior (`GPL-3.0-or-later`).
+
+Você pode usar, estudar, modificar e distribuir o programa. Quem distribuir uma versão modificada deve oferecer o código-fonte dela sob a mesma licença. O programa é oferecido sem nenhuma garantia.

@@ -30,6 +30,7 @@ DESTDIR="$R" "$DIST/deploy.sh" >/dev/null 2>&1
 app="$R/opt/br-resgate"
 icons="$R/usr/local/share/icons/hicolor"
 check "programas executáveis" test -x "$app/bin/br-resgate" -a -x "$app/libexec/br-resgate-helper" -a -x "$app/libexec/br-resgate-live-shortcut"
+check "licença instalada" cmp "$ROOT/LICENSE" "$app/LICENSE"
 check "tradução instalada" test -f "$app/locales/pt_BR/LC_MESSAGES/br-resgate.mo"
 # Um idioma novo precisa também do menu, do pedido de senha e do passo do Calamares.
 for language in $(cd "$app/locales" && echo *); do

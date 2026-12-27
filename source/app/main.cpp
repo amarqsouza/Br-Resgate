@@ -23,7 +23,8 @@ int main(int argc, char *argv[])
     KLocalizedString::addDomainLocaleDir(QByteArrayLiteral("br-resgate"), QDir::cleanPath(QCoreApplication::applicationDirPath() + "/../locales"_L1));
     Resgate::Preferences::applyLanguage();
 
-    KAboutData about(u"br-resgate"_s, u"Br Resgate"_s, QStringLiteral(BR_RESGATE_VERSION), i18nc("@info application description", "Repairs an installed system"), KAboutLicense::Unknown);
+    KAboutData about(u"br-resgate"_s, u"Br Resgate"_s, QStringLiteral(BR_RESGATE_VERSION), i18nc("@info application description", "Repairs an installed system"), KAboutLicense::GPL_V3);
+    about.setLicense(KAboutLicense::GPL_V3, KAboutLicense::OrLaterVersions);
     about.setDesktopFileName(u"com.br_os.resgate"_s);
     KAboutData::setApplicationData(about);
     QApplication::setWindowIcon(QIcon::fromTheme(u"com.br_os.resgate"_s));
